@@ -1753,7 +1753,7 @@
       <div class="panel" id="panel-battle" style="display:none;">
         <div class="panel-title">
           <span>戰術招式決策</span>
-          <span id="ui-energy" style="color:#60a5fa; font-weight:bold;">能量: 100</span>
+          <span id="ui-energy" style="color:#60a5fa; font-weight:bold;">能量: 100/250</span>
         </div>
 
         <!-- 角色戰鬥狀態指示列 (暈眩、中毒、奮起、受傷等) -->
@@ -1794,6 +1794,13 @@
             onclick="playerBattleWait()">
             <b>調息</b>
           </button>
+        </div>
+        <div id="battle-items-section" style="margin-top:10px; padding-top:10px; border-top:1px solid #232738;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span style="font-size:0.78rem; color:#94a3b8; font-weight:bold;">🎒 隨身可用道具</span>
+            <span style="font-size:0.68rem; color:#64748b;">耗能 50</span>
+          </div>
+          <div id="battle-items-list" style="display:flex; flex-direction:column; gap:6px; max-height:140px; overflow-y:auto;"></div>
         </div>
       </div>
 
@@ -3513,12 +3520,27 @@
         });
       }
 
+      hasAdjacentEnemy() {
+        if (!this.player || !this.battleEnemies) return false;
+        const px = this.player.bx;
+        const py = this.player.by;
+        return this.battleEnemies.some(e => e.hp > 0 && (Math.abs(e.x - px) + Math.abs(e.y - py)) <= 1);
+      }
+
       // 動態更新戰術招式決策面版 (招式來自於已裝備的外功武學)
       updateBattleSkillsUI() {
         const container = document.getElementById('battle-skills-grid');
         if (!container || !this.player) return;
 
+        const isAdjacent = this.hasAdjacentEnemy();
         const martials = this.player.equippedMartials || [];
+        for (let i = 0; i < 3; i++) {
+          const m = martials[i];
+          if (m && (m.range || 1) > 1 && isAdjacent && this.selectedBattleAction === `MARTIAL_${i}`) {
+            this.selectedBattleAction = 'MOVE';
+          }
+        }
+
         let html = `
           <button class="btn ${this.selectedBattleAction === 'MOVE' ? 'active' : ''}" id="btn-action-move" onclick="selectBattleAction('MOVE')">
             <b>[W/A/S/D] 挪移身法</b>
@@ -3532,12 +3554,14 @@
           if (m) {
             const lv = m.currentLevel || 1;
             const bonus = (m.levelBonuses && m.levelBonuses[lv - 1]) ? m.levelBonuses[lv - 1] : { atk: 15, critRate: 5 };
-            const isActive = this.selectedBattleAction === actionKey;
+            const isRangedBlocked = (m.range || 1) > 1 && isAdjacent;
+            const isActive = !isRangedBlocked && this.selectedBattleAction === actionKey;
             const energyCost = (m.cost || 15) + 60;
+            const rangeTag = (m.range || 1) > 1 ? `射程 ${m.range}` : '近戰';
             html += `
-              <button class="btn ${isActive ? 'active' : ''}" id="btn-action-${i}" onclick="selectBattleAction('${actionKey}')">
-                <b style="color:#fbbf24;">[${i + 1}] ${m.icon || '⚔️'} ${m.name}</b>
-                <span style="font-size:0.7rem; color:#94a3b8;">第 ${lv} 重 ｜ 攻+${bonus.atk} ｜ 耗能 ${energyCost}</span>
+              <button class="btn ${isActive ? 'active' : ''}" id="btn-action-${i}" ${isRangedBlocked ? 'disabled style="opacity:0.45; cursor:not-allowed;" title="敵人相鄰時無法使用遠距攻擊"' : ''} onclick="selectBattleAction('${actionKey}')">
+                <b style="color:${isRangedBlocked ? '#64748b' : '#fbbf24'};">[${i + 1}] ${m.icon || '⚔️'} ${m.name}</b>
+                <span style="font-size:0.7rem; color:${isRangedBlocked ? '#f87171' : '#94a3b8'};">${isRangedBlocked ? '貼身禁用 (遠距) ｜ 須拉開距離' : `第 ${lv} 重 ｜ ${rangeTag} ｜ 攻+${bonus.atk} ｜ 耗能 ${energyCost}`}</span>
               </button>
             `;
           } else {
@@ -3551,7 +3575,34 @@
         }
 
         container.innerHTML = html;
+        this.updateBattleItemsUI();
         this.updateBattleStatusBar();
+      }
+
+      updateBattleItemsUI() {
+        const listEl = document.getElementById('battle-items-list');
+        if (!listEl || !this.player) return;
+        const usableCategories = new Set(['MEDICINE', 'ENHANCEMENT', 'SPECIAL']);
+        const usableItems = (this.player.inventory || [])
+          .map((item, idx) => ({ item, idx }))
+          .filter(({ item }) => item && usableCategories.has(item.category));
+
+        if (usableItems.length === 0) {
+          listEl.innerHTML = '<div style="font-size:0.72rem; color:#64748b; padding:4px 0;">背包中暫無可於戰鬥使用的道具</div>';
+          return;
+        }
+
+        const canAct = this.waitingBattlePlayer && this.player.energy >= 50;
+        listEl.innerHTML = usableItems.map(({ item, idx }) => {
+          const count = item.count || 1;
+          const desc = item.stat || (item.category === 'MEDICINE' ? '回復氣血與真氣' : '可使用道具');
+          return `
+            <button class="btn" style="padding:6px 10px; flex-direction:row; justify-content:space-between; align-items:center; ${canAct ? '' : 'opacity:0.5; cursor:not-allowed;'}" ${canAct ? '' : 'disabled'} onclick="useBattleItem(${idx})">
+              <span style="font-size:0.78rem; color:#e2e8f0;">${item.icon || '🧪'} <b>${item.name}</b> <span style="color:#94a3b8; font-size:0.7rem;">x${count}</span></span>
+              <span style="font-size:0.68rem; color:#34d399; max-width:130px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${desc}</span>
+            </button>
+          `;
+        }).join('');
       }
 
       updateUI() {
@@ -3592,7 +3643,8 @@
           modeTag.className = 'mode-tag tag-battle';
           pOverworld.style.display = 'none';
           pBattle.style.display = 'block';
-          document.getElementById('ui-energy').innerText = `能量: ${this.player.energy}/100`;
+          this.player.energy = Math.min(250, Math.max(0, this.player.energy));
+          document.getElementById('ui-energy').innerText = `能量: ${this.player.energy}/250`;
 
           const tile = this.battleArena.getTileData(this.player.bx, this.player.by);
           const cost = this.battleArena.getMovementCost(this.player.bx, this.player.by);
@@ -4591,6 +4643,13 @@
           }
 
           const range = Math.max(1, m.range || 1);
+          if (range > 1 && this.hasAdjacentEnemy()) {
+            this.addLog(`<span class="log-warn">【貼身受限】</span>敵手已近身相鄰，無法施展遠距武學《${m.name}》！`);
+            this.selectedBattleAction = 'MOVE';
+            this.updateBattleSkillsUI();
+            return;
+          }
+
           let target = null;
           let hitX = p.bx + dx;
           let hitY = p.by + dy;
@@ -4609,7 +4668,7 @@
             }
           }
 
-          p.energy -= energyCost;
+          p.energy = Math.max(0, p.energy - energyCost);
           const lv = m.currentLevel || 1;
 
           // 1. 顯示該外功武學的圖案代表攻擊，再逐漸淡出
@@ -4661,9 +4720,9 @@
             }
 
             const critText = isCrit ? '【暴擊重創!】' : '';
-            this.addLog(`<span class="log-combat">【${m.name}】</span>${m.icon} 施展第 ${lv} 重奧義擊中 ${target.name}，${critText}造成 <b>${dmg}</b> 點外功重創！`);
+            this.addLog(`<span class="log-combat">【${m.name}】</span>${m.icon} 施展第 ${lv} 重奧義擊中 ${target.name}，${critText}造成 <b>${dmg}</b> 點外功重創！（耗能 ${energyCost}，剩餘 ${p.energy}）`);
           } else {
-            this.addLog(`<span class="log-combat">【${m.name}】</span>${m.icon} 掌風劍氣破空掠出，落空無中！`);
+            this.addLog(`<span class="log-combat">【${m.name}】</span>${m.icon} 掌風劍氣破空掠出，落空無中！（耗能 ${energyCost}，剩餘 ${p.energy}）`);
           }
 
           // 武功經驗值由每次出招使用時累積
@@ -4698,7 +4757,7 @@
             return;
           }
 
-          this.player.energy += this.player.speed;
+          this.player.energy = Math.min(250, this.player.energy + this.player.speed);
           for (const e of this.battleEnemies) {
             if (e.hp > 0) e.energy += e.speed;
           }
@@ -6054,10 +6113,10 @@
 
     // 使用物品 (藥品/強化石/奇物)
     function useItem(index) {
-      if (!game || !game.player) return;
+      if (!game || !game.player) return false;
       const p = game.player;
       const item = p.inventory[index];
-      if (!item) return;
+      if (!item) return false;
 
       if (item.category === 'MEDICINE') {
         const healHp = item.attributes?.healHp || 35;
@@ -6078,7 +6137,7 @@
           game.addLog(`<span class="log-item">【淬鍊】</span>使用【${item.name}】淬鍊了兵刃【${p.equipment.weapon.name}】，外功攻擊力提升至 ${p.equipment.weapon.attributes.atk}！`);
         } else {
           game.addLog('<span class="log-warn">【提示】</span>手上尚未佩戴兵刃，無法進行淬鍊！');
-          return;
+          return false;
         }
       } else if (item.category === 'SPECIAL') {
         p.attributes.rep = (p.attributes.rep || 15) + 5;
@@ -6086,7 +6145,7 @@
       } else {
         // 其他可穿戴裝備直接調用穿戴
         equipItem(index);
-        return;
+        return false;
       }
 
       // 扣除數量
@@ -6099,10 +6158,33 @@
       updateEquipmentUI();
       updateCharacterUI();
       game.updateUI();
+      return true;
+    }
+
+    function useBattleItem(index) {
+      if (!game || game.mode !== MODE.BATTLE || !game.waitingBattlePlayer || !game.player) return;
+      if (game.player.energy < 50) {
+        game.addLog('<span class="log-warn">【能量不足】</span>戰鬥中使用道具需耗費 50 能量！');
+        return;
+      }
+      const item = game.player.inventory && game.player.inventory[index];
+      if (!item || !['MEDICINE', 'ENHANCEMENT', 'SPECIAL'].includes(item.category)) return;
+      if (!useItem(index)) return;
+
+      game.player.energy = Math.max(0, game.player.energy - 50);
+      game.advanceBattleTime();
     }
 
     function selectBattleAction(type) {
       if (game && game.mode === MODE.BATTLE) {
+        if (type.startsWith('MARTIAL_')) {
+          const slotIdx = parseInt(type.replace('MARTIAL_', ''), 10);
+          const m = game.player?.equippedMartials?.[slotIdx];
+          if (m && (m.range || 1) > 1 && game.hasAdjacentEnemy()) {
+            game.addLog(`<span class="log-warn">【貼身受限】</span>敵人相鄰時無法選用遠距武學《${m.name}》！`);
+            return;
+          }
+        }
         game.selectedBattleAction = type;
         if (typeof game.updateBattleSkillsUI === 'function') {
           game.updateBattleSkillsUI();
@@ -6112,16 +6194,16 @@
 
     function triggerOverdraw() {
       if (game && game.mode === MODE.BATTLE && game.waitingBattlePlayer) {
-        game.player.energy += 100;
+        game.player.energy = Math.min(250, game.player.energy + 100);
         game.player.stunnedTurns = 2;
-        game.addLog('<span class="log-warn">【經脈暴走】</span>強行借支 100 能量！下回合將進入脫力！');
+        game.addLog('<span class="log-warn">【經脈暴走】</span>強行借支 100 能量（上限 250）！下回合將進入脫力！');
         game.updateUI();
       }
     }
 
     function playerBattleWait() {
       if (game && game.mode === MODE.BATTLE && game.waitingBattlePlayer) {
-        game.player.energy -= 100;
+        game.player.energy = Math.max(0, game.player.energy - 100);
         game.advanceBattleTime();
       }
     }
