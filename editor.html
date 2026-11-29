@@ -904,7 +904,7 @@
         showToast(`已成功授權連線至 ${projectDirHandle.name}，可直接按 Ctrl+S 保存！`);
       } catch (err) {
         if (err.name !== 'AbortError') {
-          alert('連線專案目錄失敗：' + err.message);
+          showToast('連線專案目錄失敗：' + err.message, true);
         }
       }
     }
@@ -1056,7 +1056,7 @@
           return;
         }
       } catch (err) {
-        alert('保存至專案失敗：' + err.message);
+        showToast('保存至專案失敗：' + err.message, true);
         return;
       }
 
@@ -1100,7 +1100,7 @@
     async function confirmCreateNewMap() {
       let filename = document.getElementById('new-map-filename').value.trim();
       if (!filename) {
-        alert('請輸入有效的地圖檔名！');
+        showToast('請輸入有效的地圖檔名！', true);
         return;
       }
       if (!filename.endsWith('.tmj') && !filename.endsWith('.json')) {
@@ -1145,11 +1145,16 @@
       showToast(`🎉 成功建立新地圖並存入專案：maps/${filename}`);
     }
 
-    function showToast(msg) {
+    let toastTimer = null;
+    function showToast(msg, isError = false) {
       const t = document.getElementById('toast-bar');
       t.innerText = msg;
+      t.style.background = isError ? '#7f1d1d' : '';
+      t.style.borderColor = isError ? '#dc2626' : '';
+      t.style.color = isError ? '#fecaca' : '';
       t.style.display = 'block';
-      setTimeout(() => { t.style.display = 'none'; }, 4000);
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { t.style.display = 'none'; }, 4000);
     }
 
     // ==========================================

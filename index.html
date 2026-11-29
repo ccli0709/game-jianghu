@@ -1314,6 +1314,25 @@
     </div>
   </div>
 
+  <!-- 通用遊戲系統提示彈窗 (取代原生 alert) -->
+  <div id="modal-game-notice" class="home-modal-overlay" style="z-index: 10500;" onclick="if (event.target === this) closeGameNotice()">
+    <div class="home-modal-box" id="game-notice-box" style="width: 440px;">
+      <div class="home-modal-header">
+        <h3 id="game-notice-title" style="font-size:1.02rem; color:#f8fafc; display:flex; align-items:center; gap:8px; margin:0;">
+          <span id="game-notice-icon">ℹ️</span>
+          <span id="game-notice-title-text">系統提示</span>
+        </h3>
+        <button class="btn" style="padding:3px 9px;" onclick="closeGameNotice()">✕</button>
+      </div>
+      <div class="home-modal-body" style="padding:20px 22px;">
+        <div id="game-notice-message" style="font-size:0.9rem; color:#e2e8f0; line-height:1.65; white-space:pre-line;"></div>
+      </div>
+      <div class="home-modal-footer">
+        <button class="btn" id="btn-game-notice-ok" onclick="closeGameNotice()" style="border-color:#d97706; color:#fde68a; padding:7px 20px;">確定</button>
+      </div>
+    </div>
+  </div>
+
   <header>
     <h1>
       浮世江湖
@@ -1617,6 +1636,18 @@
           <b style="color:#e2e8f0;">【江湖說書 / 打聽情報】</b>
           <p id="rumor-text" style="color:#fbbf24; margin-top:6px; line-height:1.5;">
             「聽聞黑風寨大當家近日在西北古道掠奪了一批官府暗鏢，各路好手正欲除之...」</p>
+        </div>
+        <div class="town-section" id="town-bank-section" style="display:none; background:#141a29; border:1px solid #1e3a8a; border-radius:6px; padding:10px 12px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <b style="color:#93c5fd;">🏦 天下錢莊（全部城鎮通用）</b>
+            <span style="font-size:0.78rem; color:#fde047;">錢莊存款：<b id="town-bank-balance">0</b> 兩</span>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <input type="number" id="town-bank-amount" min="1" value="50" style="width:90px; background:#090a0f; border:1px solid #334155; color:#f8fafc; padding:5px 8px; border-radius:4px; font-size:0.8rem;">
+            <button class="btn" style="padding:5px 10px; font-size:0.76rem; border-color:#10b981; color:#a7f3d0;" onclick="depositBankGold()">💰 存入</button>
+            <button class="btn" style="padding:5px 10px; font-size:0.76rem; border-color:#38bdf8; color:#bae6fd;" onclick="withdrawBankGold()">💵 提領</button>
+            <button class="btn" style="padding:5px 10px; font-size:0.76rem; border-color:#f59e0b; color:#fde68a;" onclick="depositAllBankGold()">全部存入</button>
+          </div>
         </div>
         <div class="town-section">
           <b style="color:#e2e8f0;">【客棧行商 / 市集貨架】</b> <span id="town-shop-tier-hint"
@@ -3946,6 +3977,7 @@
           qi: 50,
           maxQi: 50,
           gold: 50,
+          bankGold: 0,
           speed: 85,
           energy: 100,
           stunnedTurns: 0,
@@ -4814,14 +4846,9 @@
           if (enemy.kiteCooldown > 0) enemy.kiteCooldown--;
 
           if (this.player.hp <= 0) {
-            alert('你已受重創，被同福鏢局救回客棧...');
-            this.player.hp = this.player.maxHp || 100;
-            this.player.statuses = [];
-            this.mode = MODE.OVERWORLD;
-            this.battleContainer.visible = false;
-            this.overworldContainer.visible = true;
-            const radarHud = document.getElementById('world-radar-hud');
-            if (radarHud) radarHud.style.display = 'flex';
+            this.handlePlayerDefeat();
+            enemy.energy -= 100;
+            return;
           }
           enemy.energy -= 100;
           return;
@@ -4946,6 +4973,111 @@
         this.addLog(`<span class="log-world" style="font-size:1.02rem; color:#fde047; font-weight:bold;">🎊【形態超脫·進化大成】</span>斬滅天地魔煞！俠客歷經生死淬鍊，成功由【${oldFormName}】破繭進化為【${p.formName}】！等級上限拓展至 Lv.${p.maxLevel}！全基礎屬性永久 +${evoDef.statBonus}，獲得突破潛能點 +${evoDef.bonusPoints}，經脈通暢，內力氣血完全滿溢！`);
       }
 
+      // 氣血歸零敗北懲罰：送回當前地圖最近城鎮、身上碎銀歸零、背包與裝備隨機掉落 1 項 (機率與等級呈正相關)
+      handlePlayerDefeat() {
+        const p = this.player;
+        if (!p) return;
+
+        // 1. 身上碎銀歸零 (錢莊 bankGold 保留)
+        const lostGold = p.gold || 0;
+        p.gold = 0;
+
+        // 2. 背包與裝備隨機掉落 1 項，機率與主角等級呈正相關 (Lv.1=15%, 每級+3.5%, 上限85%)
+        const dropChance = Math.min(0.85, 0.15 + ((p.level || 1) - 1) * 0.035);
+        let droppedText = '幸無遺失隨身物品';
+        if (Math.random() < dropChance) {
+          const candidates = [];
+          if (Array.isArray(p.inventory)) {
+            p.inventory.forEach((item, idx) => {
+              candidates.push({ source: 'inv', idx, name: item.name });
+            });
+          }
+          if (p.equipment) {
+            ['weapon', 'armor', 'trinket'].forEach(slot => {
+              if (p.equipment[slot]) {
+                candidates.push({ source: 'equip', slot, name: p.equipment[slot].name });
+              }
+            });
+          }
+          if (candidates.length > 0) {
+            const picked = candidates[Math.floor(Math.random() * candidates.length)];
+            if (picked.source === 'inv') {
+              const target = p.inventory[picked.idx];
+              if (target.count && target.count > 1) {
+                target.count--;
+              } else {
+                p.inventory.splice(picked.idx, 1);
+              }
+            } else {
+              p.equipment[picked.slot] = null;
+            }
+            droppedText = `遺失了【${picked.name}】`;
+          }
+        }
+
+        // 3. 尋找當前區域地圖距離最近的城鎮市集 (id=3)，無則退回最近客棧 (id=4)
+        let targetX = p.owX;
+        let targetY = p.owY;
+        let bestDist = Infinity;
+        let foundLabel = '安全據點';
+
+        for (let y = 0; y < this.overworld.h; y++) {
+          for (let x = 0; x < this.overworld.w; x++) {
+            const tile = this.overworld.getTileData(x, y);
+            if (tile.id === 3) {
+              const d = Math.abs(x - p.owX) + Math.abs(y - p.owY);
+              if (d < bestDist) {
+                bestDist = d;
+                targetX = x;
+                targetY = y;
+                foundLabel = '城鎮市集';
+              }
+            }
+          }
+        }
+        if (bestDist === Infinity) {
+          for (let y = 0; y < this.overworld.h; y++) {
+            for (let x = 0; x < this.overworld.w; x++) {
+              const tile = this.overworld.getTileData(x, y);
+              if (tile.id === 4) {
+                const d = Math.abs(x - p.owX) + Math.abs(y - p.owY);
+                if (d < bestDist) {
+                  bestDist = d;
+                  targetX = x;
+                  targetY = y;
+                  foundLabel = '龍門客棧';
+                }
+              }
+            }
+          }
+        }
+
+        p.owX = targetX;
+        p.owY = targetY;
+        p.visualX = targetX * TILE_PX;
+        p.visualY = targetY * TILE_PX;
+
+        p.statuses = [];
+        this.calcPlayerCombatStats();
+        p.hp = p.maxHp || 100;
+        p.qi = p.maxQi || 50;
+
+        this.mode = MODE.OVERWORLD;
+        this.battleContainer.visible = false;
+        this.overworldContainer.visible = true;
+        const radarHud = document.getElementById('world-radar-hud');
+        if (radarHud) radarHud.style.display = 'flex';
+
+        this.addLog(`<span class="log-warn">💀【重傷敗北】</span>氣血歸零被送回最近${foundLabel} (${targetX}, ${targetY})！身上 <b>${lostGold}</b> 兩碎銀全數散失，且${droppedText}（掉落率 ${Math.round(dropChance * 100)}%）。`);
+        this.updateUI();
+        if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
+        if (typeof updateCharacterUI === 'function') updateCharacterUI();
+        showGameNotice(
+          `重傷敗北！已被送回最近的${foundLabel} (${targetX}, ${targetY})。\n懲罰：身上 ${lostGold} 兩碎銀歸零，${droppedText}。`,
+          { title: '重傷敗北', icon: '💀', tone: 'danger' }
+        );
+      }
+
       checkBattleStatus() {
         const aliveEnemies = this.battleEnemies.filter(e => e.hp > 0);
         if (aliveEnemies.length === 0) {
@@ -4991,6 +5123,15 @@
 
       initInput() {
         window.addEventListener('keydown', (e) => {
+          const noticeModal = document.getElementById('modal-game-notice');
+          if (noticeModal && noticeModal.style.display === 'flex') {
+            if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              closeGameNotice();
+            }
+            return;
+          }
+
           if (e.key === 'Escape') {
             closeTownDialog();
             closeSectDialog();
@@ -5103,6 +5244,30 @@
       if (modal) modal.style.display = 'none';
     }
 
+    function showGameNotice(message, options = {}) {
+      const modal = document.getElementById('modal-game-notice');
+      const box = document.getElementById('game-notice-box');
+      const iconEl = document.getElementById('game-notice-icon');
+      const titleEl = document.getElementById('game-notice-title-text');
+      const msgEl = document.getElementById('game-notice-message');
+      const okBtn = document.getElementById('btn-game-notice-ok');
+      if (!modal || !msgEl) return;
+
+      const tone = options.tone || 'info';
+      const borderMap = { danger: '#dc2626', warn: '#d97706', info: '#292e46' };
+      if (box) box.style.borderColor = borderMap[tone] || borderMap.info;
+      if (iconEl) iconEl.textContent = options.icon || (tone === 'danger' ? '⚠️' : tone === 'warn' ? '🔔' : 'ℹ️');
+      if (titleEl) titleEl.textContent = options.title || '系統提示';
+      msgEl.textContent = message;
+      modal.style.display = 'flex';
+      if (okBtn) setTimeout(() => okBtn.focus(), 0);
+    }
+
+    function closeGameNotice() {
+      const modal = document.getElementById('modal-game-notice');
+      if (modal) modal.style.display = 'none';
+    }
+
     async function handleStartNewStorySubmit() {
       const titleInput = document.getElementById('new-story-title');
       const heroInput = document.getElementById('new-story-hero');
@@ -5120,7 +5285,7 @@
         await game.startNewStory(title, hero);
         closeModal('modal-new-story');
       } catch (err) {
-        alert('啟動新故事失敗: ' + err.message);
+        showGameNotice('啟動新故事失敗: ' + err.message, { title: '建立失敗', icon: '⚠️', tone: 'danger' });
       } finally {
         if (btn) {
           btn.disabled = false;
@@ -5245,7 +5410,7 @@
       }
 
       if (!saveData) {
-        alert('無法讀取該故事存檔，檔案可能已損壞或遺失！');
+        showGameNotice('無法讀取該故事存檔，檔案可能已損壞或遺失！', { title: '讀檔失敗', icon: '⚠️', tone: 'danger' });
         return;
       }
 
@@ -5604,7 +5769,7 @@
       const p = game.player;
       if (!p.equippedMartials) p.equippedMartials = [];
       if (p.equippedMartials.length >= 3) {
-        alert('外功武學槽位已滿（一次最多裝備 3 部），請先卸下其他外功！');
+        showGameNotice('外功武學槽位已滿（一次最多裝備 3 部），請先卸下其他外功！', { title: '槽位已滿', icon: '⚔️', tone: 'warn' });
         return;
       }
       if (!p.learnedMartials || !p.learnedMartials[learnedIdx]) return;
@@ -5633,7 +5798,7 @@
       const p = game.player;
       if (!p.equippedCultivations) p.equippedCultivations = [];
       if (p.equippedCultivations.length >= 3) {
-        alert('內功心法槽位已滿（一次最多裝備 3 部），請先卸下其他心法！');
+        showGameNotice('內功心法槽位已滿（一次最多裝備 3 部），請先卸下其他心法！', { title: '槽位已滿', icon: '🧘', tone: 'warn' });
         return;
       }
       if (!p.learnedCultivations || !p.learnedCultivations[learnedIdx]) return;
@@ -6027,6 +6192,13 @@
         // 4. 客棧/城鎮行商貨架：客棧僅售 3 項藥品道具；城鎮依區域難度販售 6 項物品（必含 1 種回血藥）
         renderTownShopByDifficulty(parseInt(props.difficulty, 10) || 1, tile.id === 4);
 
+        // 5. 天下錢莊（僅城鎮市集提供，全部城鎮通用）
+        const bankSec = document.getElementById('town-bank-section');
+        if (bankSec) {
+          bankSec.style.display = tile.id === 3 ? 'block' : 'none';
+          updateTownBankUI();
+        }
+
         document.getElementById('town-dialog').style.display = 'block';
       } else {
         game.addLog('<span class="log-warn">【提示】</span>此處非客棧、城鎮或門派據點，無法入內互動。');
@@ -6285,6 +6457,59 @@
       bought.count = 1;
       game.player.inventory.push(bought);
       game.addLog(`<span class="log-world">🛒【購置貨品】</span>花費 <b>${price}</b> 兩購得【${bought.name}】放入行囊！`);
+      game.updateUI();
+      if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
+    }
+
+    function updateTownBankUI() {
+      if (!game || !game.player) return;
+      const el = document.getElementById('town-bank-balance');
+      if (el) el.innerText = game.player.bankGold || 0;
+    }
+
+    function depositBankGold() {
+      if (!game || !game.player) return;
+      const amt = Math.max(0, parseInt(document.getElementById('town-bank-amount')?.value, 10) || 0);
+      if (amt <= 0) return;
+      if ((game.player.gold || 0) < amt) {
+        game.addLog(`<span class="log-warn">【錢莊】</span>隨身碎銀不足 ${amt} 兩，無法存入！`);
+        return;
+      }
+      game.player.gold -= amt;
+      game.player.bankGold = (game.player.bankGold || 0) + amt;
+      game.addLog(`<span class="log-world">🏦【錢莊存入】</span>已存入 <b>${amt}</b> 兩至天下錢莊，當前存款 <b>${game.player.bankGold}</b> 兩（全城鎮流通）。`);
+      updateTownBankUI();
+      game.updateUI();
+      if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
+    }
+
+    function depositAllBankGold() {
+      if (!game || !game.player) return;
+      const amt = game.player.gold || 0;
+      if (amt <= 0) {
+        game.addLog('<span class="log-warn">【錢莊】</span>身上並無多餘碎銀可存。');
+        return;
+      }
+      game.player.gold = 0;
+      game.player.bankGold = (game.player.bankGold || 0) + amt;
+      game.addLog(`<span class="log-world">🏦【錢莊全存】</span>已將身上 <b>${amt}</b> 兩全數存入天下錢莊，當前存款 <b>${game.player.bankGold}</b> 兩。`);
+      updateTownBankUI();
+      game.updateUI();
+      if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
+    }
+
+    function withdrawBankGold() {
+      if (!game || !game.player) return;
+      const amt = Math.max(0, parseInt(document.getElementById('town-bank-amount')?.value, 10) || 0);
+      if (amt <= 0) return;
+      if ((game.player.bankGold || 0) < amt) {
+        game.addLog(`<span class="log-warn">【錢莊】</span>錢莊存款不足 ${amt} 兩！`);
+        return;
+      }
+      game.player.bankGold -= amt;
+      game.player.gold = (game.player.gold || 0) + amt;
+      game.addLog(`<span class="log-world">💵【錢莊提領】</span>從天下錢莊提領 <b>${amt}</b> 兩，當前存款剩餘 <b>${game.player.bankGold}</b> 兩。`);
+      updateTownBankUI();
       game.updateUI();
       if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
     }

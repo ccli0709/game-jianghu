@@ -509,7 +509,11 @@
       justify-content: center;
       z-index: 200;
     }
-    .modal-overlay.open { display: flex; }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
     .modal-card {
       width: 640px;
       max-width: 95vw;
@@ -524,6 +528,7 @@
       flex-direction: column;
       gap: 14px;
     }
+
     .modal-section {
       background: #181c2b;
       border: 1px solid #272e45;
@@ -533,6 +538,7 @@
       flex-direction: column;
       gap: 8px;
     }
+
     .tier-preview-box {
       background: #0e111a;
       border: 1px solid #242a3d;
@@ -569,13 +575,18 @@
     </div>
 
     <div class="header-actions">
-      <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#f3e8ff;" onclick="openBatchCharModal()">✨ 一鍵生成隨機角色</button>
+      <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#f3e8ff;"
+        onclick="openBatchCharModal()">✨ 一鍵生成隨機角色</button>
       <button class="btn btn-primary" onclick="saveCharactersToProject()">💾 保存至專案磁碟 (Ctrl+S)</button>
       <button class="btn" onclick="saveAsNewFile()">📄 另存為新檔</button>
-      <button class="btn" style="border-color:#ea580c; color:#fdba74;" onclick="resetDefaultCharacters()">🔄 重置預設庫</button>
-      <button class="btn" style="border-color:#3b82f6; color:#93c5fd;" onclick="window.location.href='index.html'">🎮 進入江湖</button>
-      <button class="btn" style="border-color:#10b981; color:#a7f3d0;" onclick="window.location.href='item_manager.html'">💎 物品總管</button>
-      <button class="btn" style="border-color:#8b5cf6; color:#c4b5fd;" onclick="window.location.href='martial_manager.html'">📜 武學心法</button>
+      <button class="btn" style="border-color:#ea580c; color:#fdba74;" onclick="resetDefaultCharacters()">🔄
+        重置預設庫</button>
+      <button class="btn" style="border-color:#3b82f6; color:#93c5fd;" onclick="window.location.href='index.html'">🎮
+        進入江湖</button>
+      <button class="btn" style="border-color:#10b981; color:#a7f3d0;"
+        onclick="window.location.href='item_manager.html'">💎 物品總管</button>
+      <button class="btn" style="border-color:#8b5cf6; color:#c4b5fd;"
+        onclick="window.location.href='martial_manager.html'">📜 武學心法</button>
     </div>
   </header>
 
@@ -584,7 +595,8 @@
     <!-- 左側側邊欄 -->
     <aside class="sidebar">
       <div class="sidebar-filter-box">
-        <input type="text" class="search-input" id="search-input" placeholder="🔍 搜尋角色名稱、稱號、ID..." oninput="onFilterChange()">
+        <input type="text" class="search-input" id="search-input" placeholder="🔍 搜尋角色名稱、稱號、ID..."
+          oninput="onFilterChange()">
         <div class="tabs-row">
           <div class="tab-btn active" id="tab-all" onclick="selectRaceTab('ALL')">全部</div>
           <div class="tab-btn" id="tab-human" onclick="selectRaceTab('HUMAN')">👤 人類</div>
@@ -592,13 +604,16 @@
           <div class="tab-btn" id="tab-monster" onclick="selectRaceTab('MONSTER')">👹 魔物</div>
         </div>
         <div style="display:flex; gap:6px;">
-          <select class="form-control" id="form-filter" style="flex:1; padding:4px 8px; font-size:0.76rem;" onchange="onFilterChange()">
+          <select class="form-control" id="form-filter" style="flex:1; padding:4px 8px; font-size:0.76rem;"
+            onchange="onFilterChange()">
             <option value="ALL">全部形態梯級</option>
           </select>
         </div>
         <div class="sidebar-actions-row">
-          <button class="btn btn-success" style="flex:1; justify-content:center;" onclick="createNewCharacter()">+ 新增角色</button>
-          <button class="btn" style="border-color:#f59e0b; color:#fbbf24; justify-content:center;" onclick="generateRandomCharacter()">🎲 隨機生成</button>
+          <button class="btn btn-success" style="flex:1; justify-content:center;" onclick="createNewCharacter()">+
+            新增角色</button>
+          <button class="btn" style="border-color:#f59e0b; color:#fbbf24; justify-content:center;"
+            onclick="generateRandomCharacter()">🎲 隨機生成</button>
         </div>
       </div>
 
@@ -622,7 +637,8 @@
         </div>
 
         <div style="display:flex; gap:8px;">
-          <button class="btn" style="border-color:#38bdf8; color:#38bdf8;" onclick="autoBalanceStats()">⚖️ 依形態等級自動平衡數值</button>
+          <button class="btn" style="border-color:#38bdf8; color:#38bdf8;" onclick="autoBalanceStats()">⚖️
+            依形態等級自動平衡數值</button>
           <button class="btn" onclick="cloneCurrentCharacter()">📋 複製此角色</button>
           <button class="btn btn-danger" onclick="deleteCurrentCharacter()">🗑️ 刪除角色</button>
         </div>
@@ -686,7 +702,8 @@
           <div class="form-group">
             <label>當前設定等級 (<span id="level-range-hint" style="color:#fbbf24;">範圍 1~5</span>)</label>
             <div style="display:flex; gap:8px; align-items:center;">
-              <input type="number" class="form-control" id="f-level" style="width:70px;" oninput="onLevelChange(this.value)">
+              <input type="number" class="form-control" id="f-level" style="width:70px;"
+                oninput="onLevelChange(this.value)">
               <input type="range" id="f-level-slider" style="flex:1;" oninput="onLevelSliderChange(this.value)">
             </div>
           </div>
@@ -698,15 +715,19 @@
           <div class="form-group">
             <label>代表色澤 (Color)</label>
             <div style="display:flex; gap:6px; align-items:center;">
-              <input type="color" id="f-color-picker" style="height:32px; width:44px; border:none; background:none; cursor:pointer;" onchange="onColorPickerChange(this.value)">
-              <input type="text" class="form-control" id="f-color" style="flex:1;" oninput="onFieldChange('color', this.value)">
+              <input type="color" id="f-color-picker"
+                style="height:32px; width:44px; border:none; background:none; cursor:pointer;"
+                onchange="onColorPickerChange(this.value)">
+              <input type="text" class="form-control" id="f-color" style="flex:1;"
+                oninput="onFieldChange('color', this.value)">
             </div>
           </div>
         </div>
 
         <div class="form-group" style="margin-top:4px;">
           <label>典故身世與背景描述</label>
-          <textarea class="form-control" id="f-desc" rows="2" style="resize:vertical;" oninput="onFieldChange('desc', this.value)"></textarea>
+          <textarea class="form-control" id="f-desc" rows="2" style="resize:vertical;"
+            oninput="onFieldChange('desc', this.value)"></textarea>
         </div>
       </div>
 
@@ -717,17 +738,21 @@
           <div class="grid-form">
             <div class="form-group" style="grid-column: span 2;">
               <label>主要攻擊模式 (Attack Pattern)</label>
-              <select class="form-control" id="f-pattern" style="font-weight:bold; color:#fde047;" onchange="onPatternChange(this.value)">
+              <select class="form-control" id="f-pattern" style="font-weight:bold; color:#fde047;"
+                onchange="onPatternChange(this.value)">
                 <!-- 動態注入各模式 -->
               </select>
             </div>
             <div class="form-group">
               <label>專屬招式 / 技能名稱</label>
-              <input type="text" class="form-control" id="f-skill-name" oninput="onFieldChange('skillName', this.value)">
+              <input type="text" class="form-control" id="f-skill-name"
+                oninput="onFieldChange('skillName', this.value)">
             </div>
           </div>
 
-          <div style="font-size:0.75rem; color:#93c5fd; background:rgba(30,58,138,0.25); border-left:3px solid #3b82f6; padding:6px 10px; border-radius:0 4px 4px 0;" id="pattern-desc-box">
+          <div
+            style="font-size:0.75rem; color:#93c5fd; background:rgba(30,58,138,0.25); border-left:3px solid #3b82f6; padding:6px 10px; border-radius:0 4px 4px 0;"
+            id="pattern-desc-box">
             模式說明載入中...
           </div>
         </div>
@@ -793,12 +818,14 @@
           </div>
           <div class="form-group">
             <label>掉落概率 (0.0 ~ 1.0)</label>
-            <input type="number" step="0.05" class="form-control" id="f-drop-rate" oninput="onDropChange('dropRate', this.value)">
+            <input type="number" step="0.05" class="form-control" id="f-drop-rate"
+              oninput="onDropChange('dropRate', this.value)">
           </div>
         </div>
         <div class="form-group" style="margin-top:4px;">
           <label>掉落物品代碼 (Item ID)</label>
-          <input type="text" class="form-control" id="f-drop-item" placeholder="例如 food_steamed_bun, eq_knife_iron..." oninput="onDropChange('itemId', this.value)">
+          <input type="text" class="form-control" id="f-drop-item" placeholder="例如 food_steamed_bun, eq_knife_iron..."
+            oninput="onDropChange('itemId', this.value)">
         </div>
       </div>
     </main>
@@ -809,12 +836,14 @@
   <!-- 一鍵生成隨機角色 Modal -->
   <div id="modal-batch-chars" class="modal-overlay">
     <div class="modal-card">
-      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #24293d; padding-bottom:10px;">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #24293d; padding-bottom:10px;">
         <h2 style="font-size:1.05rem; color:#f8fafc;">✨ 一鍵生成隨機角色（《神龍大俠傳》《巫山傳》設定）</h2>
         <button class="btn" style="padding:4px 10px;" onclick="closeBatchCharModal()">✕ 關閉</button>
       </div>
 
-      <div style="background:#451a03; border:1px solid #b45309; color:#fde68a; padding:8px 12px; border-radius:6px; font-size:0.78rem;">
+      <div
+        style="background:#451a03; border:1px solid #b45309; color:#fde68a; padding:8px 12px; border-radius:6px; font-size:0.78rem;">
         ⚠️ <b>注意</b>：執行後將<b>清空並刪除目前全部原有角色</b>，依下方設定重新生成三大種族、等級不重疊且三族戰力平衡的全新角色庫。
       </div>
 
@@ -823,25 +852,30 @@
         <div class="grid-form" style="grid-template-columns: repeat(3, 1fr);">
           <div class="form-group">
             <label>👤 人類形態數 (1~10)</label>
-            <input type="number" class="form-control" id="batch-human-forms" value="5" min="1" max="10" oninput="updateBatchCharPreview()">
+            <input type="number" class="form-control" id="batch-human-forms" value="5" min="1" max="10"
+              oninput="updateBatchCharPreview()">
           </div>
           <div class="form-group">
             <label>🐺 野獸形態數 (1~10)</label>
-            <input type="number" class="form-control" id="batch-beast-forms" value="5" min="1" max="10" oninput="updateBatchCharPreview()">
+            <input type="number" class="form-control" id="batch-beast-forms" value="5" min="1" max="10"
+              oninput="updateBatchCharPreview()">
           </div>
           <div class="form-group">
             <label>👹 魔物形態數 (1~10)</label>
-            <input type="number" class="form-control" id="batch-monster-forms" value="5" min="1" max="10" oninput="updateBatchCharPreview()">
+            <input type="number" class="form-control" id="batch-monster-forms" value="5" min="1" max="10"
+              oninput="updateBatchCharPreview()">
           </div>
         </div>
         <div class="grid-form" style="grid-template-columns: repeat(2, 1fr); margin-top:4px;">
           <div class="form-group">
             <label>每個形態生成角色數 (1~5)</label>
-            <input type="number" class="form-control" id="batch-chars-per-form" value="2" min="1" max="5" oninput="updateBatchCharPreview()">
+            <input type="number" class="form-control" id="batch-chars-per-form" value="2" min="1" max="5"
+              oninput="updateBatchCharPreview()">
           </div>
           <div class="form-group">
             <label>世界等級上限 (10~100)</label>
-            <input type="number" class="form-control" id="batch-max-level" value="50" min="10" max="100" oninput="updateBatchCharPreview()">
+            <input type="number" class="form-control" id="batch-max-level" value="50" min="10" max="100"
+              oninput="updateBatchCharPreview()">
           </div>
         </div>
       </div>
@@ -853,7 +887,8 @@
 
       <div style="display:flex; justify-content:flex-end; gap:10px;">
         <button class="btn" onclick="closeBatchCharModal()">取消</button>
-        <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#fff;" onclick="executeBatchCharGeneration()">🚀 清空原角色並一鍵生成</button>
+        <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#fff;"
+          onclick="executeBatchCharGeneration()">🚀 清空原角色並一鍵生成</button>
       </div>
     </div>
   </div>
@@ -987,7 +1022,7 @@
               const opt = document.createElement('option');
               opt.value = f;
               opt.innerText = f === 'characters.json' ? `${f} (當前全角色庫)` :
-                             (f === 'characters_default.json' ? `${f} (官方基準庫)` : f);
+                (f === 'characters_default.json' ? `${f} (官方基準庫)` : f);
               select.appendChild(opt);
             });
             select.value = currentSaveFilename;
@@ -1382,7 +1417,7 @@
       const c = getCurrent();
       if (!c) return;
       if (charactersCatalog.length <= 1) {
-        alert('至少保留一組角色！');
+        showToast('至少保留一組角色！', false);
         return;
       }
       if (!confirm(`確定要刪除角色【${c.name}】嗎？`)) return;

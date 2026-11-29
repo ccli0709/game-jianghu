@@ -1207,9 +1207,9 @@
     // 指派與移除邏輯
     // ==========================================
     function assignSelectedMap() {
-      if (!selectedChunk) return alert('請先在世界地圖點選欲指派的區塊格！');
+      if (!selectedChunk) { showToast('請先在世界地圖點選欲指派的區塊格！', true); return; }
       const filename = document.getElementById('select-existing-map').value;
-      if (!filename) return alert('請選擇欲指派的區域地圖檔案！');
+      if (!filename) { showToast('請選擇欲指派的區域地圖檔案！', true); return; }
 
       const key = `${selectedChunk.x},${selectedChunk.y}`;
       worldData.cells[key] = {
@@ -1239,7 +1239,7 @@
     // 隨機生成區域地圖並指定使用 (Procedural Generator)
     // ==========================================
     async function generateAndAssignMap() {
-      if (!selectedChunk) return alert('請先選取目標區塊格！');
+      if (!selectedChunk) { showToast('請先選取目標區塊格！', true); return; }
 
       const biome = document.getElementById('gen-biome-select').value;
       const actualBiome = biome === 'RANDOM'
@@ -1269,7 +1269,7 @@
           await writable.close();
         }
       } catch (err) {
-        alert('儲存新生成地圖至專案失敗：' + err.message);
+        showToast('儲存新生成地圖至專案失敗：' + err.message, true);
         return;
       }
 
@@ -1543,18 +1543,23 @@
           return;
         }
       } catch (err) {
-        alert('保存世界地圖失敗：' + err.message);
+        showToast('保存世界地圖失敗：' + err.message, true);
         return;
       }
 
       showToast('目前為預覽模式，建議啟動 npm start 啟用直讀直寫');
     }
 
-    function showToast(msg) {
+    let toastTimer = null;
+    function showToast(msg, isError = false) {
       const t = document.getElementById('toast-bar');
       t.innerText = msg;
+      t.style.background = isError ? '#7f1d1d' : '';
+      t.style.borderColor = isError ? '#dc2626' : '';
+      t.style.color = isError ? '#fecaca' : '';
       t.style.display = 'block';
-      setTimeout(() => { t.style.display = 'none'; }, 4000);
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { t.style.display = 'none'; }, 4000);
     }
 
     // ==========================================
@@ -1823,13 +1828,13 @@
           });
 
           if (!res.ok) {
-            alert('批次儲存區域地圖失敗');
+            showToast('批次儲存區域地圖失敗', true);
             btn.disabled = false;
             return;
           }
           const resData = await res.json();
           if (typeof resData.writtenCount !== 'number') {
-            alert('⚠️ 偵測到後端伺服器尚未重啟（請重新執行 node server.js 以啟用批次寫入 API /api/maps/batch），本次操作已中止。');
+            showToast('⚠️ 偵測到後端伺服器尚未重啟（請重新執行 node server.js 以啟用批次寫入 API /api/maps/batch），本次操作已中止。', true);
             btn.disabled = false;
             return;
           }

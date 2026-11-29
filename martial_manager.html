@@ -469,12 +469,29 @@
     }
 
     /* 品質階級色標 */
-    .tier-white { color: #e4e4e7; }
-    .tier-green { color: #6ee7b7; }
-    .tier-purple { color: #c084fc; }
-    .tier-gold { color: #fde047; }
-    .tier-orange { color: #fdba74; }
-    .tier-red { color: #fca5a5; }
+    .tier-white {
+      color: #e4e4e7;
+    }
+
+    .tier-green {
+      color: #6ee7b7;
+    }
+
+    .tier-purple {
+      color: #c084fc;
+    }
+
+    .tier-gold {
+      color: #fde047;
+    }
+
+    .tier-orange {
+      color: #fdba74;
+    }
+
+    .tier-red {
+      color: #fca5a5;
+    }
 
     /* 彈窗 Modal */
     .modal-overlay {
@@ -500,7 +517,7 @@
       border-radius: 8px;
       padding: 20px;
       width: 520px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
       display: flex;
       flex-direction: column;
       gap: 12px;
@@ -528,7 +545,7 @@
       border-radius: 6px;
       font-size: 0.85rem;
       font-weight: 500;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
       display: none;
       z-index: 2000;
     }
@@ -563,15 +580,22 @@
 
     <!-- 操作動作列 -->
     <div class="header-actions">
-      <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#f3e8ff;" onclick="openBatchMartialsModal()">✨ 一鍵生成隨機武學心法</button>
-      <button class="btn" style="border-color:#d97706; color:#fde047;" onclick="confirmResetToDefault()">🔄 重設為 Default</button>
+      <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#f3e8ff;"
+        onclick="openBatchMartialsModal()">✨ 一鍵生成隨機武學心法</button>
+      <button class="btn" style="border-color:#d97706; color:#fde047;" onclick="confirmResetToDefault()">🔄 重設為
+        Default</button>
       <button class="btn btn-random" onclick="openRandomModal()">🎲 隨機武學建議</button>
       <button class="btn btn-primary" onclick="createNewMartial()">➕ 新增武學/心法</button>
-      <button class="btn" style="border-color:#ea580c; color:#fdba74;" onclick="window.location.href='item_manager.html'">💎 物品總管</button>
-      <button class="btn" style="border-color:#ec4899; color:#fbcfe8;" onclick="window.location.href='character_manager.html'">👾 角色總管</button>
-      <button class="btn" style="border-color:#059669; color:#a7f3d0;" onclick="window.location.href='world_editor.html'">🌍 世界地圖</button>
-      <button class="btn" style="border-color:#0284c7; color:#7dd3fc;" onclick="window.location.href='editor.html'">🗺️ 地圖編輯器</button>
-      <button class="btn" style="border-color:#38bdf8; color:#38bdf8;" onclick="window.location.href='index.html'">⚔️ 返回遊戲</button>
+      <button class="btn" style="border-color:#ea580c; color:#fdba74;"
+        onclick="window.location.href='item_manager.html'">💎 物品總管</button>
+      <button class="btn" style="border-color:#ec4899; color:#fbcfe8;"
+        onclick="window.location.href='character_manager.html'">👾 角色總管</button>
+      <button class="btn" style="border-color:#059669; color:#a7f3d0;"
+        onclick="window.location.href='world_editor.html'">🌍 世界地圖</button>
+      <button class="btn" style="border-color:#0284c7; color:#7dd3fc;" onclick="window.location.href='editor.html'">🗺️
+        地圖編輯器</button>
+      <button class="btn" style="border-color:#38bdf8; color:#38bdf8;" onclick="window.location.href='index.html'">⚔️
+        返回遊戲</button>
     </div>
   </header>
 
@@ -580,8 +604,9 @@
     <!-- 左側清單面板 -->
     <aside>
       <div class="filter-box">
-        <input type="text" id="filter-search" class="search-input" placeholder="🔍 搜尋武學名稱 / ID / 門派..." oninput="onFilterChange()">
-        
+        <input type="text" id="filter-search" class="search-input" placeholder="🔍 搜尋武學名稱 / ID / 門派..."
+          oninput="onFilterChange()">
+
         <!-- 類型切換 -->
         <div class="pill-group" id="type-pills">
           <div class="pill active" onclick="setTypeFilter('ALL')">全部類型</div>
@@ -716,8 +741,10 @@
           </div>
           <div class="curve-tools">
             <span style="font-size:0.75rem; color:var(--text-muted);">一鍵推演 20 級基準:</span>
-            <input type="number" id="quick-base-val" style="width:65px;" class="form-input" placeholder="初級數值" value="16">
-            <button class="btn btn-primary" onclick="quickCalculateCurve()" style="padding:3px 8px; font-size:0.72rem;">⚡ 自動平滑生成 20 級曲線</button>
+            <input type="number" id="quick-base-val" style="width:65px;" class="form-input" placeholder="初級數值"
+              value="16">
+            <button class="btn btn-primary" onclick="quickCalculateCurve()"
+              style="padding:3px 8px; font-size:0.72rem;">⚡ 自動平滑生成 20 級曲線</button>
           </div>
         </div>
 
@@ -811,16 +838,20 @@
       </p>
       <div class="form-group">
         <label class="form-label">每個「門派 × 分類 × 品質」組合生成數量（預設 1 項）</label>
-        <input type="number" id="batch-martial-count" class="form-input" value="1" min="1" max="5" oninput="updateBatchMartialsSummary()">
+        <input type="number" id="batch-martial-count" class="form-input" value="1" min="1" max="5"
+          oninput="updateBatchMartialsSummary()">
       </div>
       <label style="display:flex; align-items:center; gap:8px; font-size:0.8rem; color:#fde68a; cursor:pointer;">
         <input type="checkbox" id="batch-martial-clear" checked>
         <span>生成前清空目前武學庫中的舊有武學心法（推薦）</span>
       </label>
-      <div id="batch-martial-summary" style="font-size:0.78rem; color:#38bdf8; background:#0b0e17; border:1px solid #1e293b; padding:8px 10px; border-radius:6px;"></div>
+      <div id="batch-martial-summary"
+        style="font-size:0.78rem; color:#38bdf8; background:#0b0e17; border:1px solid #1e293b; padding:8px 10px; border-radius:6px;">
+      </div>
       <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:6px;">
         <button class="btn" onclick="closeBatchMartialsModal()">取消</button>
-        <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#fff;" onclick="executeBatchMartialsGeneration()">🚀 清空並一鍵生成</button>
+        <button class="btn" style="background:#581c87; border-color:#7e22ce; color:#fff;"
+          onclick="executeBatchMartialsGeneration()">🚀 清空並一鍵生成</button>
       </div>
     </div>
   </div>
@@ -917,7 +948,7 @@
               const opt = document.createElement('option');
               opt.value = f;
               opt.innerText = f === 'martials.json' ? `${f} (當前預設庫)` :
-                             (f === 'martials_default.json' ? `${f} (官方基準寶典)` : f);
+                (f === 'martials_default.json' ? `${f} (官方基準寶典)` : f);
               select.appendChild(opt);
             });
             if (currentSaveFilename && files.includes(currentSaveFilename)) {
@@ -1291,7 +1322,7 @@
     }
     async function confirmCreateNewSave() {
       let rawName = document.getElementById('inp-new-save-filename').value.trim();
-      if (!rawName) return alert('請輸入檔名！');
+      if (!rawName) { showToast('請輸入檔名！', false); return; }
       if (!rawName.endsWith('.json')) rawName += '.json';
 
       closeNewSaveModal();
@@ -1382,13 +1413,13 @@
       document.querySelectorAll('#sect-pills .pill').forEach(p => {
         const txt = p.innerText;
         const isMatch = (s === 'ALL' && txt.includes('全部')) ||
-                        (s === 'SHAOLIN' && txt.includes('少林')) ||
-                        (s === 'WUDANG' && txt.includes('武當')) ||
-                        (s === 'HUASHAN' && txt.includes('華山')) ||
-                        (s === 'GAIBANG' && txt.includes('丐幫')) ||
-                        (s === 'EMEI' && txt.includes('峨嵋')) ||
-                        (s === 'XIAOYAO' && txt.includes('逍遙')) ||
-                        (s === 'NEUTRAL' && txt.includes('散人'));
+          (s === 'SHAOLIN' && txt.includes('少林')) ||
+          (s === 'WUDANG' && txt.includes('武當')) ||
+          (s === 'HUASHAN' && txt.includes('華山')) ||
+          (s === 'GAIBANG' && txt.includes('丐幫')) ||
+          (s === 'EMEI' && txt.includes('峨嵋')) ||
+          (s === 'XIAOYAO' && txt.includes('逍遙')) ||
+          (s === 'NEUTRAL' && txt.includes('散人'));
         p.classList.toggle('active', isMatch);
       });
       renderSidebar();
