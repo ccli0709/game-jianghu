@@ -2339,7 +2339,7 @@
           maxLevel: 5,
           isBreakthroughPending: false,
           exp: 0,
-          maxExp: 100,
+          maxExp: 300,
           freeAttributePoints: 5, // 初始提供 5 點自由分配潛能點
           statuses: [],           // 當前狀態陣列 (暈眩、中毒、奮起、受傷等)
           sect: '尚未加入 (江湖散人)', // 門派：初始時尚未加入
@@ -3360,7 +3360,7 @@
           p.exp -= p.maxExp;
           p.level = (p.level || 1) + 1;
           p.freeAttributePoints = (p.freeAttributePoints || 0) + 5; // 升級獎勵 5 點自由潛能點
-          p.maxExp = Math.round(100 * Math.pow(1.28, p.level - 1));
+          p.maxExp = Math.round(300 * Math.pow(1.42, p.level - 1));
 
           // 境界突破與全滿氣血
           p.realm = typeof getCharacterRealmTitle === 'function' ? getCharacterRealmTitle(p.level) : '江湖豪俠';
@@ -3937,7 +3937,7 @@
           maxLevel: 5,
           isBreakthroughPending: false,
           exp: 0,
-          maxExp: 100,
+          maxExp: 300,
           freeAttributePoints: 5,
           statuses: [],
           sect: '尚未加入 (江湖散人)',
@@ -3958,7 +3958,7 @@
           currentMoveCost: 1,
           visualX: 7 * TILE_PX,
           visualY: 4 * TILE_PX,
-          attributes: { str: 20, agi: 20, con: 20, wis: 20, lck: 20, rep: 10, strain: 0 },
+          attributes: { str: 13, agi: 13, con: 13, wis: 13, lck: 10, rep: 10, strain: 0 },
           equipment: {
             weapon: {
               id: 'init_wpn_iron_sword',
@@ -4952,7 +4952,7 @@
           const defeatedEnemy = this.overworld.roamingEnemies[this.currentEnemyIndex];
           const isBoss = defeatedEnemy?.isBoss;
           const isEvoBoss = defeatedEnemy?.isEvolutionBoss;
-          const expGain = isEvoBoss ? 350 : (isBoss ? 180 : 65);
+          const expGain = isEvoBoss ? 250 : (isBoss ? 100 : 25);
           const silverGain = isEvoBoss ? 150 : (isBoss ? 80 : 35);
 
           this.addLog(`<span class="log-world">【大獲全勝】</span>敵手伏誅！搜得碎銀 ${silverGain} 兩。`);
