@@ -8,7 +8,7 @@
     "title": "緝拿浙西五虎餘黨",
     "difficulty": 1,
     "targetCount": 1,
-    "desc": "臨安府官道近來有「浙西五虎」餘孽攔路劫道，官府懸賞十方俠士前往清剿。",
+    "desc": "天目山外官道近來有「浙西五虎」餘孽攔路劫殺行商書生，官府懸賞十方俠士前往清剿。",
     "rewards": {
       "exp": 95,
       "gold": 65,
@@ -21,10 +21,10 @@
     "subType": "DELIVERY",
     "subTypeName": "江湖傳書",
     "icon": "📜",
-    "title": "天目山莊急件傳書",
+    "title": "急遞北伐密函予辛棄疾",
     "difficulty": 1,
     "targetCount": 1,
-    "desc": "西門莊主託付將一封密函火速送往忠義營，途中有金國細作窺伺，務必小心。",
+    "desc": "大內侍衛蘇子揚託付將韓太師親筆密信送往紹興府衙，途中有史黨爪牙窺伺，務必小心。",
     "rewards": {
       "exp": 95,
       "gold": 65,
@@ -40,11 +40,11 @@
     "title": "追查太湖七十二洞天奇石",
     "difficulty": 2,
     "targetCount": 1,
-    "desc": "開封府總捕馬雲龍委託追查遺失的太湖仙石線索，據傳石屑落於江南水畔。",
+    "desc": "開封府總捕馬雲龍委託追查禁宮失竊的太湖仙石與「青苗玉」下落，據傳線索指向石清泉門人。",
     "rewards": {
       "exp": 140,
       "gold": 100,
-      "itemId": "med_xiaohuan_pill"
+      "itemId": "def_medicine_com_3_ixet"
     }
   },
   {
@@ -53,10 +53,10 @@
     "subType": "BOUNTY",
     "subTypeName": "緝拿除惡",
     "icon": "⚔️",
-    "title": "清剿黑水寨悍匪",
+    "title": "清剿高郵黑店金廷眼線",
     "difficulty": 2,
     "targetCount": 1,
-    "desc": "黑水寨盜匪頻頻劫掠過往商隊，當地商會聯合出資招募俠客討伐寨主。",
+    "desc": "運河高郵段有處黑店專以迷香放倒過往俠客拷問情報，當地商會集資招募義士剷除此害。",
     "rewards": {
       "exp": 140,
       "gold": 100,
@@ -69,13 +69,13 @@
     "subType": "ESCORT",
     "subTypeName": "護送押鏢",
     "icon": "🛡️",
-    "title": "護送忠義營軍餉赴開封",
-    "difficulty": 3,
+    "title": "護送川江幫商船過巫峽",
+    "difficulty": 2,
     "targetCount": 1,
-    "desc": "抗金前線急需軍糧銀兩，忠義營招募武林好手護送鏢車穿越荒丘密林。",
+    "desc": "川江幫錢夫子招募護衛隨樓船穿越三峽險灘，防範集仙峰「龍女」及湖匪暗算船夫。",
     "rewards": {
-      "exp": 185,
-      "gold": 135,
+      "exp": 140,
+      "gold": 100,
       "itemId": null
     }
   },
@@ -85,14 +85,14 @@
     "subType": "EXPLORE",
     "subTypeName": "秘境探查",
     "icon": "🧭",
-    "title": "探查巫山十二峰瘴氣源頭",
+    "title": "調查巫山十二峰瘴氣毒蟲源",
     "difficulty": 3,
     "targetCount": 1,
-    "desc": "巴蜀巫山近來瘴氣瀰漫，傳聞七十二洞妖道在深谷祭煉毒物，亟待俠士查明。",
+    "desc": "巴蜀巫山藥王廟與巫女祠近來毒蟲肆虐，縣令朱逢春急請俠士查明「霸王倒」毒藥來源。",
     "rewards": {
       "exp": 185,
       "gold": 135,
-      "itemId": "med_qingxin_pill"
+      "itemId": "def_medicine_rar_2_qvkw"
     }
   },
   {
@@ -101,58 +101,58 @@
     "subType": "BOUNTY",
     "subTypeName": "緝拿除惡",
     "icon": "⚔️",
-    "title": "截擊塞外三絕密探",
-    "difficulty": 4,
-    "targetCount": 2,
-    "desc": "塞外三絕「地絕腿、火絕掌、風絕棍」門下煞星潛入中原，務必將其阻截於邊陲。",
+    "title": "清理門戶：緝拿丐幫叛徒晉五",
+    "difficulty": 3,
+    "targetCount": 1,
+    "desc": "丐幫七袋弟子「四眼犬」晉五暗通金廷、洩漏河南總舵機密，黑玉龍懸賞清理門戶！",
     "rewards": {
-      "exp": 230,
-      "gold": 170,
-      "itemId": "wpn_cold_iron_sword"
+      "exp": 185,
+      "gold": 135,
+      "itemId": null
     }
   },
   {
     "id": "quest_def_8",
     "entryType": "QUEST",
-    "subType": "EXPLORE",
-    "subTypeName": "秘境探查",
-    "icon": "🧭",
-    "title": "破除石窟古墓陰煞",
-    "difficulty": 4,
-    "targetCount": 2,
-    "desc": "古墓深處傳出妖異嘯聲，附近鄉民人心惶惶，懸賞高人入內鎮壓陰煞魔靈。",
+    "subType": "ESCORT",
+    "subTypeName": "護送押鏢",
+    "icon": "🛡️",
+    "title": "護送重傷鑄匠黃中天返汴京",
+    "difficulty": 3,
+    "targetCount": 1,
+    "desc": "內廷鑄造大匠黃中天在碧石山莊遇襲負傷，急需護送其避開遼國斡兀爾追兵安全回京。",
     "rewards": {
-      "exp": 230,
-      "gold": 170,
+      "exp": 185,
+      "gold": 135,
       "itemId": null
     }
   },
   {
     "id": "quest_def_9",
     "entryType": "QUEST",
-    "subType": "BOUNTY",
-    "subTypeName": "緝拿除惡",
-    "icon": "⚔️",
-    "title": "討伐巫山九幽魔魁",
-    "difficulty": 5,
-    "targetCount": 2,
-    "desc": "巫山絕頂出現九幽煞魔肆虐，正道群雄齊聚號召絕頂高手前往誅魔衛道。",
+    "subType": "DELIVERY",
+    "subTypeName": "江湖傳書",
+    "icon": "📜",
+    "title": "白虎巴人部落求援書",
+    "difficulty": 3,
+    "targetCount": 1,
+    "desc": "南陽戰事吃緊，姬瑤花委託身手矯健之士深入巴人部落傳信，請酋長出兵馳援小溫侯。",
     "rewards": {
-      "exp": 275,
-      "gold": 205,
-      "itemId": "arm_jade_pendant"
+      "exp": 185,
+      "gold": 135,
+      "itemId": null
     }
   },
   {
     "id": "quest_def_10",
     "entryType": "QUEST",
-    "subType": "ESCORT",
-    "subTypeName": "護送押鏢",
-    "icon": "🛡️",
-    "title": "護送神劍山莊秘寶入京",
+    "subType": "EXPLORE",
+    "subTypeName": "秘境探查",
+    "icon": "🧭",
+    "title": "探查太乙觀失竊心法秘籍",
     "difficulty": 3,
     "targetCount": 1,
-    "desc": "神劍山莊邵莊主欲將傳世寶匣送往臨安，沿途各路綠林虎視眈眈。",
+    "desc": "九華山太乙觀紫府真人坐化後，寫有下任住持之名的心法秘籍不翼而飛，請赴聖女祠一帶追查。",
     "rewards": {
       "exp": 185,
       "gold": 135,
@@ -162,13 +162,125 @@
   {
     "id": "quest_def_11",
     "entryType": "QUEST",
+    "subType": "BOUNTY",
+    "subTypeName": "緝拿除惡",
+    "icon": "⚔️",
+    "title": "截擊塞外三絕探馬先鋒",
+    "difficulty": 4,
+    "targetCount": 2,
+    "desc": "「地絕腿、火絕掌、風絕棍」塞外三絕門下煞星潛入中原刺探軍情，務必將其阻截於邊陲。",
+    "rewards": {
+      "exp": 230,
+      "gold": 170,
+      "itemId": "def_melee_rar_2_pe2w"
+    }
+  },
+  {
+    "id": "quest_def_12",
+    "entryType": "QUEST",
+    "subType": "ESCORT",
+    "subTypeName": "護送押鏢",
+    "icon": "🛡️",
+    "title": "護送黑纓軍軍糧馳援石佛寺",
+    "difficulty": 4,
+    "targetCount": 2,
+    "desc": "建炎寒冬南陽告急，小溫侯急需糧草兵甲支援石佛寺三道防線，沿途須防金軍游騎劫掠。",
+    "rewards": {
+      "exp": 230,
+      "gold": 170,
+      "itemId": null
+    }
+  },
+  {
+    "id": "quest_def_13",
+    "entryType": "QUEST",
+    "subType": "EXPLORE",
+    "subTypeName": "秘境探查",
+    "icon": "🧭",
+    "title": "勘探和尚原「烏金」煤脈與地氣",
+    "difficulty": 4,
+    "targetCount": 2,
+    "desc": "和尚原吳玠大營急需禦寒燃料與竹砲火藥，隨石清泉深入山窟勘探煤脈並防範山中毒氣。",
+    "rewards": {
+      "exp": 230,
+      "gold": 170,
+      "itemId": "def_armor_unc_1_j3wn"
+    }
+  },
+  {
+    "id": "quest_def_14",
+    "entryType": "QUEST",
+    "subType": "BOUNTY",
+    "subTypeName": "緝拿除惡",
+    "icon": "⚔️",
+    "title": "討伐鄱陽湖水寇海龍王",
+    "difficulty": 4,
+    "targetCount": 2,
+    "desc": "鄱陽湖霸「海龍王」夜間鑿沉白鹿洞書院樓船，江湖義士聯手發起討伐清剿。",
+    "rewards": {
+      "exp": 230,
+      "gold": 170,
+      "itemId": null
+    }
+  },
+  {
+    "id": "quest_def_15",
+    "entryType": "QUEST",
     "subType": "DELIVERY",
     "subTypeName": "江湖傳書",
     "icon": "📜",
-    "title": "送達抗金密報予辛將軍",
+    "title": "臨安密道營救柔福公主密報",
+    "difficulty": 4,
+    "targetCount": 2,
+    "desc": "登龍峰方攀龍繪就臨安地下陶管水道路線圖，急需送交大理寺義士以營救蒙冤之人。",
+    "rewards": {
+      "exp": 230,
+      "gold": 170,
+      "itemId": null
+    }
+  },
+  {
+    "id": "quest_def_16",
+    "entryType": "QUEST",
+    "subType": "BOUNTY",
+    "subTypeName": "緝拿除惡",
+    "icon": "⚔️",
+    "title": "徂徠山阻擊黑鷹連環堡精銳",
+    "difficulty": 5,
+    "targetCount": 2,
+    "desc": "千手連環張賓與金國平南王完顏肅仁調遣精銳圍攻徂徠山，急召天下絕頂高手馳援破圍！",
+    "rewards": {
+      "exp": 275,
+      "gold": 205,
+      "itemId": "def_melee_epi_2_fa7p"
+    }
+  },
+  {
+    "id": "quest_def_17",
+    "entryType": "QUEST",
+    "subType": "EXPLORE",
+    "subTypeName": "秘境探查",
+    "icon": "🧭",
+    "title": "東海飛魚島追查失蹤艨艟斗艦",
+    "difficulty": 5,
+    "targetCount": 2,
+    "desc": "太湖天機府新造的三艘艨艟斗艦離奇失蹤，傳聞已落入東海飛魚島與雷神島海盜之手。",
+    "rewards": {
+      "exp": 275,
+      "gold": 205,
+      "itemId": "def_medicine_epi_1_lc05"
+    }
+  },
+  {
+    "id": "quest_def_18",
+    "entryType": "QUEST",
+    "subType": "ESCORT",
+    "subTypeName": "護送押鏢",
+    "icon": "🛡️",
+    "title": "護送太乙觀「秀」字輩弟子出峽",
     "difficulty": 2,
     "targetCount": 1,
-    "desc": "江南義軍探得金軍動向，急需身法敏捷的俠士將密報送達前方大營。",
+    "desc": "太乙觀弟子下山追經卻在巫峽屢遭暗算，請護送其平安渡過巴東官船渡。",
     "rewards": {
       "exp": 140,
       "gold": 100,
@@ -176,15 +288,31 @@
     }
   },
   {
-    "id": "quest_def_12",
+    "id": "quest_def_19",
+    "entryType": "QUEST",
+    "subType": "DELIVERY",
+    "subTypeName": "江湖傳書",
+    "icon": "📜",
+    "title": "揚州二十四橋尋簫傳信",
+    "difficulty": 2,
+    "targetCount": 1,
+    "desc": "獨孤雪託付將一封家書帶往揚州二十四橋，於月夜尋訪「天涯怪客」東方明。",
+    "rewards": {
+      "exp": 140,
+      "gold": 100,
+      "itemId": null
+    }
+  },
+  {
+    "id": "quest_def_20",
     "entryType": "QUEST",
     "subType": "BOUNTY",
     "subTypeName": "緝拿除惡",
     "icon": "⚔️",
-    "title": "除盡長白雪域嗜血妖獸",
+    "title": "清查南陽城內洩密金探",
     "difficulty": 5,
     "targetCount": 2,
-    "desc": "北方雪域連日暴雪，山中異變巨獸下山傷人，當地獵戶集資重賞求助。",
+    "desc": "朱逢春射落洩密信鴿後發現城內尚有金廷暗樁，須配合嚴知州逐一拔除頑敵。",
     "rewards": {
       "exp": 275,
       "gold": 205,
@@ -197,14 +325,14 @@
     "eventCategory": "TREASURE",
     "eventCategoryName": "意外拾財",
     "icon": "🪙",
-    "title": "破廟佛龕拾獲碎銀",
+    "title": "破廟佛龕拾獲江湖盤纏",
     "triggerTerrains": [
       "PLAINS",
       "HILLS",
       "ALL"
     ],
     "weight": 10,
-    "desc": "途經荒廢山神廟避雨時，在傾頹香案下發現前人遺落的銅錢碎銀。",
+    "desc": "途經荒廢山神廟避雨時，在傾頹香案下發現前人遺落的銅錢碎銀與半截蠟燭。",
     "effects": {
       "expDelta": 0,
       "goldDelta": 18,
@@ -218,13 +346,13 @@
     "eventCategory": "TREASURE",
     "eventCategoryName": "意外拾財",
     "icon": "🪙",
-    "title": "官道拾得商旅遺落錢袋",
+    "title": "五十里鋪官道拾得遺落錦囊",
     "triggerTerrains": [
       "PLAINS",
       "ALL"
     ],
     "weight": 10,
-    "desc": "官道泥轍旁躺著一只錦囊錢袋，四顧無人認領，姑且收入行囊權作盤纏。",
+    "desc": "官道泥轍旁躺著一只逃難商旅遺落的錦囊錢袋，四顧無人認領，姑且收入行囊權作盤纏。",
     "effects": {
       "expDelta": 0,
       "goldDelta": 26,
@@ -238,16 +366,16 @@
     "eventCategory": "TREASURE",
     "eventCategoryName": "意外拾財",
     "icon": "🪙",
-    "title": "枯井古匣尋獲金葉",
+    "title": "舍身崖石洞尋獲前輩遺囊",
     "triggerTerrains": [
-      "FOREST",
+      "MOUNTAIN",
       "HILLS"
     ],
     "weight": 10,
-    "desc": "在枯藤纏繞的古井石縫中摸出一只銅匣，內藏數片前朝金葉與半頁殘札。",
+    "desc": "在靈虛大師當年駐足的荒僻岩縫中摸出一只舊皮囊，內藏數片前朝金葉與殘破心法札記。",
     "effects": {
-      "expDelta": 10,
-      "goldDelta": 40,
+      "expDelta": 15,
+      "goldDelta": 42,
       "hpDelta": 0,
       "statusEffect": null
     }
@@ -255,20 +383,19 @@
   {
     "id": "event_def_4",
     "entryType": "EVENT",
-    "eventCategory": "EPIPHANY",
-    "eventCategoryName": "江湖頓悟",
-    "icon": "💡",
-    "title": "摩挲太湖奇石參透勁道",
+    "eventCategory": "TREASURE",
+    "eventCategoryName": "意外拾財",
+    "icon": "🪙",
+    "title": "巴東渡口退潮拾獲沉船銀錠",
     "triggerTerrains": [
       "PLAINS",
-      "HILLS",
-      "ALL"
+      "SWAMP"
     ],
     "weight": 10,
-    "desc": "路見一塊宛如「七十二洞天」的太湖靈石，觀其孔竅氣流迴轉，忽然悟出運勁新法！",
+    "desc": "江水退潮時在礁石縫間發現川江幫沉船遺落的碎銀小錠，擦去泥沙收入囊中。",
     "effects": {
-      "expDelta": 45,
-      "goldDelta": 0,
+      "expDelta": 0,
+      "goldDelta": 34,
       "hpDelta": 0,
       "statusEffect": null
     }
@@ -276,20 +403,19 @@
   {
     "id": "event_def_5",
     "entryType": "EVENT",
-    "eventCategory": "EPIPHANY",
-    "eventCategoryName": "江湖頓悟",
-    "icon": "💡",
-    "title": "遙望巫山雲霧心生頓悟",
+    "eventCategory": "TREASURE",
+    "eventCategoryName": "意外拾財",
+    "icon": "🪙",
+    "title": "碧石山莊廢墟尋得鍛造碎金",
     "triggerTerrains": [
-      "MOUNTAIN",
       "HILLS",
-      "ALL"
+      "DESERT"
     ],
     "weight": 10,
-    "desc": "立於峭壁看雲海翻湧聚散無常，心境豁然開朗，內息修為精進一籌。",
+    "desc": "於戰火焚毀的山莊匠房灰燼中翻出一塊未熔盡的赤金錠，價值不菲。",
     "effects": {
-      "expDelta": 60,
-      "goldDelta": 0,
+      "expDelta": 10,
+      "goldDelta": 38,
       "hpDelta": 0,
       "statusEffect": null
     }
@@ -300,15 +426,16 @@
     "eventCategory": "EPIPHANY",
     "eventCategoryName": "江湖頓悟",
     "icon": "💡",
-    "title": "茶棚聽聞神龍大俠事蹟有感",
+    "title": "絕谷觀千年靈蟒悟出「神龍擺尾」",
     "triggerTerrains": [
-      "PLAINS",
-      "FOREST"
+      "MOUNTAIN",
+      "HILLS",
+      "ALL"
     ],
     "weight": 10,
-    "desc": "憶起江湖流傳「俠之大者、泰山崩於前而色不改」之語，胸中豪氣頓生！",
+    "desc": "深山之中見黑蟒盤旋甩尾、勁氣呼嘯如雷，驀然悟出凌空連環腿法精義，修為大進！",
     "effects": {
-      "expDelta": 35,
+      "expDelta": 55,
       "goldDelta": 0,
       "hpDelta": 0,
       "statusEffect": null
@@ -317,121 +444,284 @@
   {
     "id": "event_def_7",
     "entryType": "EVENT",
-    "eventCategory": "HAZARD",
-    "eventCategoryName": "險地受創",
-    "icon": "⚠️",
-    "title": "崎嶇荒丘失足滾落碎石坡",
-    "triggerTerrains": [
-      "HILLS",
-      "MOUNTAIN"
-    ],
-    "weight": 10,
-    "desc": "山道碎石鬆動，一時腳下打滑跌入淺溝，雖勉強撐住卻擦傷筋骨。",
-    "effects": {
-      "expDelta": 5,
-      "goldDelta": 0,
-      "hpDelta": -18,
-      "statusEffect": "WOUNDED"
-    }
-  },
-  {
-    "id": "event_def_8",
-    "entryType": "EVENT",
-    "eventCategory": "HAZARD",
-    "eventCategoryName": "險地受創",
-    "icon": "⚠️",
-    "title": "密林瘴霧誤觸毒荊棘",
-    "triggerTerrains": [
-      "FOREST",
-      "SWAMP"
-    ],
-    "weight": 10,
-    "desc": "黑風密林霧氣濃厚，撥開枝葉時不慎被帶毒荊棘劃破衣袖。",
-    "effects": {
-      "expDelta": 0,
-      "goldDelta": 0,
-      "hpDelta": -14,
-      "statusEffect": "POISONED"
-    }
-  },
-  {
-    "id": "event_def_9",
-    "entryType": "EVENT",
-    "eventCategory": "HAZARD",
-    "eventCategoryName": "險地受創",
-    "icon": "⚠️",
-    "title": "戈壁暗風飛沙割面",
-    "triggerTerrains": [
-      "DESERT",
-      "HILLS"
-    ],
-    "weight": 10,
-    "desc": "大漠驟起狂風捲起碎石砂礫，迎面撲來令人皮肉生痛，耗損不少氣血。",
-    "effects": {
-      "expDelta": 0,
-      "goldDelta": 0,
-      "hpDelta": -15,
-      "statusEffect": null
-    }
-  },
-  {
-    "id": "event_def_10",
-    "entryType": "EVENT",
-    "eventCategory": "HAZARD",
-    "eventCategoryName": "險地受創",
-    "icon": "⚠️",
-    "title": "暗夜林間誤踩獵戶捕獸夾",
-    "triggerTerrains": [
-      "FOREST"
-    ],
-    "weight": 10,
-    "desc": "草叢深處暗藏鏽鐵獸夾，一時未察踏個正著，痛徹心扉！",
-    "effects": {
-      "expDelta": 0,
-      "goldDelta": 0,
-      "hpDelta": -22,
-      "statusEffect": "WOUNDED"
-    }
-  },
-  {
-    "id": "event_def_11",
-    "entryType": "EVENT",
-    "eventCategory": "ENCOUNTER",
-    "eventCategoryName": "偶遇善緣",
-    "icon": "🍵",
-    "title": "遇見雲遊郎中贈藥療傷",
-    "triggerTerrains": [
-      "ALL",
-      "PLAINS",
-      "FOREST"
-    ],
-    "weight": 10,
-    "desc": "一位背著藥簍的老醫見你風塵僕僕，隨手贈予一碗清熱草藥湯並指點穴位。",
-    "effects": {
-      "expDelta": 15,
-      "goldDelta": 0,
-      "hpDelta": 25,
-      "statusEffect": null
-    }
-  },
-  {
-    "id": "event_def_12",
-    "entryType": "EVENT",
-    "eventCategory": "ENCOUNTER",
-    "eventCategoryName": "偶遇善緣",
-    "icon": "🍵",
-    "title": "忠義營斥候分贈乾糧飲水",
+    "eventCategory": "EPIPHANY",
+    "eventCategoryName": "江湖頓悟",
+    "icon": "💡",
+    "title": "摩挲太湖奇石參透飛石勁道",
     "triggerTerrains": [
       "PLAINS",
       "HILLS",
       "ALL"
     ],
     "weight": 10,
-    "desc": "途中遇見南宋忠義營巡哨義士，彼此交換江湖情報並贈予些許盤纏乾糧。",
+    "desc": "路見一塊宛如「七十二洞天」的太湖靈石，觀其孔竅迴風之理，忽然悟出精妙發勁法門！",
+    "effects": {
+      "expDelta": 45,
+      "goldDelta": 0,
+      "hpDelta": 0,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_8",
+    "entryType": "EVENT",
+    "eventCategory": "EPIPHANY",
+    "eventCategoryName": "江湖頓悟",
+    "icon": "💡",
+    "title": "聖女祠夜觀巫山雲雨有所頓悟",
+    "triggerTerrains": [
+      "MOUNTAIN",
+      "ALL"
+    ],
+    "weight": 10,
+    "desc": "立於聖女祠廊下看雲霧聚散無常，思及「寂滅」與「至情」並立之道，心境豁然開朗。",
+    "effects": {
+      "expDelta": 60,
+      "goldDelta": 0,
+      "hpDelta": 0,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_9",
+    "entryType": "EVENT",
+    "eventCategory": "EPIPHANY",
+    "eventCategoryName": "江湖頓悟",
+    "icon": "💡",
+    "title": "月夜聞天涯怪客白玉簫聲",
+    "triggerTerrains": [
+      "PLAINS",
+      "FOREST"
+    ],
+    "weight": 10,
+    "desc": "夜半忽聞二十四橋方向傳來蒼涼簫韻，隨韻調息竟令體內滯澀經脈暢通不少！",
+    "effects": {
+      "expDelta": 40,
+      "goldDelta": 0,
+      "hpDelta": 0,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_10",
+    "entryType": "EVENT",
+    "eventCategory": "EPIPHANY",
+    "eventCategoryName": "江湖頓悟",
+    "icon": "💡",
+    "title": "遇武痴強行拆招三百回",
+    "triggerTerrains": [
+      "PLAINS",
+      "HILLS",
+      "MOUNTAIN"
+    ],
+    "weight": 10,
+    "desc": "紅袍老胖子「武痴」突然跳出攔路過招，雖被打得氣喘吁吁，實戰經驗與戰意卻暴漲！",
+    "effects": {
+      "expDelta": 65,
+      "goldDelta": 0,
+      "hpDelta": -10,
+      "statusEffect": "INSPIRED"
+    }
+  },
+  {
+    "id": "event_def_11",
+    "entryType": "EVENT",
+    "eventCategory": "HAZARD",
+    "eventCategoryName": "險地受創",
+    "icon": "⚠️",
+    "title": "亂石陣中遭「飛石問路」擦傷",
+    "triggerTerrains": [
+      "HILLS",
+      "MOUNTAIN"
+    ],
+    "weight": 10,
+    "desc": "誤入聖泉峰亂石陣，幾枚帶旋轉勁力的碎石從死角彈射而來，雖勉強閃避仍擦傷筋骨。",
+    "effects": {
+      "expDelta": 12,
+      "goldDelta": 0,
+      "hpDelta": -18,
+      "statusEffect": "WOUNDED"
+    }
+  },
+  {
+    "id": "event_def_12",
+    "entryType": "EVENT",
+    "eventCategory": "HAZARD",
+    "eventCategoryName": "險地受創",
+    "icon": "⚠️",
+    "title": "起雲峰林間誤觸五毒飛蠓",
+    "triggerTerrains": [
+      "FOREST",
+      "SWAMP"
+    ],
+    "weight": 10,
+    "desc": "林間腐藤忽然湧出一團五毒飛蠓，一時不及掩鼻，頓覺手臂麻癢中了微毒。",
+    "effects": {
+      "expDelta": 0,
+      "goldDelta": 0,
+      "hpDelta": -16,
+      "statusEffect": "POISONED"
+    }
+  },
+  {
+    "id": "event_def_13",
+    "entryType": "EVENT",
+    "eventCategory": "HAZARD",
+    "eventCategoryName": "險地受創",
+    "icon": "⚠️",
+    "title": "高郵黑店誤飲混濁迷藥水酒",
+    "triggerTerrains": [
+      "PLAINS",
+      "HILLS"
+    ],
+    "weight": 10,
+    "desc": "在荒野草屋歇腳時不慎喝下半碗動過手腳的渾酒，強運內力逼出藥性卻震傷肺腑。",
+    "effects": {
+      "expDelta": 8,
+      "goldDelta": 0,
+      "hpDelta": -15,
+      "statusEffect": "WOUNDED"
+    }
+  },
+  {
+    "id": "event_def_14",
+    "entryType": "EVENT",
+    "eventCategory": "HAZARD",
+    "eventCategoryName": "險地受創",
+    "icon": "⚠️",
+    "title": "戈壁風沙暗遇金兵流矢",
+    "triggerTerrains": [
+      "DESERT",
+      "SNOW"
+    ],
+    "weight": 10,
+    "desc": "風雪大漠之中遭遇金軍游騎遠射流矢，急忙閃避仍被箭羽劃破肩甲！",
+    "effects": {
+      "expDelta": 0,
+      "goldDelta": 0,
+      "hpDelta": -20,
+      "statusEffect": "WOUNDED"
+    }
+  },
+  {
+    "id": "event_def_15",
+    "entryType": "EVENT",
+    "eventCategory": "HAZARD",
+    "eventCategoryName": "險地受創",
+    "icon": "⚠️",
+    "title": "迷魂花陣與釣絲空襲驚魂",
+    "triggerTerrains": [
+      "FOREST",
+      "SWAMP"
+    ],
+    "weight": 10,
+    "desc": "行經濃霧峽林忽聞奇異異香，頭暈之際樹梢甩下銀白釣絲與梅花針，驚險逃脫！",
+    "effects": {
+      "expDelta": 10,
+      "goldDelta": 0,
+      "hpDelta": -14,
+      "statusEffect": "POISONED"
+    }
+  },
+  {
+    "id": "event_def_16",
+    "entryType": "EVENT",
+    "eventCategory": "ENCOUNTER",
+    "eventCategoryName": "偶遇善緣",
+    "icon": "🍵",
+    "title": "醉仙黑玉龍索酒指點身法",
+    "triggerTerrains": [
+      "ALL",
+      "PLAINS"
+    ],
+    "weight": 10,
+    "desc": "街角遇見抱著烏鐵酒葫蘆的老丐黑玉龍，花 10 兩碎銀請他痛飲一番，換得幾句受用無窮的步法提點。",
+    "effects": {
+      "expDelta": 30,
+      "goldDelta": -10,
+      "hpDelta": 20,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_17",
+    "entryType": "EVENT",
+    "eventCategory": "ENCOUNTER",
+    "eventCategoryName": "偶遇善緣",
+    "icon": "🍵",
+    "title": "松巒峰藥師羅山贈服清心散",
+    "triggerTerrains": [
+      "MOUNTAIN",
+      "FOREST",
+      "ALL"
+    ],
+    "weight": 10,
+    "desc": "偶遇背著藥王鋤的古怪郎中，雖嘴上說絕不白救人，仍隨手丟來一包清心草藥療傷。",
+    "effects": {
+      "expDelta": 15,
+      "goldDelta": 0,
+      "hpDelta": 30,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_18",
+    "entryType": "EVENT",
+    "eventCategory": "ENCOUNTER",
+    "eventCategoryName": "偶遇善緣",
+    "icon": "🍵",
+    "title": "小溫侯黑纓軍斥候分贈乾糧",
+    "triggerTerrains": [
+      "PLAINS",
+      "HILLS",
+      "SNOW"
+    ],
+    "weight": 10,
+    "desc": "途遇隆中黑纓軍巡哨義士，彼此互通抗金軍情並獲贈上好行軍乾糧與盤纏。",
     "effects": {
       "expDelta": 20,
-      "goldDelta": 10,
-      "hpDelta": 15,
+      "goldDelta": 12,
+      "hpDelta": 18,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_19",
+    "entryType": "EVENT",
+    "eventCategory": "ENCOUNTER",
+    "eventCategoryName": "偶遇善緣",
+    "icon": "🍵",
+    "title": "白虎巴人獵手指引捷徑贈藥酒",
+    "triggerTerrains": [
+      "MOUNTAIN",
+      "FOREST"
+    ],
+    "weight": 10,
+    "desc": "幾名穿獸皮的白虎巴人壯漢見你面善，熱情指引隱秘山徑並分飲一碗壯骨藥酒。",
+    "effects": {
+      "expDelta": 25,
+      "goldDelta": 0,
+      "hpDelta": 22,
+      "statusEffect": null
+    }
+  },
+  {
+    "id": "event_def_20",
+    "entryType": "EVENT",
+    "eventCategory": "ENCOUNTER",
+    "eventCategoryName": "偶遇善緣",
+    "icon": "🍵",
+    "title": "偶遇孫小香與太乙觀義診施藥",
+    "triggerTerrains": [
+      "PLAINS",
+      "ALL"
+    ],
+    "weight": 10,
+    "desc": "浙西難民棚外遇見太乙觀道士與峨眉女弟子施藥救人，幫忙照料傷患後獲贈回氣丹藥與謝禮。",
+    "effects": {
+      "expDelta": 18,
+      "goldDelta": 8,
+      "hpDelta": 25,
       "statusEffect": null
     }
   }

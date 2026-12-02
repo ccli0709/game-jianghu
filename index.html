@@ -15,6 +15,7 @@
   <script src="src/core/ItemGenerator.js"></script>
   <script src="src/core/MartialGenerator.js"></script>
   <script src="src/core/CharacterGenerator.js"></script>
+  <script src="src/core/StoryCorpus.js"></script>
   <script src="src/core/QuestEventGenerator.js"></script>
   <style>
     * {
@@ -1731,6 +1732,14 @@
         <div class="tip-box">
           <span>腳下地貌: <b id="ow-tip-name" style="color:#6ee7b7;">平原官道</b></span>
           <span>行路耗時: <b id="ow-tip-cost" style="color:#fbbf24;">1 小時</b></span>
+        </div>
+
+        <div id="main-story-box" style="background:#141726; border:1px solid #334155; border-left:3px solid #f59e0b; border-radius:6px; padding:10px 12px; margin-bottom:10px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+            <span id="main-story-title" style="font-size:0.84rem; font-weight:bold; color:#fde047;">📖 主線・載入中...</span>
+            <button class="btn" style="padding:3px 8px; font-size:0.7rem; border-color:#f59e0b; color:#fde68a;" onclick="openMainStoryModal()">章節劇情</button>
+          </div>
+          <div id="main-story-objective" style="font-size:0.76rem; color:#cbd5e1; line-height:1.45;"></div>
         </div>
 
         <div id="quest-status" style="font-size:0.84rem; color:#94a3b8; line-height:1.5;">
@@ -3638,6 +3647,7 @@
 
           const lighting = this.clock.getLighting();
           document.getElementById('ui-lighting-tag').innerText = lighting.isNight ? `☽ ${lighting.name}` : `☼ ${lighting.name}`;
+          this.updateMainStoryUI();
         } else {
           modeTag.innerText = '戰術小地圖交鋒';
           modeTag.className = 'mode-tag tag-battle';
@@ -3797,10 +3807,18 @@
         // 險惡地形 (荒丘 id=5, 密林 id=2) 觸發率略高，基準約 18%
         const isHarsh = destTile.id === 5 || destTile.id === 2;
         const triggerProb = isHarsh ? 0.24 : 0.15;
-        if (Math.random() > triggerProb) return;
-
         const terrainKey = Object.keys(DEFAULT_OVERWORLD_DATA.terrainDefs)
           .find(k => DEFAULT_OVERWORLD_DATA.terrainDefs[k].id === destTile.id) || 'PLAINS';
+
+        if (Math.random() > triggerProb) {
+          if (typeof StoryCorpus !== 'undefined' && Math.random() < 0.14) {
+            const flavor = StoryCorpus.pickRandomExploreFlavor(terrainKey);
+            if (flavor && flavor.text) {
+              this.addLog(`<span class="log-world">【江湖見聞】</span>${flavor.text}`);
+            }
+          }
+          return;
+        }
 
         const matching = pool.filter(ev => {
           const ts = ev.triggerTerrains || ['ALL'];
@@ -4151,7 +4169,8 @@
             }
           ],
           learnedCultivations: [],
-          learnedMartials: []
+          learnedMartials: [],
+          mainStory: { chapterIndex: 0, progress: 0, completedAll: false }
         };
 
         // 7. 組合完整獨立存檔封包
@@ -4201,6 +4220,9 @@
 
         // 固化數據注入引擎
         this.player = saveData.player;
+        if (!this.player.mainStory) {
+          this.player.mainStory = { chapterIndex: 0, progress: 0, completedAll: false };
+        }
         this.clock = new WorldClock(saveData.clock?.day || 1, saveData.clock?.hour || 8);
         this.curChunkX = saveData.curChunkX ?? 7;
         this.curChunkY = saveData.curChunkY ?? 7;
@@ -4232,6 +4254,10 @@
         if (homeScreen) homeScreen.style.display = 'none';
 
         this.addLog(`<span class="log-world" style="font-size:0.95rem; color:#fde047; font-weight:bold;">📖【江湖卷宗展開】故事《${saveData.title}》已載入！少俠【${this.player.name}】重履江湖！</span>`);
+        const curCh = this.getCurrentMainChapter();
+        if (curCh && !this.player.mainStory?.completedAll) {
+          this.addLog(`<span class="log-rumor">【主線・${curCh.chapterLabel}：${curCh.title}】</span>${curCh.summary}`);
+        }
 
         this.updateUI();
         if (typeof updateCharacterUI === 'function') updateCharacterUI();
@@ -4495,7 +4521,10 @@
         const radarHud = document.getElementById('world-radar-hud');
         if (radarHud) radarHud.style.display = 'none';
 
-        this.addLog(`<span class="log-combat">【狹路相逢】</span>與「${enemyData.name}」在${this.clock.getShichenName()}展開死鬥！`);
+        const introText = (typeof StoryCorpus !== 'undefined' && typeof StoryCorpus.pickRandomEncounterIntro === 'function')
+          ? StoryCorpus.pickRandomEncounterIntro(!!(enemyData.isBoss || enemyData.isEvolutionBoss))
+          : '';
+        this.addLog(`<span class="log-combat">【狹路相逢】</span>與「${enemyData.name}」在${this.clock.getShichenName()}展開死鬥！${introText ? ` ${introText}` : ''}`);
 
         const currentTile = this.overworld.getTileData(this.player.owX, this.player.owY);
         this.battleArena = new BattleArena(16, 16, currentTile.id);
@@ -5137,6 +5166,103 @@
         );
       }
 
+      getCurrentMainChapter() {
+        const chapters = (typeof StoryCorpus !== 'undefined' && Array.isArray(StoryCorpus.MAIN_STORY_CHAPTERS))
+          ? StoryCorpus.MAIN_STORY_CHAPTERS
+          : [];
+        if (chapters.length === 0 || !this.player) return null;
+        const ms = this.player.mainStory || { chapterIndex: 0, progress: 0, completedAll: false };
+        const idx = Math.max(0, Math.min(chapters.length - 1, ms.chapterIndex || 0));
+        return chapters[idx];
+      }
+
+      updateMainStoryUI() {
+        const titleEl = document.getElementById('main-story-title');
+        const objEl = document.getElementById('main-story-objective');
+        if (!titleEl || !objEl || !this.player) return;
+
+        const chapters = (typeof StoryCorpus !== 'undefined' && Array.isArray(StoryCorpus.MAIN_STORY_CHAPTERS))
+          ? StoryCorpus.MAIN_STORY_CHAPTERS
+          : [];
+        const ms = this.player.mainStory || { chapterIndex: 0, progress: 0, completedAll: false };
+        if (chapters.length === 0) {
+          titleEl.innerText = '📖 主線・江湖行';
+          objEl.innerText = '自由遊歷神州大地，行俠仗義。';
+          return;
+        }
+
+        if (ms.completedAll) {
+          titleEl.innerText = `📖 主線全篇圓滿 (${chapters.length}/${chapters.length})`;
+          objEl.innerHTML = '<span style="color:#6ee7b7;">《神龍大俠傳》與《巫山傳》主線已全數通關！可繼續自由遊歷、接取懸賞與拜師學藝。</span>';
+          return;
+        }
+
+        const ch = this.getCurrentMainChapter();
+        const cur = Math.min(ch.objectiveCount || 1, ms.progress || 0);
+        const total = ch.objectiveCount || 1;
+        titleEl.innerText = `📖 ${ch.chapterLabel}・${ch.title} (${(ms.chapterIndex || 0) + 1}/${chapters.length})`;
+        objEl.innerHTML = `${ch.objectiveText} <b style="color:#fde047;">(${cur}/${total})</b>`;
+      }
+
+      advanceMainStoryProgress(triggerType, amount = 1) {
+        if (!this.player || typeof StoryCorpus === 'undefined') return;
+        const chapters = StoryCorpus.MAIN_STORY_CHAPTERS || [];
+        if (chapters.length === 0) return;
+
+        if (!this.player.mainStory) {
+          this.player.mainStory = { chapterIndex: 0, progress: 0, completedAll: false };
+        }
+        const ms = this.player.mainStory;
+        if (ms.completedAll) return;
+
+        const ch = chapters[ms.chapterIndex];
+        if (!ch || ch.objectiveType !== triggerType) return;
+
+        ms.progress = (ms.progress || 0) + amount;
+        if (ms.progress < (ch.objectiveCount || 1)) {
+          this.updateMainStoryUI();
+          return;
+        }
+
+        const rew = ch.rewards || { exp: 100, gold: 80, itemId: null };
+        this.addPlayerExp(rew.exp || 100);
+        this.player.gold = (this.player.gold || 0) + (rew.gold || 80);
+        let itemText = '';
+        if (rew.itemId) {
+          const rewItem = this.resolveItemFromStoryCatalog(rew.itemId);
+          if (rewItem) {
+            this.player.inventory = this.player.inventory || [];
+            this.player.inventory.push(rewItem);
+            itemText = `、稀有物品【${rewItem.name}】`;
+          }
+        }
+
+        this.addLog(`<span class="log-world">🎉【主線推進・${ch.chapterLabel}完成】</span>${ch.outro} 獲得 ${rew.exp} 經驗、${rew.gold} 兩碎銀${itemText}！`);
+
+        const nextIdx = (ms.chapterIndex || 0) + 1;
+        if (nextIdx >= chapters.length) {
+          ms.completedAll = true;
+          ms.progress = ch.objectiveCount || 1;
+          showGameNotice(
+            `${ch.outro}\n\n🎁 章節獎勵：${rew.exp} 經驗值、${rew.gold} 兩碎銀${itemText}`,
+            { title: `主線終章圓滿・${ch.title}`, icon: '🏆', tone: 'warn' }
+          );
+        } else {
+          ms.chapterIndex = nextIdx;
+          ms.progress = 0;
+          const nextCh = chapters[nextIdx];
+          this.addLog(`<span class="log-rumor">📖【開啟 ${nextCh.chapterLabel}：${nextCh.title}】</span>${nextCh.summary}`);
+          showGameNotice(
+            `【${ch.chapterLabel}完成】${ch.outro}\n🎁 獎勵：${rew.exp} 經驗、${rew.gold} 兩碎銀${itemText}\n\n────────────\n📖 下一章：${nextCh.chapterLabel}・${nextCh.title}\n${nextCh.summary}\n🎯 目標：${nextCh.objectiveText}`,
+            { title: '主線章節推進', icon: '📖', tone: 'warn' }
+          );
+        }
+
+        this.updateMainStoryUI();
+        if (typeof updateEquipmentUI === 'function') updateEquipmentUI();
+        if (typeof updateCharacterUI === 'function') updateCharacterUI();
+      }
+
       checkBattleStatus() {
         const aliveEnemies = this.battleEnemies.filter(e => e.hp > 0);
         if (aliveEnemies.length === 0) {
@@ -5164,6 +5290,8 @@
             this.addLog('<span class="log-world">【懸賞達成】</span>通緝犯已伏法，可回客棧領取巨額賞金！');
             this.activeQuest.completed = true;
           }
+
+          this.advanceMainStoryProgress('BATTLE_WIN', 1);
 
           if (this.currentEnemyIndex !== undefined) {
             this.overworld.roamingEnemies.splice(this.currentEnemyIndex, 1);
@@ -6210,23 +6338,54 @@
 
     let currentBountyQuest = null;
 
+    function openMainStoryModal() {
+      if (!game || !game.player) return;
+      const chapters = (typeof StoryCorpus !== 'undefined' && Array.isArray(StoryCorpus.MAIN_STORY_CHAPTERS))
+        ? StoryCorpus.MAIN_STORY_CHAPTERS
+        : [];
+      if (chapters.length === 0) {
+        showGameNotice('尚未載入主線故事資料庫。', { title: '主線劇情', icon: '📖' });
+        return;
+      }
+      const ms = game.player.mainStory || { chapterIndex: 0, progress: 0, completedAll: false };
+      const ch = game.getCurrentMainChapter();
+      if (!ch) return;
+      const cur = ms.completedAll ? (ch.objectiveCount || 1) : Math.min(ch.objectiveCount || 1, ms.progress || 0);
+      const total = ch.objectiveCount || 1;
+      const rew = ch.rewards || {};
+      const statusLine = ms.completedAll
+        ? '✅ 全篇主線已通關圓滿'
+        : `🎯 當前目標：${ch.objectiveText} (${cur}/${total})`;
+      showGameNotice(
+        `【${ch.eraTag}】\n典故出處：${ch.sourceRef}\n\n${ch.narrative}\n\n${statusLine}\n🎁 本章獎勵：${rew.exp || 0} 經驗值、${rew.gold || 0} 兩碎銀${rew.itemId ? ' ＋ 稀有物品' : ''}`,
+        { title: `${ch.chapterLabel}・${ch.title}`, icon: '📖', tone: 'warn' }
+      );
+    }
+
     function openCurrentTownDialog() {
       if (!game || game.mode !== MODE.OVERWORLD) return;
       const tile = game.overworld.getTileData(game.player.owX, game.player.owY);
       if (tile.id === 6 || tile.id === 7) {
+        game.advanceMainStoryProgress('VISIT_SETTLEMENT', 1);
         openSectDialog(tile);
         return;
       }
       if (tile.id === 4 || tile.id === 3) {
+        game.advanceMainStoryProgress('VISIT_SETTLEMENT', 1);
         document.getElementById('town-title').innerText = tile.id === 4 ? '🍶 龍門客棧' : '🏯 城鎮市集';
 
-        // 1. 江湖說書打聽情報：直接取自區域地圖的簡介與勢力設定
+        // 1. 江湖說書打聽情報：結合小說說書素材庫與區域勢力設定
         const props = game.overworld.properties || {};
         const rumorP = document.getElementById('rumor-text');
         if (rumorP) {
+          const rumorObj = (typeof StoryCorpus !== 'undefined' && typeof StoryCorpus.pickRandomRumor === 'function')
+            ? StoryCorpus.pickRandomRumor()
+            : null;
           const desc = props.description || '神州浩土風雲變幻，近日各路好手紛至沓來...';
           const faction = props.faction ? `【盤踞勢力：${props.faction}】` : '';
-          rumorP.innerText = `「${faction} ${desc}」`;
+          rumorP.innerText = rumorObj
+            ? `${rumorObj.text}\n（${faction || '江湖傳聞'}｜出處：《${rumorObj.source}》・${rumorObj.title}）`
+            : `「${faction} ${desc}」`;
         }
 
         // 2. 若有已完成之主動任務，優先於客棧/官府結算獎勵 (經驗值、金錢、少數稀有物品)

@@ -7,6 +7,10 @@
  * 2. EVENT (隨機觸發事件)：漫遊區域地圖時隨機觸發（如撿到碎銀、觀景頓悟加經驗、險惡地形失足受傷等）。
  */
 (function (root) {
+  const Corpus = (typeof require !== 'undefined')
+    ? (() => { try { return require('./StoryCorpus'); } catch (e) { return null; } })()
+    : (root.StoryCorpus || null);
+
   const ENTRY_TYPES = {
     QUEST: { id: 'QUEST', name: '江湖任務', desc: '需由主角於客棧/官府主動接取並可選擇是否承接，完成後發放經驗、金錢與少數物品獎勵。' },
     EVENT: { id: 'EVENT', name: '隨機事件', desc: '漫遊區域地圖時依地形與福緣隨機觸發，如拾獲錢財、頓悟增經驗或險地受傷。' }
@@ -144,10 +148,22 @@
     }
   ];
 
+  function getQuestTemplates() {
+    return (Corpus && Array.isArray(Corpus.STORY_QUEST_TEMPLATES) && Corpus.STORY_QUEST_TEMPLATES.length > 0)
+      ? Corpus.STORY_QUEST_TEMPLATES
+      : STORY_QUEST_TEMPLATES;
+  }
+
+  function getEventTemplates() {
+    return (Corpus && Array.isArray(Corpus.STORY_EVENT_TEMPLATES) && Corpus.STORY_EVENT_TEMPLATES.length > 0)
+      ? Corpus.STORY_EVENT_TEMPLATES
+      : STORY_EVENT_TEMPLATES;
+  }
+
   function generateDefaultQuestsCatalog() {
     const catalog = [];
 
-    STORY_QUEST_TEMPLATES.forEach((tpl, idx) => {
+    getQuestTemplates().forEach((tpl, idx) => {
       const sub = QUEST_SUBTYPES[tpl.subType] || QUEST_SUBTYPES.BOUNTY;
       const exp = 50 + tpl.difficulty * 45;
       const gold = 30 + tpl.difficulty * 35;
@@ -169,7 +185,7 @@
       });
     });
 
-    STORY_EVENT_TEMPLATES.forEach((tpl, idx) => {
+    getEventTemplates().forEach((tpl, idx) => {
       const cat = EVENT_CATEGORIES[tpl.eventCategory] || EVENT_CATEGORIES.TREASURE;
       catalog.push({
         id: `event_def_${idx + 1}`,
@@ -208,20 +224,22 @@
     const rng = typeof options.rng === 'function' ? options.rng : Math.random;
 
     const catalog = [];
+    const questTemplates = getQuestTemplates();
+    const eventTemplates = getEventTemplates();
     const questSubKeys = Object.keys(QUEST_SUBTYPES);
-    const locations = ['臨安府', '天目山', '巫山十二峰', '太湖水畔', '黑水寨', '開封城外', '蜀道雲棧', '長白雪嶺'];
-    const targets = ['浙西響馬', '塞外細作', '巫山瘴魔', '七十二洞妖徒', '古墓屍魅', '惡霸山賊', '異變狂獸'];
-    const rareItems = ['med_xiaohuan_pill', 'med_jinchuang_ointment', 'wpn_cold_iron_sword', 'arm_jade_pendant'];
+    const locations = ['天目山', '臨安府', '紹興府衙', '巫山十二峰', '太湖水畔', '巴東渡口', '楚陽台', '高郵運河', '襄陽隆中', '石佛寺', '徂徠山', '和尚原'];
+    const targets = ['浙西五虎餘孽', '黑鷹連環堡探子', '塞外三絕門徒', '高郵黑店賊匪', '巫山五毒暗探', '金軍游騎前鋒', '鄱陽湖水寇', '丐幫叛徒耳目'];
+    const rareItems = ['def_medicine_com_3_ixet', 'def_medicine_rar_2_qvkw', 'def_melee_rar_2_pe2w', 'def_armor_unc_1_j3wn'];
 
     for (let i = 1; i <= questCount; i++) {
-      const tpl = STORY_QUEST_TEMPLATES[(i - 1) % STORY_QUEST_TEMPLATES.length];
+      const tpl = questTemplates[(i - 1) % questTemplates.length];
       const subKey = questSubKeys[(i - 1) % questSubKeys.length];
       const sub = QUEST_SUBTYPES[subKey];
       const diff = Math.min(5, Math.max(1, ((i - 1) % 5) + 1));
       const loc = locations[Math.floor(rng() * locations.length)];
       const tgt = targets[Math.floor(rng() * targets.length)];
       const hasItem = rng() < itemRewardRatio;
-      const suffix = i > STORY_QUEST_TEMPLATES.length ? `·${loc}` : '';
+      const suffix = i > questTemplates.length ? `·${loc}` : '';
 
       catalog.push({
         id: `quest_gen_${i}_${Math.floor(rng() * 0xffff).toString(36)}`,
@@ -229,10 +247,10 @@
         subType: subKey,
         subTypeName: sub.name,
         icon: sub.icon,
-        title: i <= STORY_QUEST_TEMPLATES.length ? tpl.title : `${loc}${sub.name}：${tgt}${suffix}`,
+        title: i <= questTemplates.length ? tpl.title : `${loc}${sub.name}：${tgt}${suffix}`,
         difficulty: diff,
         targetCount: diff >= 4 ? 2 : 1,
-        desc: i <= STORY_QUEST_TEMPLATES.length ? tpl.desc : `${loc}近來傳出${tgt}作亂消息，亟待江湖俠士主動揭榜前往處理。`,
+        desc: i <= questTemplates.length ? tpl.desc : `${loc}近來傳出${tgt}出沒滋擾消息，亟待江湖俠士主動揭榜前往處理。`,
         rewards: {
           exp: Math.round((45 + diff * 40) * (0.9 + rng() * 0.2)),
           gold: Math.round((25 + diff * 32) * (0.9 + rng() * 0.2)),
@@ -243,14 +261,14 @@
 
     const eventCatKeys = Object.keys(EVENT_CATEGORIES);
     for (let i = 1; i <= eventCount; i++) {
-      const tpl = STORY_EVENT_TEMPLATES[(i - 1) % STORY_EVENT_TEMPLATES.length];
-      const catKey = i <= STORY_EVENT_TEMPLATES.length ? tpl.eventCategory : eventCatKeys[(i - 1) % eventCatKeys.length];
+      const tpl = eventTemplates[(i - 1) % eventTemplates.length];
+      const catKey = i <= eventTemplates.length ? tpl.eventCategory : eventCatKeys[(i - 1) % eventCatKeys.length];
       const cat = EVENT_CATEGORIES[catKey];
       const loc = locations[Math.floor(rng() * locations.length)];
 
       let effects;
       let terrains = tpl.triggerTerrains || ['ALL'];
-      if (i <= STORY_EVENT_TEMPLATES.length) {
+      if (i <= eventTemplates.length) {
         effects = {
           expDelta: tpl.expDelta || 0,
           goldDelta: tpl.goldDelta || 0,
@@ -277,10 +295,10 @@
         eventCategory: catKey,
         eventCategoryName: cat.name,
         icon: cat.icon,
-        title: i <= STORY_EVENT_TEMPLATES.length ? tpl.title : `${loc}・${cat.name}`,
+        title: i <= eventTemplates.length ? tpl.title : `${loc}・${cat.name}`,
         triggerTerrains: terrains,
         weight: 10,
-        desc: i <= STORY_EVENT_TEMPLATES.length ? tpl.desc : `行經${loc}荒野時意外觸發的江湖奇遇事件。`,
+        desc: i <= eventTemplates.length ? tpl.desc : `行經${loc}荒野時意外觸發的江湖奇遇事件。`,
         effects
       });
     }
