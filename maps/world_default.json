@@ -15,37 +15,37 @@
   "chunkTileSize": 16,
   "cells": {
     "0,0": {
-      "mapFile": "overworld_c0_0_plains_2anjb.tmj",
+      "mapFile": "overworld_c0_0_plains_1q164.tmj",
       "name": "中原平原分境 (0, 0)",
       "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
         "hasInn": true,
-        "hasTown": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,0": {
-      "mapFile": "overworld_c1_0_snow_7fk5u.tmj",
-      "name": "長白雪域分境 (1, 0)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c1_0_swamp_1iuxm.tmj",
+      "name": "苗疆迷沼分境 (1, 0)",
+      "biome": "SWAMP",
       "difficulty": 5,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,0": {
-      "mapFile": "overworld_c2_0_plains_5h542.tmj",
-      "name": "中原平原分境 (2, 0)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c2_0_desert_5d5rn.tmj",
+      "name": "戈壁沙海分境 (2, 0)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
@@ -54,68 +54,68 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,0": {
-      "mapFile": "overworld_c3_0_plains_82sh3.tmj",
-      "name": "峨嵋派總壇 (3, 0)",
-      "biome": "PLAINS",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": "峨嵋派",
-        "factionName": "峨嵋派"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,0": {
-      "mapFile": "overworld_c4_0_plains_9qx9w.tmj",
-      "name": "中原平原分境 (4, 0)",
+      "mapFile": "overworld_c3_0_plains_7c3s7.tmj",
+      "name": "丐幫總壇 (3, 0)",
       "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
+        "sectHqName": "丐幫",
+        "factionName": "丐幫"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,0": {
+      "mapFile": "overworld_c4_0_swamp_7pcrx.tmj",
+      "name": "苗疆迷沼分境 (4, 0)",
+      "biome": "SWAMP",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "5,0": {
-      "mapFile": "overworld_c5_0_swamp_2aseg.tmj",
-      "name": "苗疆迷沼分境 (5, 0)",
+      "mapFile": "overworld_c5_0_mountain_9v0iq.tmj",
+      "name": "蜀道重巒分境 (5, 0)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,0": {
+      "mapFile": "overworld_c6_0_swamp_3p76t.tmj",
+      "name": "苗疆迷沼分境 (6, 0)",
       "biome": "SWAMP",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,0": {
-      "mapFile": "overworld_c6_0_snow_7bdy7.tmj",
-      "name": "長白雪域分境 (6, 0)",
-      "biome": "SNOW",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "7,0": {
-      "mapFile": "overworld_c7_0_plains_2wunh.tmj",
-      "name": "中原平原分境 (7, 0)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c7_0_mountain_8m3iq.tmj",
+      "name": "蜀道重巒分境 (7, 0)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -124,26 +124,26 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "8,0": {
-      "mapFile": "overworld_c8_0_plains_2hzms.tmj",
+      "mapFile": "overworld_c8_0_plains_1bhq.tmj",
       "name": "中原平原分境 (8, 0)",
       "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": true,
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
         "sectHqName": null,
-        "factionName": "華山派"
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,0": {
-      "mapFile": "overworld_c9_0_plains_oykn.tmj",
-      "name": "中原平原分境 (9, 0)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c9_0_mountain_2d4ij.tmj",
+      "name": "蜀道重巒分境 (9, 0)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
@@ -152,11 +152,25 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,0": {
-      "mapFile": "overworld_c10_0_plains_3ult9.tmj",
-      "name": "中原平原分境 (10, 0)",
+      "mapFile": "overworld_c10_0_snow_ln8q.tmj",
+      "name": "長白雪域分境 (10, 0)",
+      "biome": "SNOW",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,0": {
+      "mapFile": "overworld_c11_0_plains_1tmc0.tmj",
+      "name": "中原平原分境 (11, 0)",
       "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
@@ -166,53 +180,53 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,0": {
-      "mapFile": "overworld_c11_0_desert_1dy3k.tmj",
-      "name": "戈壁沙海分境 (11, 0)",
-      "biome": "DESERT",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,0": {
-      "mapFile": "overworld_c12_0_plains_1z6dm.tmj",
+      "mapFile": "overworld_c12_0_plains_9mv4e.tmj",
       "name": "中原平原分境 (12, 0)",
       "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
-        "hasTown": false,
+        "hasInn": true,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,0": {
-      "mapFile": "overworld_c13_0_mountain_5tcbt.tmj",
-      "name": "蜀道重巒分境 (13, 0)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c13_0_plains_2fszs.tmj",
+      "name": "中原平原分境 (13, 0)",
+      "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,0": {
-      "mapFile": "overworld_c14_0_plains_78jkq.tmj",
-      "name": "中原平原分境 (14, 0)",
+      "mapFile": "overworld_c14_0_desert_2t4zt.tmj",
+      "name": "戈壁沙海分境 (14, 0)",
+      "biome": "DESERT",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "15,0": {
+      "mapFile": "overworld_c15_0_plains_29pva.tmj",
+      "name": "中原平原分境 (15, 0)",
       "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
@@ -222,12 +236,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "15,0": {
-      "mapFile": "overworld_c15_0_mountain_27eqx.tmj",
-      "name": "蜀道重巒分境 (15, 0)",
-      "biome": "MOUNTAIN",
+    "0,1": {
+      "mapFile": "overworld_c0_1_plains_1l7dm.tmj",
+      "name": "中原平原分境 (0, 1)",
+      "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
         "hasInn": true,
@@ -236,123 +250,53 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "0,1": {
-      "mapFile": "overworld_c0_1_snow_v5fg.tmj",
-      "name": "長白雪域分境 (0, 1)",
-      "biome": "SNOW",
-      "difficulty": 5,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,1": {
-      "mapFile": "overworld_c1_1_snow_35utm.tmj",
-      "name": "長白雪域分境 (1, 1)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c1_1_plains_9q332.tmj",
+      "name": "中原平原分境 (1, 1)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,1": {
-      "mapFile": "overworld_c2_1_mountain_3wcoo.tmj",
-      "name": "蜀道重巒分境 (2, 1)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c2_1_plains_1afbf.tmj",
+      "name": "中原平原分境 (2, 1)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,1": {
-      "mapFile": "overworld_c3_1_mountain_7rf5k.tmj",
-      "name": "武當派總壇 (3, 1)",
+      "mapFile": "overworld_c3_1_mountain_6yujf.tmj",
+      "name": "蜀道重巒分境 (3, 1)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
-        "sectHqName": "武當派",
-        "factionName": "武當派"
+        "sectHqName": null,
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,1": {
-      "mapFile": "overworld_c4_1_mountain_7eb1b.tmj",
-      "name": "蜀道重巒分境 (4, 1)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,1": {
-      "mapFile": "overworld_c5_1_desert_59q2u.tmj",
-      "name": "戈壁沙海分境 (5, 1)",
-      "biome": "DESERT",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,1": {
-      "mapFile": "overworld_c6_1_snow_57hxn.tmj",
-      "name": "長白雪域分境 (6, 1)",
-      "biome": "SNOW",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,1": {
-      "mapFile": "overworld_c7_1_mountain_6rsgs.tmj",
-      "name": "蜀道重巒分境 (7, 1)",
-      "biome": "MOUNTAIN",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,1": {
-      "mapFile": "overworld_c8_1_swamp_7o2e5.tmj",
-      "name": "苗疆迷沼分境 (8, 1)",
+      "mapFile": "overworld_c4_1_swamp_9he7a.tmj",
+      "name": "苗疆迷沼分境 (4, 1)",
       "biome": "SWAMP",
       "difficulty": 3,
       "pois": {
@@ -362,26 +306,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "9,1": {
-      "mapFile": "overworld_c9_1_snow_5dp8x.tmj",
-      "name": "長白雪域分境 (9, 1)",
-      "biome": "SNOW",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,1": {
-      "mapFile": "overworld_c10_1_mountain_6j3g1.tmj",
-      "name": "蜀道重巒分境 (10, 1)",
-      "biome": "MOUNTAIN",
+    "5,1": {
+      "mapFile": "overworld_c5_1_swamp_52qpf.tmj",
+      "name": "苗疆迷沼分境 (5, 1)",
+      "biome": "SWAMP",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
@@ -390,26 +320,96 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,1": {
+      "mapFile": "overworld_c6_1_plains_5nq9i.tmj",
+      "name": "中原平原分境 (6, 1)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,1": {
+      "mapFile": "overworld_c7_1_snow_5dzc5.tmj",
+      "name": "長白雪域分境 (7, 1)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,1": {
+      "mapFile": "overworld_c8_1_mountain_69kwv.tmj",
+      "name": "蜀道重巒分境 (8, 1)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,1": {
+      "mapFile": "overworld_c9_1_mountain_61c9.tmj",
+      "name": "蜀道重巒分境 (9, 1)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "武當派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,1": {
+      "mapFile": "overworld_c10_1_plains_68xyk.tmj",
+      "name": "中原平原分境 (10, 1)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "11,1": {
-      "mapFile": "overworld_c11_1_plains_167c6.tmj",
+      "mapFile": "overworld_c11_1_plains_61h9v.tmj",
       "name": "中原平原分境 (11, 1)",
       "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,1": {
-      "mapFile": "overworld_c12_1_desert_20mca.tmj",
-      "name": "戈壁沙海分境 (12, 1)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c12_1_swamp_4m3si.tmj",
+      "name": "苗疆迷沼分境 (12, 1)",
+      "biome": "SWAMP",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
@@ -418,12 +418,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,1": {
-      "mapFile": "overworld_c13_1_plains_3dss1.tmj",
-      "name": "中原平原分境 (13, 1)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c13_1_snow_6u06n.tmj",
+      "name": "長白雪域分境 (13, 1)",
+      "biome": "SNOW",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
@@ -432,223 +432,27 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,1": {
-      "mapFile": "overworld_c14_1_plains_36zgu.tmj",
-      "name": "中原平原分境 (14, 1)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c14_1_mountain_8p0oo.tmj",
+      "name": "武當派總壇 (14, 1)",
+      "biome": "MOUNTAIN",
       "difficulty": 5,
       "pois": {
         "hasInn": false,
         "hasTown": true,
         "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "15,1": {
-      "mapFile": "overworld_c15_1_desert_8ckse.tmj",
-      "name": "戈壁沙海分境 (15, 1)",
-      "biome": "DESERT",
-      "difficulty": 5,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "0,2": {
-      "mapFile": "overworld_c0_2_swamp_6avf1.tmj",
-      "name": "苗疆迷沼分境 (0, 2)",
-      "biome": "SWAMP",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,2": {
-      "mapFile": "overworld_c1_2_plains_9vy51.tmj",
-      "name": "中原平原分境 (1, 2)",
-      "biome": "PLAINS",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "2,2": {
-      "mapFile": "overworld_c2_2_mountain_7z3nf.tmj",
-      "name": "蜀道重巒分境 (2, 2)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": true,
-        "sectHqName": null,
-        "factionName": "丐幫"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "3,2": {
-      "mapFile": "overworld_c3_2_mountain_9ydss.tmj",
-      "name": "蜀道重巒分境 (3, 2)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,2": {
-      "mapFile": "overworld_c4_2_snow_9qa6s.tmj",
-      "name": "長白雪域分境 (4, 2)",
-      "biome": "SNOW",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,2": {
-      "mapFile": "overworld_c5_2_snow_7q8dh.tmj",
-      "name": "長白雪域分境 (5, 2)",
-      "biome": "SNOW",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,2": {
-      "mapFile": "overworld_c6_2_mountain_qe1e.tmj",
-      "name": "蜀道重巒分境 (6, 2)",
-      "biome": "MOUNTAIN",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,2": {
-      "mapFile": "overworld_c7_2_desert_93et6.tmj",
-      "name": "戈壁沙海分境 (7, 2)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,2": {
-      "mapFile": "overworld_c8_2_plains_9ylmj.tmj",
-      "name": "中原平原分境 (8, 2)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": true,
-        "sectHqName": null,
-        "factionName": "少林寺"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,2": {
-      "mapFile": "overworld_c9_2_mountain_8y54t.tmj",
-      "name": "蜀道重巒分境 (9, 2)",
-      "biome": "MOUNTAIN",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": true,
-        "sectHqName": null,
+        "sectHqName": "武當派",
         "factionName": "武當派"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "10,2": {
-      "mapFile": "overworld_c10_2_plains_57y2l.tmj",
-      "name": "中原平原分境 (10, 2)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,2": {
-      "mapFile": "overworld_c11_2_mountain_ni3y.tmj",
-      "name": "蜀道重巒分境 (11, 2)",
+    "15,1": {
+      "mapFile": "overworld_c15_1_mountain_9d0y4.tmj",
+      "name": "蜀道重巒分境 (15, 1)",
       "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,2": {
-      "mapFile": "overworld_c12_2_plains_2hlgp.tmj",
-      "name": "中原平原分境 (12, 2)",
-      "biome": "PLAINS",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "13,2": {
-      "mapFile": "overworld_c13_2_mountain_1q4hn.tmj",
-      "name": "蜀道重巒分境 (13, 2)",
-      "biome": "MOUNTAIN",
-      "difficulty": 4,
+      "difficulty": 5,
       "pois": {
         "hasInn": true,
         "hasTown": true,
@@ -656,11 +460,25 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "14,2": {
-      "mapFile": "overworld_c14_2_swamp_805u1.tmj",
-      "name": "苗疆迷沼分境 (14, 2)",
+    "0,2": {
+      "mapFile": "overworld_c0_2_mountain_9h3i8.tmj",
+      "name": "蜀道重巒分境 (0, 2)",
+      "biome": "MOUNTAIN",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "1,2": {
+      "mapFile": "overworld_c1_2_swamp_5vd81.tmj",
+      "name": "苗疆迷沼分境 (1, 2)",
       "biome": "SWAMP",
       "difficulty": 4,
       "pois": {
@@ -670,13 +488,27 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "15,2": {
-      "mapFile": "overworld_c15_2_desert_2a9uj.tmj",
-      "name": "戈壁沙海分境 (15, 2)",
+    "2,2": {
+      "mapFile": "overworld_c2_2_desert_5vwr7.tmj",
+      "name": "戈壁沙海分境 (2, 2)",
       "biome": "DESERT",
-      "difficulty": 5,
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "3,2": {
+      "mapFile": "overworld_c3_2_plains_2m1sx.tmj",
+      "name": "中原平原分境 (3, 2)",
+      "biome": "PLAINS",
+      "difficulty": 3,
       "pois": {
         "hasInn": true,
         "hasTown": true,
@@ -684,26 +516,194 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,2": {
+      "mapFile": "overworld_c4_2_plains_37j9m.tmj",
+      "name": "中原平原分境 (4, 2)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,2": {
+      "mapFile": "overworld_c5_2_plains_6mij7.tmj",
+      "name": "中原平原分境 (5, 2)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,2": {
+      "mapFile": "overworld_c6_2_snow_10a4b.tmj",
+      "name": "長白雪域分境 (6, 2)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,2": {
+      "mapFile": "overworld_c7_2_snow_7pqur.tmj",
+      "name": "長白雪域分境 (7, 2)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,2": {
+      "mapFile": "overworld_c8_2_swamp_3u44.tmj",
+      "name": "苗疆迷沼分境 (8, 2)",
+      "biome": "SWAMP",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,2": {
+      "mapFile": "overworld_c9_2_plains_4n5cu.tmj",
+      "name": "中原平原分境 (9, 2)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,2": {
+      "mapFile": "overworld_c10_2_desert_7eeow.tmj",
+      "name": "戈壁沙海分境 (10, 2)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,2": {
+      "mapFile": "overworld_c11_2_plains_83ely.tmj",
+      "name": "中原平原分境 (11, 2)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,2": {
+      "mapFile": "overworld_c12_2_snow_2dfoc.tmj",
+      "name": "長白雪域分境 (12, 2)",
+      "biome": "SNOW",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "13,2": {
+      "mapFile": "overworld_c13_2_plains_1mn2n.tmj",
+      "name": "中原平原分境 (13, 2)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "14,2": {
+      "mapFile": "overworld_c14_2_plains_7zxcn.tmj",
+      "name": "中原平原分境 (14, 2)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "15,2": {
+      "mapFile": "overworld_c15_2_swamp_1j6ob.tmj",
+      "name": "苗疆迷沼分境 (15, 2)",
+      "biome": "SWAMP",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,3": {
-      "mapFile": "overworld_c0_3_mountain_8mwhu.tmj",
+      "mapFile": "overworld_c0_3_mountain_5a6tf.tmj",
       "name": "蜀道重巒分境 (0, 3)",
       "biome": "MOUNTAIN",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
-        "hasTown": true,
+        "hasInn": false,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,3": {
-      "mapFile": "overworld_c1_3_swamp_25a0x.tmj",
-      "name": "苗疆迷沼分境 (1, 3)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c1_3_plains_95n1.tmj",
+      "name": "中原平原分境 (1, 3)",
+      "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
@@ -712,10 +712,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,3": {
-      "mapFile": "overworld_c2_3_plains_4at7.tmj",
+      "mapFile": "overworld_c2_3_plains_8mwm.tmj",
       "name": "中原平原分境 (2, 3)",
       "biome": "PLAINS",
       "difficulty": 3,
@@ -726,26 +726,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,3": {
-      "mapFile": "overworld_c3_3_plains_17v57.tmj",
-      "name": "中原平原分境 (3, 3)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,3": {
-      "mapFile": "overworld_c4_3_plains_4pgv.tmj",
-      "name": "中原平原分境 (4, 3)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c3_3_mountain_58du.tmj",
+      "name": "蜀道重巒分境 (3, 3)",
+      "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -754,12 +740,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "5,3": {
-      "mapFile": "overworld_c5_3_plains_4n6yh.tmj",
-      "name": "中原平原分境 (5, 3)",
-      "biome": "PLAINS",
+    "4,3": {
+      "mapFile": "overworld_c4_3_desert_40c9x.tmj",
+      "name": "戈壁沙海分境 (4, 3)",
+      "biome": "DESERT",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -768,40 +754,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "6,3": {
-      "mapFile": "overworld_c6_3_plains_7fnir.tmj",
-      "name": "中原平原分境 (6, 3)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,3": {
-      "mapFile": "overworld_c7_3_desert_730uz.tmj",
-      "name": "戈壁沙海分境 (7, 3)",
-      "biome": "DESERT",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,3": {
-      "mapFile": "overworld_c8_3_plains_2n5mk.tmj",
-      "name": "中原平原分境 (8, 3)",
-      "biome": "PLAINS",
+    "5,3": {
+      "mapFile": "overworld_c5_3_swamp_7de2d.tmj",
+      "name": "苗疆迷沼分境 (5, 3)",
+      "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -810,40 +768,54 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "9,3": {
-      "mapFile": "overworld_c9_3_swamp_18x2c.tmj",
-      "name": "苗疆迷沼分境 (9, 3)",
-      "biome": "SWAMP",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,3": {
-      "mapFile": "overworld_c10_3_plains_mtq7.tmj",
-      "name": "中原平原分境 (10, 3)",
+    "6,3": {
+      "mapFile": "overworld_c6_3_plains_3mv5n.tmj",
+      "name": "中原平原分境 (6, 3)",
       "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,3": {
+      "mapFile": "overworld_c7_3_desert_6if1v.tmj",
+      "name": "戈壁沙海分境 (7, 3)",
+      "biome": "DESERT",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "11,3": {
-      "mapFile": "overworld_c11_3_snow_36hws.tmj",
-      "name": "長白雪域分境 (11, 3)",
-      "biome": "SNOW",
+    "8,3": {
+      "mapFile": "overworld_c8_3_desert_3tvap.tmj",
+      "name": "戈壁沙海分境 (8, 3)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "峨嵋派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,3": {
+      "mapFile": "overworld_c9_3_plains_830kk.tmj",
+      "name": "中原平原分境 (9, 3)",
+      "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -852,10 +824,38 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,3": {
+      "mapFile": "overworld_c10_3_snow_28czm.tmj",
+      "name": "長白雪域分境 (10, 3)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,3": {
+      "mapFile": "overworld_c11_3_plains_885b5.tmj",
+      "name": "中原平原分境 (11, 3)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,3": {
-      "mapFile": "overworld_c12_3_plains_1vwmf.tmj",
+      "mapFile": "overworld_c12_3_plains_71hlt.tmj",
       "name": "中原平原分境 (12, 3)",
       "biome": "PLAINS",
       "difficulty": 3,
@@ -866,12 +866,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,3": {
-      "mapFile": "overworld_c13_3_snow_6rcj9.tmj",
-      "name": "長白雪域分境 (13, 3)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c13_3_desert_7ndrx.tmj",
+      "name": "戈壁沙海分境 (13, 3)",
+      "biome": "DESERT",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -880,179 +880,67 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,3": {
-      "mapFile": "overworld_c14_3_plains_4wla2.tmj",
-      "name": "華山派總壇 (14, 3)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c14_3_mountain_7i2v9.tmj",
+      "name": "蜀道重巒分境 (14, 3)",
+      "biome": "MOUNTAIN",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
-        "hasTown": true,
+        "hasInn": true,
+        "hasTown": false,
         "hasSectBranch": false,
-        "sectHqName": "華山派",
-        "factionName": "華山派"
+        "sectHqName": null,
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,3": {
-      "mapFile": "overworld_c15_3_plains_264zl.tmj",
-      "name": "中原平原分境 (15, 3)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c15_3_swamp_276uj.tmj",
+      "name": "苗疆迷沼分境 (15, 3)",
+      "biome": "SWAMP",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,4": {
-      "mapFile": "overworld_c0_4_mountain_7cbjn.tmj",
-      "name": "蜀道重巒分境 (0, 4)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
+      "mapFile": "overworld_c0_4_plains_8n8lx.tmj",
+      "name": "中原平原分境 (0, 4)",
+      "biome": "PLAINS",
+      "difficulty": 4,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,4": {
-      "mapFile": "overworld_c1_4_plains_1kwtf.tmj",
-      "name": "中原平原分境 (1, 4)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c1_4_snow_7imb.tmj",
+      "name": "長白雪域分境 (1, 4)",
+      "biome": "SNOW",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
-        "hasTown": true,
+        "hasInn": false,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,4": {
-      "mapFile": "overworld_c2_4_desert_4prs1.tmj",
-      "name": "戈壁沙海分境 (2, 4)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "3,4": {
-      "mapFile": "overworld_c3_4_plains_281b0.tmj",
-      "name": "中原平原分境 (3, 4)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,4": {
-      "mapFile": "overworld_c4_4_desert_651g0.tmj",
-      "name": "戈壁沙海分境 (4, 4)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,4": {
-      "mapFile": "overworld_c5_4_plains_60587.tmj",
-      "name": "中原平原分境 (5, 4)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,4": {
-      "mapFile": "overworld_c6_4_plains_7q8nq.tmj",
-      "name": "中原平原分境 (6, 4)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,4": {
-      "mapFile": "overworld_c7_4_snow_5q5e5.tmj",
-      "name": "長白雪域分境 (7, 4)",
-      "biome": "SNOW",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,4": {
-      "mapFile": "overworld_c8_4_plains_94iul.tmj",
-      "name": "中原平原分境 (8, 4)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,4": {
-      "mapFile": "overworld_c9_4_snow_2ezkg.tmj",
-      "name": "長白雪域分境 (9, 4)",
-      "biome": "SNOW",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,4": {
-      "mapFile": "overworld_c10_4_mountain_oqqp.tmj",
-      "name": "蜀道重巒分境 (10, 4)",
+      "mapFile": "overworld_c2_4_mountain_vqhj.tmj",
+      "name": "蜀道重巒分境 (2, 4)",
       "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
@@ -1062,11 +950,25 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "11,4": {
-      "mapFile": "overworld_c11_4_swamp_7qtfd.tmj",
-      "name": "苗疆迷沼分境 (11, 4)",
+    "3,4": {
+      "mapFile": "overworld_c3_4_desert_6klkk.tmj",
+      "name": "戈壁沙海分境 (3, 4)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,4": {
+      "mapFile": "overworld_c4_4_swamp_3sxdj.tmj",
+      "name": "苗疆迷沼分境 (4, 4)",
       "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
@@ -1076,12 +978,96 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "12,4": {
-      "mapFile": "overworld_c12_4_plains_4c6b.tmj",
-      "name": "中原平原分境 (12, 4)",
+    "5,4": {
+      "mapFile": "overworld_c5_4_plains_7x022.tmj",
+      "name": "中原平原分境 (5, 4)",
       "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,4": {
+      "mapFile": "overworld_c6_4_snow_420tl.tmj",
+      "name": "長白雪域分境 (6, 4)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,4": {
+      "mapFile": "overworld_c7_4_plains_8wguw.tmj",
+      "name": "中原平原分境 (7, 4)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,4": {
+      "mapFile": "overworld_c8_4_snow_4ujqf.tmj",
+      "name": "長白雪域分境 (8, 4)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,4": {
+      "mapFile": "overworld_c9_4_snow_371dj.tmj",
+      "name": "長白雪域分境 (9, 4)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,4": {
+      "mapFile": "overworld_c10_4_plains_332nc.tmj",
+      "name": "中原平原分境 (10, 4)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,4": {
+      "mapFile": "overworld_c11_4_snow_8vw3q.tmj",
+      "name": "長白雪域分境 (11, 4)",
+      "biome": "SNOW",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -1090,10 +1076,24 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,4": {
+      "mapFile": "overworld_c12_4_snow_3qc5v.tmj",
+      "name": "長白雪域分境 (12, 4)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,4": {
-      "mapFile": "overworld_c13_4_plains_1iomm.tmj",
+      "mapFile": "overworld_c13_4_plains_5qt96.tmj",
       "name": "中原平原分境 (13, 4)",
       "biome": "PLAINS",
       "difficulty": 3,
@@ -1104,40 +1104,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,4": {
-      "mapFile": "overworld_c14_4_swamp_7wds8.tmj",
-      "name": "苗疆迷沼分境 (14, 4)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c14_4_mountain_9c7nr.tmj",
+      "name": "蜀道重巒分境 (14, 4)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,4": {
-      "mapFile": "overworld_c15_4_plains_4y9g4.tmj",
-      "name": "逍遙派總壇 (15, 4)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c15_4_desert_9t4qh.tmj",
+      "name": "戈壁沙海分境 (15, 4)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
-        "hasTown": true,
+        "hasInn": true,
+        "hasTown": false,
         "hasSectBranch": false,
-        "sectHqName": "逍遙派",
-        "factionName": "逍遙派"
+        "sectHqName": null,
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,5": {
-      "mapFile": "overworld_c0_5_snow_6cuj0.tmj",
-      "name": "長白雪域分境 (0, 5)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c0_5_mountain_8xfg1.tmj",
+      "name": "蜀道重巒分境 (0, 5)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
@@ -1146,10 +1146,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,5": {
-      "mapFile": "overworld_c1_5_mountain_881kk.tmj",
+      "mapFile": "overworld_c1_5_mountain_2g8et.tmj",
       "name": "蜀道重巒分境 (1, 5)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
@@ -1160,25 +1160,11 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,5": {
-      "mapFile": "overworld_c2_5_plains_2x5dx.tmj",
+      "mapFile": "overworld_c2_5_plains_8t0d4.tmj",
       "name": "中原平原分境 (2, 5)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "3,5": {
-      "mapFile": "overworld_c3_5_plains_9h7ma.tmj",
-      "name": "中原平原分境 (3, 5)",
       "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
@@ -1188,13 +1174,13 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "4,5": {
-      "mapFile": "overworld_c4_5_plains_38nln.tmj",
-      "name": "中原平原分境 (4, 5)",
-      "biome": "PLAINS",
-      "difficulty": 1,
+    "3,5": {
+      "mapFile": "overworld_c3_5_swamp_6axa1.tmj",
+      "name": "苗疆迷沼分境 (3, 5)",
+      "biome": "SWAMP",
+      "difficulty": 2,
       "pois": {
         "hasInn": true,
         "hasTown": false,
@@ -1202,82 +1188,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "5,5": {
-      "mapFile": "overworld_c5_5_desert_4oa0p.tmj",
-      "name": "戈壁沙海分境 (5, 5)",
-      "biome": "DESERT",
+    "4,5": {
+      "mapFile": "overworld_c4_5_snow_bsv2.tmj",
+      "name": "長白雪域分境 (4, 5)",
+      "biome": "SNOW",
       "difficulty": 1,
       "pois": {
         "hasInn": false,
         "hasTown": false,
         "hasSectBranch": true,
         "sectHqName": null,
-        "factionName": "逍遙派"
+        "factionName": "丐幫"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,5": {
+      "mapFile": "overworld_c5_5_snow_89w85.tmj",
+      "name": "長白雪域分境 (5, 5)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "6,5": {
-      "mapFile": "overworld_c6_5_plains_9b8pf.tmj",
+      "mapFile": "overworld_c6_5_plains_14opa.tmj",
       "name": "中原平原分境 (6, 5)",
       "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,5": {
-      "mapFile": "overworld_c7_5_mountain_7823l.tmj",
-      "name": "蜀道重巒分境 (7, 5)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,5": {
-      "mapFile": "overworld_c8_5_swamp_2rujq.tmj",
-      "name": "苗疆迷沼分境 (8, 5)",
-      "biome": "SWAMP",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,5": {
-      "mapFile": "overworld_c9_5_mountain_5siwy.tmj",
-      "name": "蜀道重巒分境 (9, 5)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,5": {
-      "mapFile": "overworld_c10_5_swamp_2ekqi.tmj",
-      "name": "苗疆迷沼分境 (10, 5)",
-      "biome": "SWAMP",
       "difficulty": 1,
       "pois": {
         "hasInn": false,
@@ -1286,24 +1230,80 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "11,5": {
-      "mapFile": "overworld_c11_5_plains_w3c3.tmj",
-      "name": "中原平原分境 (11, 5)",
-      "biome": "PLAINS",
-      "difficulty": 2,
+    "7,5": {
+      "mapFile": "overworld_c7_5_desert_1yg9t.tmj",
+      "name": "戈壁沙海分境 (7, 5)",
+      "biome": "DESERT",
+      "difficulty": 1,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,5": {
+      "mapFile": "overworld_c8_5_desert_8wxft.tmj",
+      "name": "戈壁沙海分境 (8, 5)",
+      "biome": "DESERT",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,5": {
+      "mapFile": "overworld_c9_5_desert_7wyt3.tmj",
+      "name": "戈壁沙海分境 (9, 5)",
+      "biome": "DESERT",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "少林寺"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,5": {
+      "mapFile": "overworld_c10_5_plains_48opr.tmj",
+      "name": "中原平原分境 (10, 5)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,5": {
+      "mapFile": "overworld_c11_5_mountain_bney.tmj",
+      "name": "蜀道重巒分境 (11, 5)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,5": {
-      "mapFile": "overworld_c12_5_plains_6ni80.tmj",
+      "mapFile": "overworld_c12_5_plains_p0jr.tmj",
       "name": "中原平原分境 (12, 5)",
       "biome": "PLAINS",
       "difficulty": 2,
@@ -1314,54 +1314,68 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,5": {
-      "mapFile": "overworld_c13_5_desert_3nwb.tmj",
+      "mapFile": "overworld_c13_5_desert_nfzc.tmj",
       "name": "戈壁沙海分境 (13, 5)",
       "biome": "DESERT",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "14,5": {
-      "mapFile": "overworld_c14_5_plains_rw42.tmj",
-      "name": "中原平原分境 (14, 5)",
-      "biome": "PLAINS",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "14,5": {
+      "mapFile": "overworld_c14_5_mountain_6pboe.tmj",
+      "name": "蜀道重巒分境 (14, 5)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,5": {
-      "mapFile": "overworld_c15_5_mountain_6napy.tmj",
+      "mapFile": "overworld_c15_5_mountain_2xyh9.tmj",
       "name": "蜀道重巒分境 (15, 5)",
       "biome": "MOUNTAIN",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,6": {
-      "mapFile": "overworld_c0_6_swamp_47lr1.tmj",
-      "name": "苗疆迷沼分境 (0, 6)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c0_6_mountain_1fo7t.tmj",
+      "name": "蜀道重巒分境 (0, 6)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "1,6": {
+      "mapFile": "overworld_c1_6_mountain_76xdu.tmj",
+      "name": "蜀道重巒分境 (1, 6)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -1370,181 +1384,69 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,6": {
-      "mapFile": "overworld_c1_6_swamp_4sbtl.tmj",
-      "name": "苗疆迷沼分境 (1, 6)",
-      "biome": "SWAMP",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,6": {
-      "mapFile": "overworld_c2_6_snow_3zy7x.tmj",
-      "name": "長白雪域分境 (2, 6)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c2_6_swamp_1hmco.tmj",
+      "name": "苗疆迷沼分境 (2, 6)",
+      "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,6": {
-      "mapFile": "overworld_c3_6_desert_llxy.tmj",
-      "name": "戈壁沙海分境 (3, 6)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,6": {
-      "mapFile": "overworld_c4_6_plains_11vsb.tmj",
-      "name": "中原平原分境 (4, 6)",
+      "mapFile": "overworld_c3_6_plains_6dyzb.tmj",
+      "name": "中原平原分境 (3, 6)",
       "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,6": {
-      "mapFile": "overworld_c5_6_plains_7luxq.tmj",
-      "name": "中原平原分境 (5, 6)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,6": {
-      "mapFile": "overworld_c6_6_mountain_8rn1c.tmj",
-      "name": "蜀道重巒分境 (6, 6)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,6": {
-      "mapFile": "overworld_c7_6_mountain_8m1e.tmj",
-      "name": "蜀道重巒分境 (7, 6)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,6": {
-      "mapFile": "overworld_c8_6_plains_4bgue.tmj",
-      "name": "中原平原分境 (8, 6)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,6": {
-      "mapFile": "overworld_c9_6_swamp_9ai34.tmj",
-      "name": "苗疆迷沼分境 (9, 6)",
-      "biome": "SWAMP",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,6": {
-      "mapFile": "overworld_c10_6_mountain_1eutq.tmj",
-      "name": "蜀道重巒分境 (10, 6)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,6": {
-      "mapFile": "overworld_c11_6_plains_9ea2c.tmj",
-      "name": "中原平原分境 (11, 6)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,6": {
-      "mapFile": "overworld_c12_6_desert_7xc5x.tmj",
-      "name": "戈壁沙海分境 (12, 6)",
-      "biome": "DESERT",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
         "hasTown": false,
         "hasSectBranch": true,
         "sectHqName": null,
-        "factionName": "少林寺"
+        "factionName": "華山派"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "13,6": {
-      "mapFile": "overworld_c13_6_swamp_3f9yn.tmj",
-      "name": "苗疆迷沼分境 (13, 6)",
-      "biome": "SWAMP",
-      "difficulty": 3,
+    "4,6": {
+      "mapFile": "overworld_c4_6_snow_81n91.tmj",
+      "name": "長白雪域分境 (4, 6)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "逍遙派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,6": {
+      "mapFile": "overworld_c5_6_snow_5s3bi.tmj",
+      "name": "長白雪域分境 (5, 6)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,6": {
+      "mapFile": "overworld_c6_6_plains_9s35e.tmj",
+      "name": "中原平原分境 (6, 6)",
+      "biome": "PLAINS",
+      "difficulty": 1,
       "pois": {
         "hasInn": true,
         "hasTown": false,
@@ -1552,12 +1454,110 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,6": {
+      "mapFile": "overworld_c7_6_snow_9os8e.tmj",
+      "name": "長白雪域分境 (7, 6)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,6": {
+      "mapFile": "overworld_c8_6_plains_3tte5.tmj",
+      "name": "中原平原分境 (8, 6)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,6": {
+      "mapFile": "overworld_c9_6_desert_3ftra.tmj",
+      "name": "戈壁沙海分境 (9, 6)",
+      "biome": "DESERT",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,6": {
+      "mapFile": "overworld_c10_6_swamp_7bzml.tmj",
+      "name": "苗疆迷沼分境 (10, 6)",
+      "biome": "SWAMP",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,6": {
+      "mapFile": "overworld_c11_6_desert_88ou5.tmj",
+      "name": "戈壁沙海分境 (11, 6)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,6": {
+      "mapFile": "overworld_c12_6_plains_6wbbj.tmj",
+      "name": "中原平原分境 (12, 6)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "13,6": {
+      "mapFile": "overworld_c13_6_mountain_2u91y.tmj",
+      "name": "蜀道重巒分境 (13, 6)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,6": {
-      "mapFile": "overworld_c14_6_desert_9vxqf.tmj",
-      "name": "戈壁沙海分境 (14, 6)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c14_6_mountain_1bxn3.tmj",
+      "name": "蜀道重巒分境 (14, 6)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
@@ -1566,12 +1566,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,6": {
-      "mapFile": "overworld_c15_6_mountain_64utg.tmj",
-      "name": "蜀道重巒分境 (15, 6)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c15_6_plains_z8w1.tmj",
+      "name": "中原平原分境 (15, 6)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
@@ -1580,27 +1580,13 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,7": {
-      "mapFile": "overworld_c0_7_swamp_8ikx3.tmj",
+      "mapFile": "overworld_c0_7_swamp_8jp2c.tmj",
       "name": "苗疆迷沼分境 (0, 7)",
       "biome": "SWAMP",
       "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,7": {
-      "mapFile": "overworld_c1_7_plains_6pqvj.tmj",
-      "name": "中原平原分境 (1, 7)",
-      "biome": "PLAINS",
-      "difficulty": 2,
       "pois": {
         "hasInn": false,
         "hasTown": false,
@@ -1608,12 +1594,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "2,7": {
-      "mapFile": "overworld_c2_7_desert_9w1es.tmj",
-      "name": "戈壁沙海分境 (2, 7)",
-      "biome": "DESERT",
+    "1,7": {
+      "mapFile": "overworld_c1_7_mountain_5aeod.tmj",
+      "name": "蜀道重巒分境 (1, 7)",
+      "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -1622,10 +1608,24 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "2,7": {
+      "mapFile": "overworld_c2_7_plains_7kzey.tmj",
+      "name": "中原平原分境 (2, 7)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,7": {
-      "mapFile": "overworld_c3_7_swamp_2ouyq.tmj",
+      "mapFile": "overworld_c3_7_swamp_yem9.tmj",
       "name": "苗疆迷沼分境 (3, 7)",
       "biome": "SWAMP",
       "difficulty": 1,
@@ -1636,12 +1636,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,7": {
-      "mapFile": "overworld_c4_7_snow_48thd.tmj",
-      "name": "長白雪域分境 (4, 7)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c4_7_swamp_33ahk.tmj",
+      "name": "苗疆迷沼分境 (4, 7)",
+      "biome": "SWAMP",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
@@ -1650,12 +1650,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "5,7": {
-      "mapFile": "overworld_c5_7_swamp_8fey4.tmj",
-      "name": "苗疆迷沼分境 (5, 7)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c5_7_plains_7dp22.tmj",
+      "name": "中原平原分境 (5, 7)",
+      "biome": "PLAINS",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
@@ -1664,24 +1664,24 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "6,7": {
-      "mapFile": "overworld_c6_7_desert_9t9tr.tmj",
-      "name": "戈壁沙海分境 (6, 7)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c6_7_plains_7iamz.tmj",
+      "name": "中原平原分境 (6, 7)",
+      "biome": "PLAINS",
       "difficulty": 1,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "7,7": {
-      "mapFile": "overworld_c7_7_swamp_6l9mf.tmj",
+      "mapFile": "overworld_c7_7_swamp_5u1zj.tmj",
       "name": "苗疆迷沼分境 (7, 7)",
       "biome": "SWAMP",
       "difficulty": 1,
@@ -1692,82 +1692,82 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "8,7": {
-      "mapFile": "overworld_c8_7_desert_9gkb5.tmj",
-      "name": "戈壁沙海分境 (8, 7)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c8_7_snow_1xftg.tmj",
+      "name": "長白雪域分境 (8, 7)",
+      "biome": "SNOW",
       "difficulty": 1,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,7": {
-      "mapFile": "overworld_c9_7_plains_4pa5i.tmj",
-      "name": "中原平原分境 (9, 7)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,7": {
-      "mapFile": "overworld_c10_7_desert_48np6.tmj",
-      "name": "戈壁沙海分境 (10, 7)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c9_7_swamp_g2ep.tmj",
+      "name": "苗疆迷沼分境 (9, 7)",
+      "biome": "SWAMP",
       "difficulty": 1,
       "pois": {
         "hasInn": false,
         "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,7": {
-      "mapFile": "overworld_c11_7_plains_79wbi.tmj",
-      "name": "中原平原分境 (11, 7)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,7": {
-      "mapFile": "overworld_c12_7_snow_5tgdp.tmj",
-      "name": "長白雪域分境 (12, 7)",
-      "biome": "SNOW",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
         "hasSectBranch": true,
         "sectHqName": null,
-        "factionName": "華山派"
+        "factionName": "少林寺"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,7": {
+      "mapFile": "overworld_c10_7_plains_2jspe.tmj",
+      "name": "中原平原分境 (10, 7)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,7": {
+      "mapFile": "overworld_c11_7_snow_vg6n.tmj",
+      "name": "長白雪域分境 (11, 7)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,7": {
+      "mapFile": "overworld_c12_7_plains_31sr0.tmj",
+      "name": "中原平原分境 (12, 7)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,7": {
-      "mapFile": "overworld_c13_7_plains_2b3k.tmj",
-      "name": "中原平原分境 (13, 7)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c13_7_mountain_8fuyw.tmj",
+      "name": "蜀道重巒分境 (13, 7)",
+      "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -1776,12 +1776,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,7": {
-      "mapFile": "overworld_c14_7_desert_3916.tmj",
-      "name": "戈壁沙海分境 (14, 7)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c14_7_swamp_6bwo5.tmj",
+      "name": "苗疆迷沼分境 (14, 7)",
+      "biome": "SWAMP",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -1790,54 +1790,54 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,7": {
-      "mapFile": "overworld_c15_7_snow_2fsbr.tmj",
-      "name": "長白雪域分境 (15, 7)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c15_7_desert_8ugyx.tmj",
+      "name": "戈壁沙海分境 (15, 7)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
-        "hasSectBranch": false,
+        "hasSectBranch": true,
         "sectHqName": null,
-        "factionName": ""
+        "factionName": "逍遙派"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,8": {
-      "mapFile": "overworld_c0_8_plains_6hg3e.tmj",
+      "mapFile": "overworld_c0_8_plains_9nq5f.tmj",
       "name": "中原平原分境 (0, 8)",
       "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,8": {
-      "mapFile": "overworld_c1_8_mountain_58ujj.tmj",
-      "name": "蜀道重巒分境 (1, 8)",
-      "biome": "MOUNTAIN",
-      "difficulty": 2,
-      "pois": {
         "hasInn": false,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "1,8": {
+      "mapFile": "overworld_c1_8_plains_2xy4w.tmj",
+      "name": "中原平原分境 (1, 8)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,8": {
-      "mapFile": "overworld_c2_8_plains_7weo3.tmj",
-      "name": "中原平原分境 (2, 8)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c2_8_snow_0wv6.tmj",
+      "name": "長白雪域分境 (2, 8)",
+      "biome": "SNOW",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -1846,95 +1846,81 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,8": {
-      "mapFile": "overworld_c3_8_plains_8b7jz.tmj",
+      "mapFile": "overworld_c3_8_plains_2relo.tmj",
       "name": "中原平原分境 (3, 8)",
       "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,8": {
-      "mapFile": "overworld_c4_8_mountain_89vzr.tmj",
-      "name": "蜀道重巒分境 (4, 8)",
+      "mapFile": "overworld_c4_8_desert_3i35t.tmj",
+      "name": "戈壁沙海分境 (4, 8)",
+      "biome": "DESERT",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,8": {
+      "mapFile": "overworld_c5_8_snow_8wgwc.tmj",
+      "name": "長白雪域分境 (5, 8)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,8": {
+      "mapFile": "overworld_c6_8_mountain_9dhyx.tmj",
+      "name": "蜀道重巒分境 (6, 8)",
       "biome": "MOUNTAIN",
       "difficulty": 1,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,8": {
-      "mapFile": "overworld_c5_8_plains_7vny.tmj",
-      "name": "中原平原分境 (5, 8)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,8": {
-      "mapFile": "overworld_c6_8_plains_6qefk.tmj",
-      "name": "中原平原分境 (6, 8)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "7,8": {
-      "mapFile": "overworld_c7_8_swamp_9s7ht.tmj",
+      "mapFile": "overworld_c7_8_swamp_3rw3s.tmj",
       "name": "苗疆迷沼分境 (7, 8)",
       "biome": "SWAMP",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,8": {
-      "mapFile": "overworld_c8_8_desert_sxvs.tmj",
-      "name": "戈壁沙海分境 (8, 8)",
-      "biome": "DESERT",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "9,8": {
-      "mapFile": "overworld_c9_8_swamp_x4f3.tmj",
-      "name": "苗疆迷沼分境 (9, 8)",
+    "8,8": {
+      "mapFile": "overworld_c8_8_swamp_4wgr.tmj",
+      "name": "苗疆迷沼分境 (8, 8)",
       "biome": "SWAMP",
       "difficulty": 1,
       "pois": {
@@ -1944,40 +1930,54 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "10,8": {
-      "mapFile": "overworld_c10_8_desert_1gxiq.tmj",
-      "name": "戈壁沙海分境 (10, 8)",
-      "biome": "DESERT",
+    "9,8": {
+      "mapFile": "overworld_c9_8_mountain_2o1vk.tmj",
+      "name": "蜀道重巒分境 (9, 8)",
+      "biome": "MOUNTAIN",
       "difficulty": 1,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "11,8": {
-      "mapFile": "overworld_c11_8_plains_965o5.tmj",
-      "name": "中原平原分境 (11, 8)",
-      "biome": "PLAINS",
-      "difficulty": 2,
+    "10,8": {
+      "mapFile": "overworld_c10_8_swamp_8l5fv.tmj",
+      "name": "苗疆迷沼分境 (10, 8)",
+      "biome": "SWAMP",
+      "difficulty": 1,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,8": {
+      "mapFile": "overworld_c11_8_mountain_3mahj.tmj",
+      "name": "蜀道重巒分境 (11, 8)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,8": {
-      "mapFile": "overworld_c12_8_plains_54qv7.tmj",
-      "name": "中原平原分境 (12, 8)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c12_8_swamp_1hf80.tmj",
+      "name": "苗疆迷沼分境 (12, 8)",
+      "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -1986,12 +1986,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,8": {
-      "mapFile": "overworld_c13_8_snow_8xoxj.tmj",
-      "name": "長白雪域分境 (13, 8)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c13_8_plains_16rx0.tmj",
+      "name": "中原平原分境 (13, 8)",
+      "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -2000,26 +2000,26 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,8": {
-      "mapFile": "overworld_c14_8_mountain_17yjl.tmj",
+      "mapFile": "overworld_c14_8_mountain_29kx7.tmj",
       "name": "蜀道重巒分境 (14, 8)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,8": {
-      "mapFile": "overworld_c15_8_mountain_78fhg.tmj",
-      "name": "蜀道重巒分境 (15, 8)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c15_8_desert_7dneq.tmj",
+      "name": "戈壁沙海分境 (15, 8)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
@@ -2028,38 +2028,38 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,9": {
-      "mapFile": "overworld_c0_9_desert_7hng1.tmj",
-      "name": "戈壁沙海分境 (0, 9)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c0_9_plains_39ix5.tmj",
+      "name": "中原平原分境 (0, 9)",
+      "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
-        "hasTown": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,9": {
-      "mapFile": "overworld_c1_9_snow_21nb8.tmj",
+      "mapFile": "overworld_c1_9_snow_8oy9v.tmj",
       "name": "長白雪域分境 (1, 9)",
       "biome": "SNOW",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,9": {
-      "mapFile": "overworld_c2_9_swamp_2kkck.tmj",
+      "mapFile": "overworld_c2_9_swamp_3duyp.tmj",
       "name": "苗疆迷沼分境 (2, 9)",
       "biome": "SWAMP",
       "difficulty": 2,
@@ -2070,25 +2070,81 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,9": {
-      "mapFile": "overworld_c3_9_mountain_4xwhl.tmj",
-      "name": "蜀道重巒分境 (3, 9)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c3_9_snow_80zrv.tmj",
+      "name": "長白雪域分境 (3, 9)",
+      "biome": "SNOW",
       "difficulty": 2,
       "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,9": {
+      "mapFile": "overworld_c4_9_plains_4znz5.tmj",
+      "name": "中原平原分境 (4, 9)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,9": {
+      "mapFile": "overworld_c5_9_snow_8punu.tmj",
+      "name": "長白雪域分境 (5, 9)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
         "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "4,9": {
-      "mapFile": "overworld_c4_9_mountain_3h929.tmj",
-      "name": "蜀道重巒分境 (4, 9)",
+    "6,9": {
+      "mapFile": "overworld_c6_9_swamp_9jq36.tmj",
+      "name": "苗疆迷沼分境 (6, 9)",
+      "biome": "SWAMP",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,9": {
+      "mapFile": "overworld_c7_9_mountain_66a7g.tmj",
+      "name": "蜀道重巒分境 (7, 9)",
+      "biome": "MOUNTAIN",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,9": {
+      "mapFile": "overworld_c8_9_mountain_1yij9.tmj",
+      "name": "蜀道重巒分境 (8, 9)",
       "biome": "MOUNTAIN",
       "difficulty": 1,
       "pois": {
@@ -2098,66 +2154,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,9": {
-      "mapFile": "overworld_c5_9_plains_9k9i8.tmj",
-      "name": "中原平原分境 (5, 9)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,9": {
-      "mapFile": "overworld_c6_9_plains_9px75.tmj",
-      "name": "中原平原分境 (6, 9)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,9": {
-      "mapFile": "overworld_c7_9_plains_8668u.tmj",
-      "name": "中原平原分境 (7, 9)",
-      "biome": "PLAINS",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,9": {
-      "mapFile": "overworld_c8_9_desert_4j59v.tmj",
-      "name": "戈壁沙海分境 (8, 9)",
-      "biome": "DESERT",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,9": {
-      "mapFile": "overworld_c9_9_snow_ruua.tmj",
+      "mapFile": "overworld_c9_9_snow_7dysi.tmj",
       "name": "長白雪域分境 (9, 9)",
       "biome": "SNOW",
       "difficulty": 1,
@@ -2168,25 +2168,39 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,9": {
-      "mapFile": "overworld_c10_9_swamp_3aly.tmj",
-      "name": "苗疆迷沼分境 (10, 9)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c10_9_plains_4m4je.tmj",
+      "name": "中原平原分境 (10, 9)",
+      "biome": "PLAINS",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": true,
+        "hasTown": false,
+        "hasSectBranch": false,
         "sectHqName": null,
-        "factionName": "武當派"
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "11,9": {
-      "mapFile": "overworld_c11_9_snow_5i3f5.tmj",
-      "name": "長白雪域分境 (11, 9)",
+      "mapFile": "overworld_c11_9_mountain_70g9t.tmj",
+      "name": "蜀道重巒分境 (11, 9)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "華山派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,9": {
+      "mapFile": "overworld_c12_9_snow_46r5u.tmj",
+      "name": "長白雪域分境 (12, 9)",
       "biome": "SNOW",
       "difficulty": 2,
       "pois": {
@@ -2196,54 +2210,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,9": {
-      "mapFile": "overworld_c12_9_mountain_269m5.tmj",
-      "name": "蜀道重巒分境 (12, 9)",
-      "biome": "MOUNTAIN",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,9": {
-      "mapFile": "overworld_c13_9_swamp_6shhg.tmj",
-      "name": "丐幫總壇 (13, 9)",
-      "biome": "SWAMP",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": "丐幫",
-        "factionName": "丐幫"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "14,9": {
-      "mapFile": "overworld_c14_9_plains_9il5.tmj",
-      "name": "中原平原分境 (14, 9)",
+      "mapFile": "overworld_c13_9_plains_yra6.tmj",
+      "name": "中原平原分境 (13, 9)",
       "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "14,9": {
+      "mapFile": "overworld_c14_9_snow_2x2q6.tmj",
+      "name": "長白雪域分境 (14, 9)",
+      "biome": "SNOW",
+      "difficulty": 3,
+      "pois": {
         "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,9": {
-      "mapFile": "overworld_c15_9_desert_1ljm3.tmj",
-      "name": "戈壁沙海分境 (15, 9)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c15_9_snow_2820p.tmj",
+      "name": "長白雪域分境 (15, 9)",
+      "biome": "SNOW",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
@@ -2252,54 +2252,54 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,10": {
-      "mapFile": "overworld_c0_10_desert_1ct79.tmj",
-      "name": "戈壁沙海分境 (0, 10)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c0_10_snow_2hczf.tmj",
+      "name": "長白雪域分境 (0, 10)",
+      "biome": "SNOW",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
-        "hasTown": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,10": {
-      "mapFile": "overworld_c1_10_mountain_8llkr.tmj",
+      "mapFile": "overworld_c1_10_mountain_q0zr.tmj",
       "name": "蜀道重巒分境 (1, 10)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,10": {
-      "mapFile": "overworld_c2_10_snow_8oa6s.tmj",
-      "name": "長白雪域分境 (2, 10)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c2_10_plains_gj6b.tmj",
+      "name": "中原平原分境 (2, 10)",
+      "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
-        "hasTown": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,10": {
-      "mapFile": "overworld_c3_10_snow_1ocd1.tmj",
-      "name": "長白雪域分境 (3, 10)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c3_10_mountain_r6hy.tmj",
+      "name": "蜀道重巒分境 (3, 10)",
+      "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
@@ -2308,12 +2308,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,10": {
-      "mapFile": "overworld_c4_10_snow_801q6.tmj",
-      "name": "長白雪域分境 (4, 10)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c4_10_plains_2buq.tmj",
+      "name": "中原平原分境 (4, 10)",
+      "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -2322,24 +2322,24 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "5,10": {
-      "mapFile": "overworld_c5_10_plains_akws.tmj",
+      "mapFile": "overworld_c5_10_plains_5b1k0.tmj",
       "name": "中原平原分境 (5, 10)",
       "biome": "PLAINS",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "6,10": {
-      "mapFile": "overworld_c6_10_plains_6zlzx.tmj",
+      "mapFile": "overworld_c6_10_plains_7s73x.tmj",
       "name": "中原平原分境 (6, 10)",
       "biome": "PLAINS",
       "difficulty": 1,
@@ -2350,10 +2350,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "7,10": {
-      "mapFile": "overworld_c7_10_desert_lh8j.tmj",
+      "mapFile": "overworld_c7_10_desert_2brfh.tmj",
       "name": "戈壁沙海分境 (7, 10)",
       "biome": "DESERT",
       "difficulty": 1,
@@ -2364,349 +2364,41 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "8,10": {
-      "mapFile": "overworld_c8_10_plains_1p4hh.tmj",
-      "name": "中原平原分境 (8, 10)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c8_10_mountain_57yqx.tmj",
+      "name": "蜀道重巒分境 (8, 10)",
+      "biome": "MOUNTAIN",
       "difficulty": 1,
       "pois": {
         "hasInn": true,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,10": {
-      "mapFile": "overworld_c9_10_swamp_8918b.tmj",
-      "name": "苗疆迷沼分境 (9, 10)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c9_10_plains_40xwy.tmj",
+      "name": "中原平原分境 (9, 10)",
+      "biome": "PLAINS",
       "difficulty": 1,
       "pois": {
-        "hasInn": true,
-        "hasTown": false,
+        "hasInn": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,10": {
-      "mapFile": "overworld_c10_10_plains_ndkn.tmj",
-      "name": "中原平原分境 (10, 10)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,10": {
-      "mapFile": "overworld_c11_10_plains_1087a.tmj",
-      "name": "中原平原分境 (11, 10)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,10": {
-      "mapFile": "overworld_c12_10_desert_2gye2.tmj",
-      "name": "戈壁沙海分境 (12, 10)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "13,10": {
-      "mapFile": "overworld_c13_10_swamp_68onp.tmj",
-      "name": "苗疆迷沼分境 (13, 10)",
-      "biome": "SWAMP",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "14,10": {
-      "mapFile": "overworld_c14_10_swamp_7znlf.tmj",
-      "name": "苗疆迷沼分境 (14, 10)",
-      "biome": "SWAMP",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "15,10": {
-      "mapFile": "overworld_c15_10_swamp_12xkg.tmj",
-      "name": "苗疆迷沼分境 (15, 10)",
-      "biome": "SWAMP",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "0,11": {
-      "mapFile": "overworld_c0_11_mountain_5xejn.tmj",
-      "name": "蜀道重巒分境 (0, 11)",
+      "mapFile": "overworld_c10_10_mountain_qefz.tmj",
+      "name": "蜀道重巒分境 (10, 10)",
       "biome": "MOUNTAIN",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,11": {
-      "mapFile": "overworld_c1_11_snow_19fa1.tmj",
-      "name": "長白雪域分境 (1, 11)",
-      "biome": "SNOW",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "2,11": {
-      "mapFile": "overworld_c2_11_plains_4fvb1.tmj",
-      "name": "中原平原分境 (2, 11)",
-      "biome": "PLAINS",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "3,11": {
-      "mapFile": "overworld_c3_11_snow_6qbvn.tmj",
-      "name": "長白雪域分境 (3, 11)",
-      "biome": "SNOW",
       "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "4,11": {
-      "mapFile": "overworld_c4_11_plains_5lfcn.tmj",
-      "name": "中原平原分境 (4, 11)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,11": {
-      "mapFile": "overworld_c5_11_plains_9btpm.tmj",
-      "name": "中原平原分境 (5, 11)",
-      "biome": "PLAINS",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,11": {
-      "mapFile": "overworld_c6_11_mountain_32x6v.tmj",
-      "name": "蜀道重巒分境 (6, 11)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,11": {
-      "mapFile": "overworld_c7_11_mountain_3qlmu.tmj",
-      "name": "蜀道重巒分境 (7, 11)",
-      "biome": "MOUNTAIN",
-      "difficulty": 1,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,11": {
-      "mapFile": "overworld_c8_11_desert_7ostq.tmj",
-      "name": "戈壁沙海分境 (8, 11)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,11": {
-      "mapFile": "overworld_c9_11_swamp_1nmce.tmj",
-      "name": "苗疆迷沼分境 (9, 11)",
-      "biome": "SWAMP",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,11": {
-      "mapFile": "overworld_c10_11_desert_6cfz5.tmj",
-      "name": "戈壁沙海分境 (10, 11)",
-      "biome": "DESERT",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,11": {
-      "mapFile": "overworld_c11_11_snow_3j6kn.tmj",
-      "name": "長白雪域分境 (11, 11)",
-      "biome": "SNOW",
-      "difficulty": 2,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,11": {
-      "mapFile": "overworld_c12_11_mountain_1omgl.tmj",
-      "name": "蜀道重巒分境 (12, 11)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "13,11": {
-      "mapFile": "overworld_c13_11_plains_248jv.tmj",
-      "name": "中原平原分境 (13, 11)",
-      "biome": "PLAINS",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "14,11": {
-      "mapFile": "overworld_c14_11_snow_g0b1.tmj",
-      "name": "長白雪域分境 (14, 11)",
-      "biome": "SNOW",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "15,11": {
-      "mapFile": "overworld_c15_11_mountain_67y9f.tmj",
-      "name": "蜀道重巒分境 (15, 11)",
-      "biome": "MOUNTAIN",
-      "difficulty": 5,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "0,12": {
-      "mapFile": "overworld_c0_12_plains_57lmh.tmj",
-      "name": "中原平原分境 (0, 12)",
-      "biome": "PLAINS",
-      "difficulty": 4,
       "pois": {
         "hasInn": true,
         "hasTown": false,
@@ -2714,12 +2406,82 @@
         "sectHqName": null,
         "factionName": "少林寺"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "1,12": {
-      "mapFile": "overworld_c1_12_swamp_5brte.tmj",
-      "name": "苗疆迷沼分境 (1, 12)",
+    "11,10": {
+      "mapFile": "overworld_c11_10_desert_9wczr.tmj",
+      "name": "戈壁沙海分境 (11, 10)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "峨嵋派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,10": {
+      "mapFile": "overworld_c12_10_snow_5bauo.tmj",
+      "name": "長白雪域分境 (12, 10)",
+      "biome": "SNOW",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "13,10": {
+      "mapFile": "overworld_c13_10_desert_3iij0.tmj",
+      "name": "戈壁沙海分境 (13, 10)",
+      "biome": "DESERT",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "14,10": {
+      "mapFile": "overworld_c14_10_mountain_1urws.tmj",
+      "name": "蜀道重巒分境 (14, 10)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "15,10": {
+      "mapFile": "overworld_c15_10_swamp_7ihqf.tmj",
+      "name": "苗疆迷沼分境 (15, 10)",
       "biome": "SWAMP",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "0,11": {
+      "mapFile": "overworld_c0_11_plains_4gzgj.tmj",
+      "name": "中原平原分境 (0, 11)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
@@ -2728,25 +2490,179 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "2,12": {
-      "mapFile": "overworld_c2_12_mountain_5e76r.tmj",
-      "name": "蜀道重巒分境 (2, 12)",
+    "1,11": {
+      "mapFile": "overworld_c1_11_desert_6ainv.tmj",
+      "name": "戈壁沙海分境 (1, 11)",
+      "biome": "DESERT",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "2,11": {
+      "mapFile": "overworld_c2_11_plains_3edvm.tmj",
+      "name": "中原平原分境 (2, 11)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "3,11": {
+      "mapFile": "overworld_c3_11_desert_91nw6.tmj",
+      "name": "戈壁沙海分境 (3, 11)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,11": {
+      "mapFile": "overworld_c4_11_plains_91r94.tmj",
+      "name": "中原平原分境 (4, 11)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,11": {
+      "mapFile": "overworld_c5_11_plains_9ezjq.tmj",
+      "name": "中原平原分境 (5, 11)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "6,11": {
+      "mapFile": "overworld_c6_11_swamp_5zx3a.tmj",
+      "name": "苗疆迷沼分境 (6, 11)",
+      "biome": "SWAMP",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "丐幫"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,11": {
+      "mapFile": "overworld_c7_11_plains_973lc.tmj",
+      "name": "中原平原分境 (7, 11)",
+      "biome": "PLAINS",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": true,
+        "sectHqName": null,
+        "factionName": "武當派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,11": {
+      "mapFile": "overworld_c8_11_snow_5ujlx.tmj",
+      "name": "長白雪域分境 (8, 11)",
+      "biome": "SNOW",
+      "difficulty": 1,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,11": {
+      "mapFile": "overworld_c9_11_desert_6czid.tmj",
+      "name": "戈壁沙海分境 (9, 11)",
+      "biome": "DESERT",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,11": {
+      "mapFile": "overworld_c10_11_plains_m8tb.tmj",
+      "name": "中原平原分境 (10, 11)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,11": {
+      "mapFile": "overworld_c11_11_mountain_2bcwi.tmj",
+      "name": "蜀道重巒分境 (11, 11)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,11": {
+      "mapFile": "overworld_c12_11_mountain_28g70.tmj",
+      "name": "蜀道重巒分境 (12, 11)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "3,12": {
-      "mapFile": "overworld_c3_12_snow_7kq0l.tmj",
-      "name": "長白雪域分境 (3, 12)",
+    "13,11": {
+      "mapFile": "overworld_c13_11_snow_c5b8.tmj",
+      "name": "長白雪域分境 (13, 11)",
       "biome": "SNOW",
       "difficulty": 3,
       "pois": {
@@ -2756,27 +2672,69 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "4,12": {
-      "mapFile": "overworld_c4_12_snow_7iohg.tmj",
-      "name": "長白雪域分境 (4, 12)",
-      "biome": "SNOW",
-      "difficulty": 2,
+    "14,11": {
+      "mapFile": "overworld_c14_11_swamp_4pf43.tmj",
+      "name": "苗疆迷沼分境 (14, 11)",
+      "biome": "SWAMP",
+      "difficulty": 4,
       "pois": {
-        "hasInn": false,
-        "hasTown": true,
+        "hasInn": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "5,12": {
-      "mapFile": "overworld_c5_12_swamp_8m69u.tmj",
-      "name": "苗疆迷沼分境 (5, 12)",
+    "15,11": {
+      "mapFile": "overworld_c15_11_plains_3mafe.tmj",
+      "name": "中原平原分境 (15, 11)",
+      "biome": "PLAINS",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "0,12": {
+      "mapFile": "overworld_c0_12_swamp_6tsyr.tmj",
+      "name": "苗疆迷沼分境 (0, 12)",
       "biome": "SWAMP",
-      "difficulty": 2,
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "1,12": {
+      "mapFile": "overworld_c1_12_mountain_9ii52.tmj",
+      "name": "蜀道重巒分境 (1, 12)",
+      "biome": "MOUNTAIN",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "2,12": {
+      "mapFile": "overworld_c2_12_plains_58fxx.tmj",
+      "name": "中原平原分境 (2, 12)",
+      "biome": "PLAINS",
+      "difficulty": 3,
       "pois": {
         "hasInn": true,
         "hasTown": true,
@@ -2784,12 +2742,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "6,12": {
-      "mapFile": "overworld_c6_12_swamp_3oqbc.tmj",
-      "name": "苗疆迷沼分境 (6, 12)",
+    "3,12": {
+      "mapFile": "overworld_c3_12_swamp_4l9bc.tmj",
+      "name": "苗疆迷沼分境 (3, 12)",
       "biome": "SWAMP",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "4,12": {
+      "mapFile": "overworld_c4_12_mountain_3tms7.tmj",
+      "name": "蜀道重巒分境 (4, 12)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,12": {
+      "mapFile": "overworld_c5_12_plains_4axl3.tmj",
+      "name": "中原平原分境 (5, 12)",
+      "biome": "PLAINS",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
@@ -2798,11 +2784,11 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "7,12": {
-      "mapFile": "overworld_c7_12_desert_8qugr.tmj",
-      "name": "戈壁沙海分境 (7, 12)",
+    "6,12": {
+      "mapFile": "overworld_c6_12_desert_208y9.tmj",
+      "name": "戈壁沙海分境 (6, 12)",
       "biome": "DESERT",
       "difficulty": 2,
       "pois": {
@@ -2812,124 +2798,138 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "8,12": {
-      "mapFile": "overworld_c8_12_desert_6cqqq.tmj",
-      "name": "戈壁沙海分境 (8, 12)",
-      "biome": "DESERT",
+    "7,12": {
+      "mapFile": "overworld_c7_12_swamp_2awow.tmj",
+      "name": "苗疆迷沼分境 (7, 12)",
+      "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,12": {
+      "mapFile": "overworld_c8_12_plains_9jein.tmj",
+      "name": "中原平原分境 (8, 12)",
+      "biome": "PLAINS",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,12": {
-      "mapFile": "overworld_c9_12_mountain_78sj.tmj",
+      "mapFile": "overworld_c9_12_mountain_3x0km.tmj",
       "name": "蜀道重巒分境 (9, 12)",
       "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
-        "hasInn": true,
-        "hasTown": false,
+        "hasInn": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,12": {
-      "mapFile": "overworld_c10_12_swamp_6g2ye.tmj",
+      "mapFile": "overworld_c10_12_swamp_1q9i9.tmj",
       "name": "苗疆迷沼分境 (10, 12)",
       "biome": "SWAMP",
       "difficulty": 2,
       "pois": {
         "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,12": {
+      "mapFile": "overworld_c11_12_mountain_8zcle.tmj",
+      "name": "蜀道重巒分境 (11, 12)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "11,12": {
-      "mapFile": "overworld_c11_12_swamp_1q086.tmj",
-      "name": "苗疆迷沼分境 (11, 12)",
-      "biome": "SWAMP",
+    "12,12": {
+      "mapFile": "overworld_c12_12_desert_4uxkk.tmj",
+      "name": "戈壁沙海分境 (12, 12)",
+      "biome": "DESERT",
       "difficulty": 3,
       "pois": {
         "hasInn": false,
         "hasTown": true,
-        "hasSectBranch": true,
-        "sectHqName": null,
-        "factionName": "峨嵋派"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,12": {
-      "mapFile": "overworld_c12_12_swamp_52raq.tmj",
-      "name": "苗疆迷沼分境 (12, 12)",
-      "biome": "SWAMP",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,12": {
-      "mapFile": "overworld_c13_12_snow_3k5br.tmj",
-      "name": "長白雪域分境 (13, 12)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c13_12_plains_57gr7.tmj",
+      "name": "中原平原分境 (13, 12)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,12": {
-      "mapFile": "overworld_c14_12_plains_9ld20.tmj",
-      "name": "中原平原分境 (14, 12)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c14_12_mountain_5gkhy.tmj",
+      "name": "蜀道重巒分境 (14, 12)",
+      "biome": "MOUNTAIN",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,12": {
-      "mapFile": "overworld_c15_12_mountain_7i1t5.tmj",
-      "name": "蜀道重巒分境 (15, 12)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c15_12_plains_6tima.tmj",
+      "name": "中原平原分境 (15, 12)",
+      "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,13": {
-      "mapFile": "overworld_c0_13_plains_7tnmk.tmj",
-      "name": "中原平原分境 (0, 13)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c0_13_swamp_0fbp.tmj",
+      "name": "苗疆迷沼分境 (0, 13)",
+      "biome": "SWAMP",
       "difficulty": 5,
       "pois": {
         "hasInn": true,
@@ -2938,40 +2938,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,13": {
-      "mapFile": "overworld_c1_13_plains_84ygg.tmj",
-      "name": "中原平原分境 (1, 13)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c1_13_desert_5v9gd.tmj",
+      "name": "戈壁沙海分境 (1, 13)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
-        "hasTown": true,
+        "hasInn": false,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,13": {
-      "mapFile": "overworld_c2_13_plains_1savo.tmj",
+      "mapFile": "overworld_c2_13_plains_98qve.tmj",
       "name": "中原平原分境 (2, 13)",
       "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,13": {
-      "mapFile": "overworld_c3_13_snow_im6t.tmj",
-      "name": "長白雪域分境 (3, 13)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c3_13_plains_43sh1.tmj",
+      "name": "中原平原分境 (3, 13)",
+      "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -2980,110 +2980,110 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,13": {
-      "mapFile": "overworld_c4_13_desert_3xzda.tmj",
-      "name": "戈壁沙海分境 (4, 13)",
-      "biome": "DESERT",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "5,13": {
-      "mapFile": "overworld_c5_13_swamp_3lc05.tmj",
-      "name": "苗疆迷沼分境 (5, 13)",
+      "mapFile": "overworld_c4_13_swamp_ajeq.tmj",
+      "name": "苗疆迷沼分境 (4, 13)",
       "biome": "SWAMP",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "5,13": {
+      "mapFile": "overworld_c5_13_plains_6tlf9.tmj",
+      "name": "中原平原分境 (5, 13)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "6,13": {
-      "mapFile": "overworld_c6_13_mountain_9eyik.tmj",
+      "mapFile": "overworld_c6_13_mountain_5wxsy.tmj",
       "name": "蜀道重巒分境 (6, 13)",
       "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,13": {
+      "mapFile": "overworld_c7_13_mountain_6fo0a.tmj",
+      "name": "蜀道重巒分境 (7, 13)",
+      "biome": "MOUNTAIN",
+      "difficulty": 2,
+      "pois": {
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "7,13": {
-      "mapFile": "overworld_c7_13_snow_4t5d.tmj",
-      "name": "長白雪域分境 (7, 13)",
-      "biome": "SNOW",
+    "8,13": {
+      "mapFile": "overworld_c8_13_mountain_743dj.tmj",
+      "name": "蜀道重巒分境 (8, 13)",
+      "biome": "MOUNTAIN",
       "difficulty": 2,
       "pois": {
         "hasInn": true,
-        "hasTown": false,
+        "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,13": {
-      "mapFile": "overworld_c8_13_mountain_2nny3.tmj",
-      "name": "蜀道重巒分境 (8, 13)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "9,13": {
-      "mapFile": "overworld_c9_13_plains_40v22.tmj",
-      "name": "中原平原分境 (9, 13)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c9_13_snow_3b4e2.tmj",
+      "name": "長白雪域分境 (9, 13)",
+      "biome": "SNOW",
       "difficulty": 3,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,13": {
-      "mapFile": "overworld_c10_13_plains_7kx7e.tmj",
-      "name": "中原平原分境 (10, 13)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c10_13_desert_39fst.tmj",
+      "name": "戈壁沙海分境 (10, 13)",
+      "biome": "DESERT",
       "difficulty": 3,
       "pois": {
-        "hasInn": false,
-        "hasTown": true,
+        "hasInn": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "11,13": {
-      "mapFile": "overworld_c11_13_plains_72kcu.tmj",
-      "name": "中原平原分境 (11, 13)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c11_13_mountain_36xzn.tmj",
+      "name": "蜀道重巒分境 (11, 13)",
+      "biome": "MOUNTAIN",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
@@ -3092,40 +3092,40 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "12,13": {
-      "mapFile": "overworld_c12_13_snow_6usej.tmj",
-      "name": "長白雪域分境 (12, 13)",
-      "biome": "SNOW",
+      "mapFile": "overworld_c12_13_mountain_8n9ie.tmj",
+      "name": "蜀道重巒分境 (12, 13)",
+      "biome": "MOUNTAIN",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "13,13": {
-      "mapFile": "overworld_c13_13_plains_479q8.tmj",
-      "name": "中原平原分境 (13, 13)",
-      "biome": "PLAINS",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
         "hasTown": true,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "13,13": {
+      "mapFile": "overworld_c13_13_desert_5y83g.tmj",
+      "name": "逍遙派總壇 (13, 13)",
+      "biome": "DESERT",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": "逍遙派",
+        "factionName": "逍遙派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,13": {
-      "mapFile": "overworld_c14_13_mountain_8j0k1.tmj",
-      "name": "蜀道重巒分境 (14, 13)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c14_13_plains_taur.tmj",
+      "name": "中原平原分境 (14, 13)",
+      "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
         "hasInn": true,
@@ -3134,12 +3134,26 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,13": {
-      "mapFile": "overworld_c15_13_mountain_t4uc.tmj",
-      "name": "蜀道重巒分境 (15, 13)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c15_13_plains_69p2y.tmj",
+      "name": "中原平原分境 (15, 13)",
+      "biome": "PLAINS",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "0,14": {
+      "mapFile": "overworld_c0_14_snow_2sz07.tmj",
+      "name": "長白雪域分境 (0, 14)",
+      "biome": "SNOW",
       "difficulty": 5,
       "pois": {
         "hasInn": true,
@@ -3148,40 +3162,26 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "0,14": {
-      "mapFile": "overworld_c0_14_desert_61w7x.tmj",
-      "name": "戈壁沙海分境 (0, 14)",
+    "1,14": {
+      "mapFile": "overworld_c1_14_desert_2aucm.tmj",
+      "name": "戈壁沙海分境 (1, 14)",
       "biome": "DESERT",
       "difficulty": 5,
       "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "1,14": {
-      "mapFile": "overworld_c1_14_snow_7q67s.tmj",
-      "name": "長白雪域分境 (1, 14)",
-      "biome": "SNOW",
-      "difficulty": 5,
-      "pois": {
         "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,14": {
-      "mapFile": "overworld_c2_14_mountain_28ue5.tmj",
-      "name": "蜀道重巒分境 (2, 14)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c2_14_swamp_1wbo4.tmj",
+      "name": "苗疆迷沼分境 (2, 14)",
+      "biome": "SWAMP",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
@@ -3190,12 +3190,12 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,14": {
-      "mapFile": "overworld_c3_14_plains_9sg0g.tmj",
-      "name": "中原平原分境 (3, 14)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c3_14_desert_81omh.tmj",
+      "name": "戈壁沙海分境 (3, 14)",
+      "biome": "DESERT",
       "difficulty": 4,
       "pois": {
         "hasInn": false,
@@ -3204,10 +3204,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,14": {
-      "mapFile": "overworld_c4_14_plains_3f948.tmj",
+      "mapFile": "overworld_c4_14_plains_7ihg6.tmj",
       "name": "中原平原分境 (4, 14)",
       "biome": "PLAINS",
       "difficulty": 4,
@@ -3218,53 +3218,11 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "5,14": {
-      "mapFile": "overworld_c5_14_mountain_5z5kz.tmj",
-      "name": "蜀道重巒分境 (5, 14)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "6,14": {
-      "mapFile": "overworld_c6_14_mountain_689rb.tmj",
-      "name": "蜀道重巒分境 (6, 14)",
-      "biome": "MOUNTAIN",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,14": {
-      "mapFile": "overworld_c7_14_plains_7wgtr.tmj",
-      "name": "中原平原分境 (7, 14)",
-      "biome": "PLAINS",
-      "difficulty": 3,
-      "pois": {
-        "hasInn": true,
-        "hasTown": true,
-        "hasSectBranch": true,
-        "sectHqName": null,
-        "factionName": "峨嵋派"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,14": {
-      "mapFile": "overworld_c8_14_snow_9dj5q.tmj",
-      "name": "長白雪域分境 (8, 14)",
+      "mapFile": "overworld_c5_14_snow_85l7e.tmj",
+      "name": "長白雪域分境 (5, 14)",
       "biome": "SNOW",
       "difficulty": 3,
       "pois": {
@@ -3274,25 +3232,95 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
-    "9,14": {
-      "mapFile": "overworld_c9_14_swamp_3abf4.tmj",
-      "name": "少林寺總壇 (9, 14)",
-      "biome": "SWAMP",
+    "6,14": {
+      "mapFile": "overworld_c6_14_plains_45gdn.tmj",
+      "name": "中原平原分境 (6, 14)",
+      "biome": "PLAINS",
       "difficulty": 3,
       "pois": {
         "hasInn": true,
         "hasTown": false,
         "hasSectBranch": false,
-        "sectHqName": "少林寺",
-        "factionName": "少林寺"
+        "sectHqName": null,
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,14": {
+      "mapFile": "overworld_c7_14_plains_2v2xa.tmj",
+      "name": "中原平原分境 (7, 14)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,14": {
+      "mapFile": "overworld_c8_14_plains_4gii1.tmj",
+      "name": "中原平原分境 (8, 14)",
+      "biome": "PLAINS",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,14": {
+      "mapFile": "overworld_c9_14_mountain_3y7ym.tmj",
+      "name": "蜀道重巒分境 (9, 14)",
+      "biome": "MOUNTAIN",
+      "difficulty": 3,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "10,14": {
-      "mapFile": "overworld_c10_14_swamp_3sk81.tmj",
+      "mapFile": "overworld_c10_14_swamp_3ppt3.tmj",
       "name": "苗疆迷沼分境 (10, 14)",
+      "biome": "SWAMP",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,14": {
+      "mapFile": "overworld_c11_14_snow_8k3n2.tmj",
+      "name": "長白雪域分境 (11, 14)",
+      "biome": "SNOW",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,14": {
+      "mapFile": "overworld_c12_14_swamp_1emhu.tmj",
+      "name": "苗疆迷沼分境 (12, 14)",
       "biome": "SWAMP",
       "difficulty": 4,
       "pois": {
@@ -3302,38 +3330,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,14": {
-      "mapFile": "overworld_c11_14_desert_5u042.tmj",
-      "name": "戈壁沙海分境 (11, 14)",
-      "biome": "DESERT",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": true,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,14": {
-      "mapFile": "overworld_c12_14_desert_4uiub.tmj",
-      "name": "戈壁沙海分境 (12, 14)",
-      "biome": "DESERT",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "13,14": {
-      "mapFile": "overworld_c13_14_desert_3gb9n.tmj",
+      "mapFile": "overworld_c13_14_desert_1i0hb.tmj",
       "name": "戈壁沙海分境 (13, 14)",
       "biome": "DESERT",
       "difficulty": 5,
@@ -3344,54 +3344,54 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "14,14": {
-      "mapFile": "overworld_c14_14_plains_7oiz0.tmj",
-      "name": "中原平原分境 (14, 14)",
-      "biome": "PLAINS",
+      "mapFile": "overworld_c14_14_desert_9tf0.tmj",
+      "name": "戈壁沙海分境 (14, 14)",
+      "biome": "DESERT",
       "difficulty": 5,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,14": {
-      "mapFile": "overworld_c15_14_plains_3rria.tmj",
+      "mapFile": "overworld_c15_14_plains_2z2hy.tmj",
       "name": "中原平原分境 (15, 14)",
       "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
-        "hasInn": true,
-        "hasTown": true,
+        "hasInn": false,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "0,15": {
-      "mapFile": "overworld_c0_15_swamp_5deo1.tmj",
-      "name": "苗疆迷沼分境 (0, 15)",
-      "biome": "SWAMP",
+      "mapFile": "overworld_c0_15_mountain_5vgy9.tmj",
+      "name": "蜀道重巒分境 (0, 15)",
+      "biome": "MOUNTAIN",
       "difficulty": 5,
       "pois": {
-        "hasInn": false,
+        "hasInn": true,
         "hasTown": false,
-        "hasSectBranch": true,
+        "hasSectBranch": false,
         "sectHqName": null,
-        "factionName": "丐幫"
+        "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "1,15": {
-      "mapFile": "overworld_c1_15_mountain_5tjh6.tmj",
-      "name": "蜀道重巒分境 (1, 15)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c1_15_plains_9pdlm.tmj",
+      "name": "中原平原分境 (1, 15)",
+      "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
         "hasInn": false,
@@ -3400,26 +3400,26 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "2,15": {
-      "mapFile": "overworld_c2_15_mountain_70veb.tmj",
-      "name": "蜀道重巒分境 (2, 15)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c2_15_snow_5synx.tmj",
+      "name": "少林寺總壇 (2, 15)",
+      "biome": "SNOW",
       "difficulty": 5,
       "pois": {
         "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
+        "sectHqName": "少林寺",
+        "factionName": "少林寺"
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "3,15": {
-      "mapFile": "overworld_c3_15_mountain_3ebg5.tmj",
-      "name": "蜀道重巒分境 (3, 15)",
-      "biome": "MOUNTAIN",
+      "mapFile": "overworld_c3_15_plains_5tr9s.tmj",
+      "name": "中原平原分境 (3, 15)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
         "hasInn": true,
@@ -3428,10 +3428,10 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "4,15": {
-      "mapFile": "overworld_c4_15_plains_z72z.tmj",
+      "mapFile": "overworld_c4_15_plains_1h4f9.tmj",
       "name": "中原平原分境 (4, 15)",
       "biome": "PLAINS",
       "difficulty": 4,
@@ -3442,139 +3442,27 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "5,15": {
-      "mapFile": "overworld_c5_15_desert_48omz.tmj",
-      "name": "戈壁沙海分境 (5, 15)",
-      "biome": "DESERT",
+      "mapFile": "overworld_c5_15_plains_1hnbp.tmj",
+      "name": "中原平原分境 (5, 15)",
+      "biome": "PLAINS",
       "difficulty": 4,
       "pois": {
-        "hasInn": true,
+        "hasInn": false,
         "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "6,15": {
-      "mapFile": "overworld_c6_15_snow_94orz.tmj",
-      "name": "長白雪域分境 (6, 15)",
-      "biome": "SNOW",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "7,15": {
-      "mapFile": "overworld_c7_15_mountain_2bwgo.tmj",
-      "name": "蜀道重巒分境 (7, 15)",
-      "biome": "MOUNTAIN",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "8,15": {
-      "mapFile": "overworld_c8_15_desert_01z9.tmj",
-      "name": "戈壁沙海分境 (8, 15)",
+      "mapFile": "overworld_c6_15_desert_7v6y8.tmj",
+      "name": "戈壁沙海分境 (6, 15)",
       "biome": "DESERT",
       "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "9,15": {
-      "mapFile": "overworld_c9_15_plains_4mydb.tmj",
-      "name": "中原平原分境 (9, 15)",
-      "biome": "PLAINS",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": false,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "10,15": {
-      "mapFile": "overworld_c10_15_snow_8d0ws.tmj",
-      "name": "長白雪域分境 (10, 15)",
-      "biome": "SNOW",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "11,15": {
-      "mapFile": "overworld_c11_15_plains_4t4z3.tmj",
-      "name": "中原平原分境 (11, 15)",
-      "biome": "PLAINS",
-      "difficulty": 4,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": true,
-        "sectHqName": null,
-        "factionName": "逍遙派"
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "12,15": {
-      "mapFile": "overworld_c12_15_plains_80mj4.tmj",
-      "name": "中原平原分境 (12, 15)",
-      "biome": "PLAINS",
-      "difficulty": 5,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "13,15": {
-      "mapFile": "overworld_c13_15_swamp_3ofe2.tmj",
-      "name": "苗疆迷沼分境 (13, 15)",
-      "biome": "SWAMP",
-      "difficulty": 5,
-      "pois": {
-        "hasInn": true,
-        "hasTown": false,
-        "hasSectBranch": false,
-        "sectHqName": null,
-        "factionName": ""
-      },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
-    },
-    "14,15": {
-      "mapFile": "overworld_c14_15_plains_8yrt.tmj",
-      "name": "中原平原分境 (14, 15)",
-      "biome": "PLAINS",
-      "difficulty": 5,
       "pois": {
         "hasInn": false,
         "hasTown": true,
@@ -3582,21 +3470,133 @@
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "7,15": {
+      "mapFile": "overworld_c7_15_plains_3m8rn.tmj",
+      "name": "中原平原分境 (7, 15)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "8,15": {
+      "mapFile": "overworld_c8_15_plains_9ldd0.tmj",
+      "name": "中原平原分境 (8, 15)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "9,15": {
+      "mapFile": "overworld_c9_15_plains_4vrqq.tmj",
+      "name": "峨嵋派總壇 (9, 15)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": false,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": "峨嵋派",
+        "factionName": "峨嵋派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "10,15": {
+      "mapFile": "overworld_c10_15_plains_19gbs.tmj",
+      "name": "中原平原分境 (10, 15)",
+      "biome": "PLAINS",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "11,15": {
+      "mapFile": "overworld_c11_15_desert_8kyqq.tmj",
+      "name": "華山派總壇 (11, 15)",
+      "biome": "DESERT",
+      "difficulty": 4,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": "華山派",
+        "factionName": "華山派"
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "12,15": {
+      "mapFile": "overworld_c12_15_desert_5hpqu.tmj",
+      "name": "戈壁沙海分境 (12, 15)",
+      "biome": "DESERT",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "13,15": {
+      "mapFile": "overworld_c13_15_plains_231uv.tmj",
+      "name": "中原平原分境 (13, 15)",
+      "biome": "PLAINS",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": true,
+        "hasTown": true,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
+    },
+    "14,15": {
+      "mapFile": "overworld_c14_15_desert_5yuvi.tmj",
+      "name": "戈壁沙海分境 (14, 15)",
+      "biome": "DESERT",
+      "difficulty": 5,
+      "pois": {
+        "hasInn": false,
+        "hasTown": false,
+        "hasSectBranch": false,
+        "sectHqName": null,
+        "factionName": ""
+      },
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     },
     "15,15": {
-      "mapFile": "overworld_c15_15_plains_1do09.tmj",
+      "mapFile": "overworld_c15_15_plains_7rgfc.tmj",
       "name": "中原平原分境 (15, 15)",
       "biome": "PLAINS",
       "difficulty": 5,
       "pois": {
         "hasInn": false,
-        "hasTown": true,
+        "hasTown": false,
         "hasSectBranch": false,
         "sectHqName": null,
         "factionName": ""
       },
-      "assignedAt": "2026-11-29T00:41:18.360Z"
+      "assignedAt": "2026-12-02T15:23:54.712Z"
     }
   }
 }
