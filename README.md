@@ -9,6 +9,7 @@
 * **建議啟動方式（本機直讀直寫模式）**：執行 `npm start`（或 `node server.js`），透過瀏覽器開啟主頁 [index.html](file:///d:/Repositories/game-jianghu/index.html)，支援故事存檔與所有編輯器直接寫入專案磁碟。
 * **離線即玩**：核心依賴 [libs/pixi.min.js](file:///d:/Repositories/game-jianghu/libs/pixi.min.js) 已內建於本機，直接雙擊開啟 [index.html](file:///d:/Repositories/game-jianghu/index.html) 即可遊玩。
 * **執行自動化測試**：執行 `node eng/tests/run_all_tests.js`，一次驗證 14 套系統測試。
+* **自動部署 (GitHub Pages)**：推送至 `main` 分支時，將由 [.github/workflows/deploy.yml](file:///d:/Repositories/game-jianghu/.github/workflows/deploy.yml) 自動執行語法檢查、14 套測試並部署靜態網站至 GitHub Pages。
 
 ---
 
