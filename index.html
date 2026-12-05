@@ -2796,26 +2796,121 @@
         this.updateOverworldEnemiesDisplay();
       }
 
+      drawRaceCrest(g, cx, cy, radius, race = 'HUMAN', opts = {}) {
+        const r = radius || 13;
+        const isPlayer = !!opts.isPlayer;
+        const isBoss = !!opts.isBoss;
+        const isEvo = !!opts.isEvolutionBoss;
+
+        if (race === 'MONSTER') {
+          // 魔物識別：頭頂一對彎曲惡魔角（含亮邊勾勒）
+          const hornColor = isEvo ? 0xf43f5e : 0x7e22ce;
+          const hornEdge = isEvo ? 0xfde047 : 0xe879f9;
+          g.lineStyle(1.4, hornEdge, 0.95);
+          g.beginFill(hornColor, 0.98);
+          // 左惡魔角
+          g.moveTo(cx - r * 0.45, cy - r * 0.65);
+          g.quadraticCurveTo(cx - r * 1.15, cy - r * 1.15, cx - r * 0.72, cy - r * 1.62);
+          g.quadraticCurveTo(cx - r * 0.42, cy - r * 1.12, cx - r * 0.16, cy - r * 0.85);
+          g.closePath();
+          // 右惡魔角
+          g.moveTo(cx + r * 0.45, cy - r * 0.65);
+          g.quadraticCurveTo(cx + r * 1.15, cy - r * 1.15, cx + r * 0.72, cy - r * 1.62);
+          g.quadraticCurveTo(cx + r * 0.42, cy - r * 1.12, cx + r * 0.16, cy - r * 0.85);
+          g.closePath();
+          g.endFill();
+
+          // 魔物雙眸微光
+          g.lineStyle(0);
+          g.beginFill(isEvo ? 0xfef08a : 0xfca5a5, 0.95);
+          g.drawCircle(cx - r * 0.32, cy - r * 0.08, 1.8);
+          g.drawCircle(cx + r * 0.32, cy - r * 0.08, 1.8);
+          g.endFill();
+        } else if (race === 'BEAST') {
+          // 野獸識別：立起尖銳獸耳（狼/虎耳）與雙眸
+          g.lineStyle(1.3, 0xfef3c7, 0.9);
+          g.beginFill(0xb45309, 0.98);
+          // 左耳
+          g.moveTo(cx - r * 0.78, cy - r * 0.35);
+          g.lineTo(cx - r * 0.88, cy - r * 1.32);
+          g.lineTo(cx - r * 0.18, cy - r * 0.82);
+          g.closePath();
+          // 右耳
+          g.moveTo(cx + r * 0.78, cy - r * 0.35);
+          g.lineTo(cx + r * 0.88, cy - r * 1.32);
+          g.lineTo(cx + r * 0.18, cy - r * 0.82);
+          g.closePath();
+          g.endFill();
+
+          // 獸耳內廓與野獸雙眸
+          g.lineStyle(0);
+          g.beginFill(0xfdba74, 0.85);
+          g.moveTo(cx - r * 0.64, cy - r * 0.5);
+          g.lineTo(cx - r * 0.72, cy - r * 1.05);
+          g.lineTo(cx - r * 0.32, cy - r * 0.76);
+          g.closePath();
+          g.moveTo(cx + r * 0.64, cy - r * 0.5);
+          g.lineTo(cx + r * 0.72, cy - r * 1.05);
+          g.lineTo(cx + r * 0.32, cy - r * 0.76);
+          g.closePath();
+          g.endFill();
+
+          g.beginFill(0xfde047, 0.95);
+          g.drawCircle(cx - r * 0.3, cy - r * 0.05, 1.6);
+          g.drawCircle(cx + r * 0.3, cy - r * 0.05, 1.6);
+          g.endFill();
+        } else {
+          // 人類識別：主角為江湖斗笠／俠客髮冠；人類敵手為束髮冠飾（首領附金冠）
+          if (isPlayer) {
+            // 俠客斗笠輪廓
+            g.lineStyle(1.4, 0xfde68a, 0.95);
+            g.beginFill(0x1e3a8a, 0.95);
+            g.moveTo(cx - r * 1.05, cy - r * 0.55);
+            g.lineTo(cx, cy - r * 1.32);
+            g.lineTo(cx + r * 1.05, cy - r * 0.55);
+            g.quadraticCurveTo(cx, cy - r * 0.38, cx - r * 1.05, cy - r * 0.55);
+            g.endFill();
+          } else {
+            // 敵方人類：束髮髮髻與頭帶（首領帶金冠）
+            g.lineStyle(1.2, isBoss ? 0xfbbf24 : 0xe2e8f0, 0.9);
+            g.beginFill(isBoss ? 0xb45309 : 0x334155, 0.95);
+            g.drawRoundedRect(cx - r * 0.34, cy - r * 1.24, r * 0.68, r * 0.48, 3);
+            g.endFill();
+            // 抹額護帶
+            g.lineStyle(1.6, isBoss ? 0xfde047 : 0xfca5a5, 0.9);
+            g.moveTo(cx - r * 0.78, cy - r * 0.45);
+            g.lineTo(cx + r * 0.78, cy - r * 0.45);
+          }
+        }
+      }
+
       updateOverworldEnemiesDisplay() {
         this.owEnemiesContainer.removeChildren();
         for (const e of this.overworld.roamingEnemies) {
           const g = new PIXI.Graphics();
+          let radius = 13;
 
           if (e.isEvolutionBoss) {
             // 特殊突破魔物：渲染雙層煞氣光環與紫色微光
+            radius = 12;
             g.lineStyle(2, 0xd8b4fe, 0.85);
             g.beginFill(0x581c87, 0.45);
             g.drawCircle(0, 0, 18);
             g.endFill();
             g.lineStyle(1, 0xef4444, 0.9);
             g.beginFill(0x9333ea);
-            g.drawCircle(0, 0, 12);
+            g.drawCircle(0, 0, radius);
             g.endFill();
           } else {
             g.beginFill(e.color || 0xf87171);
-            g.drawCircle(0, 0, 13);
+            g.drawCircle(0, 0, radius);
             g.endFill();
           }
+
+          this.drawRaceCrest(g, 0, 0, radius, e.race || 'HUMAN', {
+            isBoss: e.isBoss,
+            isEvolutionBoss: e.isEvolutionBoss
+          });
 
           g.x = e.x * TILE_PX + 20;
           g.y = e.y * TILE_PX + 20;
@@ -2828,7 +2923,7 @@
             fontWeight: 'bold'
           });
           nameText.anchor.set(0.5);
-          nameText.y = -18;
+          nameText.y = -23;
           g.addChild(nameText);
 
           this.owEnemiesContainer.addChild(g);
@@ -2846,6 +2941,8 @@
         g.lineStyle(2, 0xbfdbfe, 1);
         g.drawCircle(px, py, 15);
         g.endFill();
+
+        this.drawRaceCrest(g, px, py, 15, this.player?.race || 'HUMAN', { isPlayer: true });
       }
 
       drawOverworldLighting() {
@@ -2954,6 +3051,8 @@
         g.drawCircle(px, py, radius);
         g.endFill();
 
+        this.drawRaceCrest(g, px, py, radius, this.player?.race || 'HUMAN', { isPlayer: true });
+
         if (this.player.hitFlash > 0) {
           g.lineStyle(2, 0xffffff, 0.9);
           g.drawCircle(px, py, radius + 4);
@@ -2996,6 +3095,11 @@
           g.drawCircle(ex, ey, radius);
           g.endFill();
 
+          this.drawRaceCrest(g, ex, ey, radius, e.race || 'HUMAN', {
+            isBoss: e.isBoss,
+            isEvolutionBoss: e.isEvolutionBoss
+          });
+
           if (e.hitFlash > 0) {
             g.lineStyle(2, 0xef4444, 0.9);
             g.drawCircle(ex, ey, radius + 4);
@@ -3008,11 +3112,11 @@
 
           // 血量條
           g.beginFill(0x000000, 0.7);
-          g.drawRect(ex - 17, ey - 22, 34, 4);
+          g.drawRect(ex - 17, ey - 26, 34, 4);
           g.endFill();
 
           g.beginFill(0xef4444, 1);
-          g.drawRect(ex - 17, ey - 22, 34 * Math.max(0, e.hp / e.maxHp), 4);
+          g.drawRect(ex - 17, ey - 26, 34 * Math.max(0, e.hp / e.maxHp), 4);
           g.endFill();
 
           const nameText = new PIXI.Text(e.name, {
@@ -3023,7 +3127,7 @@
           });
           nameText.anchor.set(0.5);
           nameText.x = ex;
-          nameText.y = ey - 27;
+          nameText.y = ey - 32;
 
           this.battleEntitiesContainer.addChild(g);
           this.battleEntitiesContainer.addChild(nameText);
@@ -4543,6 +4647,8 @@
           name: enemyData.name,
           race: enemyData.race || 'HUMAN',
           form: enemyData.form || 'OUTLAW',
+          isBoss: !!enemyData.isBoss,
+          isEvolutionBoss: !!enemyData.isEvolutionBoss,
           attackPattern: enemyData.attackPattern || 'MARTIAL_COMBO',
           skillName: enemyData.skillName || '外家絕技',
           x: 12,
